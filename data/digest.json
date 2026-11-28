@@ -14,7 +14,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance)."
  ],
- "generated_utc": "2026-11-28T19:11:04Z",
+ "generated_utc": "2026-11-28T19:33:24Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": false,
@@ -317,7 +317,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.3,
-   "owned_by": 54.5,
+   "owned_by": 54.4,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -754,8 +754,8 @@
      "rank": 18,
      "team": "MightyGar",
      "player": "Stephen Lowe",
-     "gw": 6,
-     "total": 673
+     "gw": 7,
+     "total": 674
     },
     {
      "rank": 19,
@@ -1705,7 +1705,7 @@
    "pos": "MID",
    "price": 7.8,
    "points": 13,
-   "owned_by": 9.0
+   "owned_by": 9.1
   },
   {
    "name": "Ajer",
@@ -1825,7 +1825,7 @@
    "pos": "FWD",
    "price": 6.1,
    "points": 7,
-   "owned_by": 19.7
+   "owned_by": 19.8
   },
   {
    "name": "Trafford",
@@ -1868,20 +1868,20 @@
    "owned_by": 1.1
   },
   {
+   "name": "Enciso",
+   "team": "IPS",
+   "pos": "MID",
+   "price": 5.5,
+   "points": 6,
+   "owned_by": 1.1
+  },
+  {
    "name": "Emersonn",
    "team": "IPS",
    "pos": "FWD",
    "price": 5.4,
    "points": 5,
    "owned_by": 2.6
-  },
-  {
-   "name": "Bogle",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 4.9,
-   "points": 5,
-   "owned_by": 12.8
   }
  ],
  "rival_count": 25,
@@ -2822,7 +2822,7 @@
    "pos": "MID",
    "price": 8.3,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 54.5,
+   "owned_globally_pct": 54.4,
    "i_own": true
   },
   {
@@ -2894,7 +2894,7 @@
    "pos": "FWD",
    "price": 9.4,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 29.3,
+   "owned_globally_pct": 29.4,
    "i_own": false
   },
   {
@@ -2903,7 +2903,7 @@
    "pos": "FWD",
    "price": 6.1,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 19.7,
+   "owned_globally_pct": 19.8,
    "i_own": false
   },
   {
