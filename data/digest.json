@@ -14,7 +14,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance)."
  ],
- "generated_utc": "2026-11-28T21:02:47Z",
+ "generated_utc": "2026-11-28T21:25:10Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": false,
@@ -25,7 +25,7 @@
   "total_points": 684,
   "rank": 7271571,
   "rank_sort": 7307368,
-  "overall_rank": 1377488,
+  "overall_rank": 1377492,
   "percentile_rank": 65,
   "overall_rank_percentage": "12",
   "bank": 14,
@@ -202,18 +202,18 @@
   },
   {
    "event": 12,
-   "points": 2,
-   "total_points": 679,
-   "rank": 6261309,
-   "rank_sort": 6733075,
-   "overall_rank": 1183873,
-   "percentile_rank": 60,
-   "overall_rank_percentage": "10",
+   "points": 7,
+   "total_points": 684,
+   "rank": 7271571,
+   "rank_sort": 7307368,
+   "overall_rank": 1377492,
+   "percentile_rank": 65,
+   "overall_rank_percentage": "12",
    "bank": 14,
    "value": 1018,
    "event_transfers": 1,
    "event_transfers_cost": 0,
-   "points_on_bench": 0
+   "points_on_bench": 1
   }
  ],
  "squad": [
@@ -1692,6 +1692,14 @@
    "owned_by": 0.1
   },
   {
+   "name": "Ajer",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.5,
+   "points": 14,
+   "owned_by": 3.9
+  },
+  {
    "name": "O.Dango",
    "team": "BRE",
    "pos": "MID",
@@ -1706,14 +1714,6 @@
    "price": 7.8,
    "points": 13,
    "owned_by": 9.1
-  },
-  {
-   "name": "Ajer",
-   "team": "BRE",
-   "pos": "DEF",
-   "price": 4.5,
-   "points": 12,
-   "owned_by": 3.9
   },
   {
    "name": "Wilson",
@@ -1754,14 +1754,6 @@
    "price": 6.2,
    "points": 9,
    "owned_by": 8.7
-  },
-  {
-   "name": "Van den Berg",
-   "team": "BRE",
-   "pos": "DEF",
-   "price": 4.9,
-   "points": 9,
-   "owned_by": 0.1
   },
   {
    "name": "Kayode",
@@ -1818,6 +1810,14 @@
    "price": 5.0,
    "points": 7,
    "owned_by": 5.9
+  },
+  {
+   "name": "Van den Berg",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.9,
+   "points": 7,
+   "owned_by": 0.1
   },
   {
    "name": "Calvert-Lewin",
@@ -3596,7 +3596,7 @@
    "pos": "DEF",
    "price": 5.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 12.0,
+   "owned_globally_pct": 11.9,
    "i_own": false
   },
   {
