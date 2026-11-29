@@ -5,7 +5,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-11-29T18:01:32Z",
+ "generated_utc": "2026-11-29T18:23:51Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": false,
@@ -232,7 +232,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.2,
-   "owned_by": 22.0,
+   "owned_by": 22.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -270,7 +270,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 12.6,
+   "owned_by": 12.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -392,7 +392,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 9,
-   "gw_minutes": 68,
+   "gw_minutes": 89,
    "form": "3.8",
    "total_points": 81,
    "fixture_state": "in_progress",
@@ -460,7 +460,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.8,
-   "owned_by": 16.2,
+   "owned_by": 16.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -500,7 +500,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 12.6,
+   "owned_by": 12.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -604,15 +604,15 @@
      "rank": 7,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 38,
-     "total": 632
+     "gw": 37,
+     "total": 631
     },
     {
      "rank": 8,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 34,
-     "total": 629
+     "gw": 36,
+     "total": 631
     },
     {
      "rank": 9,
@@ -625,8 +625,8 @@
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 43,
-     "total": 595
+     "gw": 44,
+     "total": 596
     },
     {
      "rank": 11,
@@ -657,17 +657,17 @@
     },
     {
      "rank": 3,
-     "team": "Expected Toulouse",
-     "player": "Joe McClelland",
-     "gw": 58,
-     "total": 758
-    },
-    {
-     "rank": 4,
      "team": "Kash FC",
      "player": "Prakash Shan",
      "gw": 57,
      "total": 758
+    },
+    {
+     "rank": 4,
+     "team": "Expected Toulouse",
+     "player": "Joe McClelland",
+     "gw": 56,
+     "total": 756
     },
     {
      "rank": 5,
@@ -708,8 +708,8 @@
      "rank": 10,
      "team": "L&K 11",
      "player": "Lee Gorman",
-     "gw": 47,
-     "total": 735
+     "gw": 46,
+     "total": 734
     },
     {
      "rank": 11,
@@ -806,8 +806,8 @@
      "rank": 24,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
-     "gw": 40,
-     "total": 691
+     "gw": 39,
+     "total": 690
     },
     {
      "rank": 25,
@@ -882,8 +882,8 @@
      "rank": 9,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
-     "gw": 44,
-     "total": 683
+     "gw": 43,
+     "total": 682
     },
     {
      "rank": 10,
@@ -1875,7 +1875,7 @@
    "pos": "MID",
    "price": 6.0,
    "points": 9,
-   "owned_by": 5.7
+   "owned_by": 5.8
   },
   {
    "name": "Havertz",
@@ -1886,12 +1886,12 @@
    "owned_by": 5.6
   },
   {
-   "name": "Enzo",
-   "team": "MCI",
-   "pos": "MID",
-   "price": 6.8,
+   "name": "Muharemovi\u0107",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 5.2,
    "points": 8,
-   "owned_by": 3.2
+   "owned_by": 9.4
   }
  ],
  "rival_count": 25,
@@ -2109,7 +2109,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 7,
-   "total": 632,
+   "total": 631,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2147,7 +2147,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 8,
-   "total": 629,
+   "total": 631,
    "chip": null,
    "squad": [
     "Raya",
@@ -2224,7 +2224,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 595,
+   "total": 596,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2558,7 +2558,7 @@
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
    "rank": 9,
-   "total": 683,
+   "total": 682,
    "chip": null,
    "squad": [
     "Tzolakis",
@@ -2922,7 +2922,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 12.6,
+   "owned_globally_pct": 12.5,
    "i_own": true
   },
   {
@@ -2958,7 +2958,7 @@
    "pos": "MID",
    "price": 7.8,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 16.2,
+   "owned_globally_pct": 16.1,
    "i_own": true
   },
   {
@@ -3021,7 +3021,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 22.0,
+   "owned_globally_pct": 22.1,
    "i_own": true
   },
   {
@@ -3048,7 +3048,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 12.2,
+   "owned_globally_pct": 12.1,
    "i_own": false
   },
   {
@@ -3075,7 +3075,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 18.6,
+   "owned_globally_pct": 18.7,
    "i_own": false
   },
   {
@@ -3210,7 +3210,7 @@
    "pos": "MID",
    "price": 6.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.7,
+   "owned_globally_pct": 5.8,
    "i_own": false
   },
   {
@@ -3633,7 +3633,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.3,
+   "owned_globally_pct": 1.4,
    "i_own": false
   },
   {
