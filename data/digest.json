@@ -6,7 +6,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-11-30T21:31:54Z",
+ "generated_utc": "2026-11-30T21:54:13Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -271,7 +271,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 12.0,
+   "owned_by": 11.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -480,7 +480,7 @@
    "team": "EVE",
    "pos": "DEF",
    "price": 6.1,
-   "owned_by": 13.8,
+   "owned_by": 13.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -501,7 +501,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 12.0,
+   "owned_by": 11.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -539,7 +539,7 @@
    "team": "EVE",
    "pos": "DEF",
    "price": 6.1,
-   "owned_by": 13.8,
+   "owned_by": 13.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1820,7 +1820,7 @@
    "pos": "MID",
    "price": 6.8,
    "points": 10,
-   "owned_by": 15.9
+   "owned_by": 16.0
   },
   {
    "name": "Hall",
@@ -1876,7 +1876,7 @@
    "pos": "MID",
    "price": 6.0,
    "points": 9,
-   "owned_by": 7.1
+   "owned_by": 7.2
   },
   {
    "name": "Havertz",
@@ -2905,7 +2905,7 @@
    "pos": "FWD",
    "price": 9.4,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 30.0,
+   "owned_globally_pct": 30.1,
    "i_own": false
   },
   {
@@ -2923,7 +2923,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 12.0,
+   "owned_globally_pct": 11.9,
    "i_own": true
   },
   {
@@ -2986,7 +2986,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 27.4,
+   "owned_globally_pct": 27.3,
    "i_own": false
   },
   {
@@ -3031,7 +3031,7 @@
    "pos": "DEF",
    "price": 6.4,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 15.4,
+   "owned_globally_pct": 15.5,
    "i_own": false
   },
   {
@@ -3049,7 +3049,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 11.6,
+   "owned_globally_pct": 11.5,
    "i_own": false
   },
   {
@@ -3058,7 +3058,7 @@
    "pos": "DEF",
    "price": 6.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 13.8,
+   "owned_globally_pct": 13.7,
    "i_own": true
   },
   {
@@ -3076,7 +3076,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 21.9,
+   "owned_globally_pct": 22.0,
    "i_own": false
   },
   {
@@ -3139,7 +3139,7 @@
    "pos": "DEF",
    "price": 5.1,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 5.9,
+   "owned_globally_pct": 6.0,
    "i_own": false
   },
   {
@@ -3211,7 +3211,7 @@
    "pos": "MID",
    "price": 6.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 7.1,
+   "owned_globally_pct": 7.2,
    "i_own": false
   },
   {
@@ -3391,7 +3391,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.6,
+   "owned_globally_pct": 3.5,
    "i_own": false
   },
   {
