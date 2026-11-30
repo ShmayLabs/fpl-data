@@ -6,7 +6,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-11-30T23:23:29Z",
+ "generated_utc": "2026-11-30T23:45:47Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -461,7 +461,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.7,
-   "owned_by": 15.1,
+   "owned_by": 15.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1788,7 +1788,7 @@
    "pos": "DEF",
    "price": 4.3,
    "points": 11,
-   "owned_by": 2.9
+   "owned_by": 3.0
   },
   {
    "name": "Horn\u00ed\u010dek",
@@ -2959,7 +2959,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 15.1,
+   "owned_globally_pct": 15.0,
    "i_own": true
   },
   {
@@ -2986,7 +2986,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 27.3,
+   "owned_globally_pct": 27.2,
    "i_own": false
   },
   {
@@ -3463,7 +3463,7 @@
    "pos": "DEF",
    "price": 4.3,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 3.0,
    "i_own": false
   },
   {
