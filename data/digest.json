@@ -6,7 +6,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-11-30T21:09:33Z",
+ "generated_utc": "2026-11-30T21:31:54Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -290,7 +290,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.9,
-   "owned_by": 47.0,
+   "owned_by": 46.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -328,7 +328,7 @@
    "team": "SUN",
    "pos": "MID",
    "price": 5.7,
-   "owned_by": 2.9,
+   "owned_by": 2.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -461,7 +461,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.7,
-   "owned_by": 15.2,
+   "owned_by": 15.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -520,7 +520,7 @@
    "team": "SUN",
    "pos": "MID",
    "price": 5.7,
-   "owned_by": 2.9,
+   "owned_by": 2.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1756,7 +1756,7 @@
    "pos": "FWD",
    "price": 4.9,
    "points": 12,
-   "owned_by": 0.6
+   "owned_by": 0.7
   },
   {
    "name": "McBurnie",
@@ -2878,7 +2878,7 @@
    "pos": "DEF",
    "price": 5.9,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 47.0,
+   "owned_globally_pct": 46.9,
    "i_own": true
   },
   {
@@ -2959,7 +2959,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 15.2,
+   "owned_globally_pct": 15.1,
    "i_own": true
   },
   {
@@ -3076,7 +3076,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 21.8,
+   "owned_globally_pct": 21.9,
    "i_own": false
   },
   {
@@ -3202,7 +3202,7 @@
    "pos": "MID",
    "price": 5.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 2.8,
    "i_own": true
   },
   {
