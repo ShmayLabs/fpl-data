@@ -8,7 +8,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-01T12:52:28Z",
+ "generated_utc": "2026-12-01T13:14:52Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -273,7 +273,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 11.7,
+   "owned_by": 11.6,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -503,7 +503,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 11.7,
+   "owned_by": 11.6,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1702,7 +1702,7 @@
    "pos": "MID",
    "price": 4.8,
    "points": 19,
-   "owned_by": 0.1
+   "owned_by": 0.2
   },
   {
    "name": "Maddison",
@@ -1742,7 +1742,7 @@
    "pos": "MID",
    "price": 7.8,
    "points": 13,
-   "owned_by": 11.0
+   "owned_by": 11.1
   },
   {
    "name": "Wilson",
@@ -2916,7 +2916,7 @@
    "pos": "FWD",
    "price": 6.1,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 19.7,
+   "owned_globally_pct": 19.6,
    "i_own": false
   },
   {
@@ -2925,7 +2925,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 11.7,
+   "owned_globally_pct": 11.6,
    "i_own": true
   },
   {
@@ -2943,7 +2943,7 @@
    "pos": "MID",
    "price": 9.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 23.9,
+   "owned_globally_pct": 23.8,
    "i_own": false
   },
   {
@@ -3078,7 +3078,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 23.5,
+   "owned_globally_pct": 23.6,
    "i_own": false
   },
   {
@@ -3690,7 +3690,7 @@
    "pos": "MID",
    "price": 5.0,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.4,
+   "owned_globally_pct": 2.5,
    "i_own": false
   },
   {
@@ -3699,7 +3699,7 @@
    "pos": "MID",
    "price": 5.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.5,
+   "owned_globally_pct": 4.4,
    "i_own": false
   },
   {
