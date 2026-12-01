@@ -8,7 +8,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-01T13:14:52Z",
+ "generated_utc": "2026-12-01T13:37:17Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -368,7 +368,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 16.2,
+   "owned_by": 16.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -406,7 +406,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.7,
-   "owned_by": 29.9,
+   "owned_by": 30.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1822,7 +1822,7 @@
    "pos": "MID",
    "price": 6.8,
    "points": 10,
-   "owned_by": 16.4
+   "owned_by": 16.5
   },
   {
    "name": "Hall",
@@ -1886,7 +1886,7 @@
    "pos": "FWD",
    "price": 7.4,
    "points": 8,
-   "owned_by": 5.7
+   "owned_by": 5.8
   },
   {
    "name": "Muharemovi\u0107",
@@ -2853,7 +2853,7 @@
    "pos": "FWD",
    "price": 6.7,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 29.9,
+   "owned_globally_pct": 30.0,
    "i_own": true
   },
   {
@@ -3015,7 +3015,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 16.2,
+   "owned_globally_pct": 16.1,
    "i_own": true
   },
   {
@@ -3267,7 +3267,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 4.3,
+   "owned_globally_pct": 4.2,
    "i_own": false
   },
   {
@@ -3708,7 +3708,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 2.8,
    "i_own": false
   },
   {
