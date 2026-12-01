@@ -8,7 +8,7 @@
   "FLAGGED: Tarkowski (EVE) -- Suspended until 13 Dec (0% chance).",
   "PRICE FALL: Tarkowski dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-01T12:30:04Z",
+ "generated_utc": "2026-12-01T12:52:28Z",
  "next_gw": 13,
  "next_deadline_utc": "2026-12-01T18:30:00Z",
  "gw_finished": true,
@@ -254,7 +254,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.6,
-   "owned_by": 51.1,
+   "owned_by": 51.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -349,7 +349,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 35.9,
+   "owned_by": 36.0,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -1806,7 +1806,7 @@
    "pos": "MID",
    "price": 6.9,
    "points": 10,
-   "owned_by": 35.9
+   "owned_by": 36.0
   },
   {
    "name": "Wharton",
@@ -1878,7 +1878,7 @@
    "pos": "MID",
    "price": 6.1,
    "points": 9,
-   "owned_by": 8.0
+   "owned_by": 8.1
   },
   {
    "name": "Havertz",
@@ -2844,7 +2844,7 @@
    "pos": "DEF",
    "price": 5.6,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 51.1,
+   "owned_globally_pct": 51.0,
    "i_own": true
   },
   {
@@ -2889,7 +2889,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 35.9,
+   "owned_globally_pct": 36.0,
    "i_own": true
   },
   {
@@ -2979,7 +2979,7 @@
    "pos": "MID",
    "price": 7.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 12.6,
+   "owned_globally_pct": 12.5,
    "i_own": false
   },
   {
@@ -3078,7 +3078,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 23.4,
+   "owned_globally_pct": 23.5,
    "i_own": false
   },
   {
@@ -3213,7 +3213,7 @@
    "pos": "MID",
    "price": 6.1,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 8.0,
+   "owned_globally_pct": 8.1,
    "i_own": false
   },
   {
