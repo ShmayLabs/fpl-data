@@ -16,7 +16,7 @@
   "FLAGGED: E.Le F\u00e9e (SUN) -- Knee injury - Expected back 13 Dec (0% chance).",
   "FLAGGED: Bogle (LEE) -- Suspended until 5 Dec (0% chance)."
  ],
- "generated_utc": "2026-12-02T12:05:30Z",
+ "generated_utc": "2026-12-02T12:27:55Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": false,
@@ -410,7 +410,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.7,
-   "owned_by": 30.4,
+   "owned_by": 30.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2840,7 +2840,7 @@
    "pos": "FWD",
    "price": 6.7,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 30.4,
+   "owned_globally_pct": 30.5,
    "i_own": true
   },
   {
@@ -3785,7 +3785,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 6.1,
+   "owned_globally_pct": 6.2,
    "i_own": false
   },
   {
