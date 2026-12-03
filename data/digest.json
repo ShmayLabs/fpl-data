@@ -6,7 +6,7 @@
   "FLAGGED: E.Le F\u00e9e (SUN) -- Knee injury - Expected back 13 Dec (0% chance).",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-03T14:35:46Z",
+ "generated_utc": "2026-12-03T14:58:04Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": false,
@@ -286,7 +286,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 5.2,
-   "owned_by": 10.3,
+   "owned_by": 10.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -305,7 +305,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.8,
-   "owned_by": 44.6,
+   "owned_by": 44.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -495,7 +495,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 11.3,
+   "owned_by": 11.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -2838,7 +2838,7 @@
    "pos": "DEF",
    "price": 5.8,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 44.6,
+   "owned_globally_pct": 44.5,
    "i_own": true
   },
   {
@@ -2910,7 +2910,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 11.3,
+   "owned_globally_pct": 11.4,
    "i_own": true
   },
   {
@@ -3018,7 +3018,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 10.3,
+   "owned_globally_pct": 10.4,
    "i_own": true
   },
   {
@@ -3234,7 +3234,7 @@
    "pos": "MID",
    "price": 4.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.1,
+   "owned_globally_pct": 5.0,
    "i_own": false
   },
   {
@@ -3261,7 +3261,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.5,
+   "owned_globally_pct": 3.6,
    "i_own": false
   },
   {
@@ -3630,7 +3630,7 @@
    "pos": "DEF",
    "price": 6.5,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.4,
+   "owned_globally_pct": 1.5,
    "i_own": false
   },
   {
