@@ -8,7 +8,7 @@
   "PRICE FALL: E.Le F\u00e9e dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-04T18:43:36Z",
+ "generated_utc": "2026-12-04T19:05:57Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": true,
@@ -364,7 +364,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 37.9,
+   "owned_by": 38.0,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -497,7 +497,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 11.7,
+   "owned_by": 11.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1679,7 +1679,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 15,
-   "owned_by": 16.3
+   "owned_by": 16.4
   },
   {
    "name": "Thomas-Asante",
@@ -1831,7 +1831,7 @@
    "pos": "DEF",
    "price": 5.8,
    "points": 8,
-   "owned_by": 8.7
+   "owned_by": 8.8
   },
   {
    "name": "Colwill",
@@ -2858,7 +2858,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 37.9,
+   "owned_globally_pct": 38.0,
    "i_own": true
   },
   {
@@ -2885,7 +2885,7 @@
    "pos": "DEF",
    "price": 4.8,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 22.7,
+   "owned_globally_pct": 22.6,
    "i_own": false
   },
   {
@@ -2921,7 +2921,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 11.7,
+   "owned_globally_pct": 11.8,
    "i_own": true
   },
   {
@@ -3155,7 +3155,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 16.3,
+   "owned_globally_pct": 16.4,
    "i_own": false
   },
   {
@@ -3758,7 +3758,7 @@
    "pos": "DEF",
    "price": 5.8,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 8.7,
+   "owned_globally_pct": 8.8,
    "i_own": false
   },
   {
