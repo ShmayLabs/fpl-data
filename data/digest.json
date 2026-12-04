@@ -8,7 +8,7 @@
   "PRICE FALL: E.Le F\u00e9e dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-04T10:43:08Z",
+ "generated_utc": "2026-12-04T11:05:28Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": false,
@@ -440,7 +440,7 @@
    "team": "HUL",
    "pos": "GK",
    "price": 4.7,
-   "owned_by": 14.2,
+   "owned_by": 14.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1679,7 +1679,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 15,
-   "owned_by": 14.2
+   "owned_by": 14.3
   },
   {
    "name": "Thomas-Asante",
@@ -1799,7 +1799,7 @@
    "pos": "DEF",
    "price": 5.2,
    "points": 9,
-   "owned_by": 5.4
+   "owned_by": 5.5
   },
   {
    "name": "Mfuni",
@@ -3074,7 +3074,7 @@
    "pos": "MID",
    "price": 9.6,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 20.8,
+   "owned_globally_pct": 20.7,
    "i_own": false
   },
   {
@@ -3092,7 +3092,7 @@
    "pos": "GK",
    "price": 4.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 14.2,
+   "owned_globally_pct": 14.1,
    "i_own": true
   },
   {
@@ -3119,7 +3119,7 @@
    "pos": "MID",
    "price": 11.6,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 19.5,
+   "owned_globally_pct": 19.6,
    "i_own": false
   },
   {
@@ -3155,7 +3155,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 14.2,
+   "owned_globally_pct": 14.3,
    "i_own": false
   },
   {
@@ -3173,7 +3173,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.4,
+   "owned_globally_pct": 5.5,
    "i_own": false
   },
   {
@@ -3614,7 +3614,7 @@
    "pos": "MID",
    "price": 5.5,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.4,
+   "owned_globally_pct": 4.3,
    "i_own": false
   },
   {
