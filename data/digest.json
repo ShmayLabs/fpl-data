@@ -8,7 +8,7 @@
   "PRICE FALL: E.Le F\u00e9e dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-04T09:13:49Z",
+ "generated_utc": "2026-12-04T09:36:09Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": false,
@@ -250,7 +250,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.3,
-   "owned_by": 24.6,
+   "owned_by": 24.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1703,7 +1703,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 10,
-   "owned_by": 0.6
+   "owned_by": 0.7
   },
   {
    "name": "Verbruggen",
@@ -2930,7 +2930,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 24.6,
+   "owned_globally_pct": 24.5,
    "i_own": true
   },
   {
@@ -2975,7 +2975,7 @@
    "pos": "GK",
    "price": 6.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 42.7,
+   "owned_globally_pct": 42.6,
    "i_own": false
   },
   {
@@ -3074,7 +3074,7 @@
    "pos": "MID",
    "price": 9.6,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 20.9,
+   "owned_globally_pct": 20.8,
    "i_own": false
   },
   {
