@@ -8,7 +8,7 @@
   "PRICE FALL: E.Le F\u00e9e dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-04T19:28:18Z",
+ "generated_utc": "2026-12-04T19:50:38Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": true,
@@ -250,7 +250,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 5.3,
-   "owned_by": 11.3,
+   "owned_by": 11.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -288,7 +288,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.3,
-   "owned_by": 24.1,
+   "owned_by": 24.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -326,7 +326,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.1,
-   "owned_by": 47.2,
+   "owned_by": 47.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -402,7 +402,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.7,
-   "owned_by": 31.7,
+   "owned_by": 31.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1679,7 +1679,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 15,
-   "owned_by": 16.5
+   "owned_by": 16.6
   },
   {
    "name": "Thomas-Asante",
@@ -1743,7 +1743,7 @@
    "pos": "MID",
    "price": 7.8,
    "points": 10,
-   "owned_by": 29.9
+   "owned_by": 30.0
   },
   {
    "name": "Yates",
@@ -2804,7 +2804,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 72.0,
-   "owned_globally_pct": 47.2,
+   "owned_globally_pct": 47.1,
    "i_own": true
   },
   {
@@ -2813,7 +2813,7 @@
    "pos": "FWD",
    "price": 6.7,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 31.7,
+   "owned_globally_pct": 31.8,
    "i_own": true
   },
   {
@@ -2867,7 +2867,7 @@
    "pos": "MID",
    "price": 7.8,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 29.9,
+   "owned_globally_pct": 30.0,
    "i_own": false
   },
   {
@@ -2876,7 +2876,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 17.3,
+   "owned_globally_pct": 17.2,
    "i_own": false
   },
   {
@@ -2930,7 +2930,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 24.1,
+   "owned_globally_pct": 24.0,
    "i_own": true
   },
   {
@@ -3020,7 +3020,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 11.3,
+   "owned_globally_pct": 11.4,
    "i_own": true
   },
   {
@@ -3128,7 +3128,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 23.5,
+   "owned_globally_pct": 23.4,
    "i_own": false
   },
   {
@@ -3155,7 +3155,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 16.5,
+   "owned_globally_pct": 16.6,
    "i_own": false
   },
   {
@@ -3254,7 +3254,7 @@
    "pos": "GK",
    "price": 4.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.5,
+   "owned_globally_pct": 6.4,
    "i_own": false
   },
   {
@@ -3299,7 +3299,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.5,
+   "owned_globally_pct": 3.4,
    "i_own": false
   },
   {
@@ -3650,7 +3650,7 @@
    "pos": "MID",
    "price": 6.0,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 8.8,
+   "owned_globally_pct": 8.7,
    "i_own": false
   },
   {
