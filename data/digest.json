@@ -8,7 +8,7 @@
   "PRICE FALL: E.Le F\u00e9e dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Bogle (LEE) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-05T02:23:35Z",
+ "generated_utc": "2026-12-05T02:45:58Z",
  "next_gw": 14,
  "next_deadline_utc": "2026-12-05T11:00:00Z",
  "gw_finished": true,
@@ -326,7 +326,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.1,
-   "owned_by": 46.0,
+   "owned_by": 45.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -459,7 +459,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 42.6,
+   "owned_by": 42.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -2804,7 +2804,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 72.0,
-   "owned_globally_pct": 46.0,
+   "owned_globally_pct": 45.9,
    "i_own": true
   },
   {
@@ -2840,7 +2840,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 42.6,
+   "owned_globally_pct": 42.5,
    "i_own": true
   },
   {
@@ -3029,7 +3029,7 @@
    "pos": "DEF",
    "price": 5.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 17.1,
+   "owned_globally_pct": 17.2,
    "i_own": false
   },
   {
@@ -3281,7 +3281,7 @@
    "pos": "FWD",
    "price": 5.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.1,
+   "owned_globally_pct": 6.0,
    "i_own": false
   },
   {
