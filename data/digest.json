@@ -6,25 +6,25 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-05T23:09:01Z",
+ "generated_utc": "2026-12-05T23:31:29Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
  "squad_from_gw": 14,
  "entry_history": {
   "event": 14,
-  "points": 0,
+  "points": 36,
   "total_points": 781,
-  "rank": null,
-  "rank_sort": null,
+  "rank": 5305511,
+  "rank_sort": 5334632,
   "overall_rank": 1033171,
-  "percentile_rank": null,
-  "overall_rank_percentage": null,
+  "percentile_rank": 50,
+  "overall_rank_percentage": "9",
   "bank": 16,
   "value": 1018,
   "event_transfers": 1,
   "event_transfers_cost": 0,
-  "points_on_bench": 0
+  "points_on_bench": 13
  },
  "season_history": [
   {
@@ -224,10 +224,10 @@
   },
   {
    "event": 14,
-   "points": 0,
+   "points": 36,
    "total_points": 781,
-   "rank": null,
-   "rank_sort": null,
+   "rank": 5305511,
+   "rank_sort": 5334632,
    "overall_rank": 1033171,
    "percentile_rank": null,
    "overall_rank_percentage": null,
@@ -235,7 +235,7 @@
    "value": 1018,
    "event_transfers": 1,
    "event_transfers_cost": 0,
-   "points_on_bench": 0
+   "points_on_bench": 13
   }
  ],
  "squad": [
@@ -320,7 +320,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
-   "owned_by": 11.9,
+   "owned_by": 11.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2911,7 +2911,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 11.9,
+   "owned_globally_pct": 11.8,
    "i_own": true
   },
   {
