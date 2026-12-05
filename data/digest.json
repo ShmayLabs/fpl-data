@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-05T18:09:54Z",
+ "generated_utc": "2026-12-05T18:32:37Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -253,7 +253,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 36,
+   "gw_minutes": 45,
    "form": "4.2",
    "total_points": 72,
    "fixture_state": "in_progress",
@@ -291,7 +291,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 36,
+   "gw_minutes": 45,
    "form": "3.0",
    "total_points": 84,
    "fixture_state": "in_progress",
@@ -473,7 +473,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.3,
-   "owned_by": 19.9,
+   "owned_by": 20.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -500,9 +500,9 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 68,
-   "form": "1.8",
-   "total_points": 53,
+   "gw_minutes": 75,
+   "form": "2.0",
+   "total_points": 54,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -511,7 +511,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 42.5,
+   "owned_by": 42.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -571,8 +571,8 @@
      "rank": 6,
      "team": "Class of 94",
      "player": "Dan Healey",
-     "gw": 17,
-     "total": 751
+     "gw": 19,
+     "total": 753
     },
     {
      "rank": 7,
@@ -619,8 +619,8 @@
      "rank": 1,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 16,
-     "total": 846
+     "gw": 17,
+     "total": 847
     },
     {
      "rank": 2,
@@ -682,8 +682,8 @@
      "rank": 10,
      "team": "Spring Thyme Rovers",
      "player": "Derek Holden",
-     "gw": 38,
-     "total": 803
+     "gw": 39,
+     "total": 804
     },
     {
      "rank": 11,
@@ -724,8 +724,8 @@
      "rank": 16,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 13,
-     "total": 780
+     "gw": 14,
+     "total": 781
     },
     {
      "rank": 17,
@@ -787,8 +787,8 @@
      "rank": 25,
      "team": "Bribery Finary",
      "player": "Andy Livingstone",
-     "gw": 42,
-     "total": 752
+     "gw": 43,
+     "total": 753
     }
    ]
   },
@@ -842,8 +842,8 @@
      "rank": 7,
      "team": "Norris FC",
      "player": "Rob Norris",
-     "gw": 21,
-     "total": 779
+     "gw": 22,
+     "total": 780
     },
     {
      "rank": 8,
@@ -877,15 +877,15 @@
      "rank": 12,
      "team": "Prep Big B",
      "player": "Darren Heath",
-     "gw": 24,
-     "total": 699
+     "gw": 25,
+     "total": 700
     },
     {
      "rank": 13,
      "team": "Millennium Falcons",
      "player": "Jack Richardson",
-     "gw": 17,
-     "total": 698
+     "gw": 16,
+     "total": 697
     },
     {
      "rank": 14,
@@ -1777,7 +1777,7 @@
    "pos": "MID",
    "price": 5.0,
    "points": 8,
-   "owned_by": 3.3
+   "owned_by": 3.4
   },
   {
    "name": "Egan",
@@ -2044,7 +2044,7 @@
    "team": "Class of 94",
    "manager": "Dan Healey",
    "rank": 6,
-   "total": 751,
+   "total": 753,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2446,7 +2446,7 @@
    "team": "Norris FC",
    "manager": "Rob Norris",
    "rank": 7,
-   "total": 779,
+   "total": 780,
    "chip": null,
    "squad": [
     "Lammens",
@@ -2627,7 +2627,7 @@
    "team": "Prep Big B",
    "manager": "Darren Heath",
    "rank": 12,
-   "total": 699,
+   "total": 700,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2666,7 +2666,7 @@
    "team": "Millennium Falcons",
    "manager": "Jack Richardson",
    "rank": 13,
-   "total": 698,
+   "total": 697,
    "chip": null,
    "squad": [
     "Petrovi\u0107",
@@ -2813,7 +2813,7 @@
    "pos": "FWD",
    "price": 7.2,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 34.6,
+   "owned_globally_pct": 34.5,
    "i_own": false
   },
   {
@@ -2840,7 +2840,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 42.5,
+   "owned_globally_pct": 42.4,
    "i_own": true
   },
   {
@@ -2876,7 +2876,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 19.9,
+   "owned_globally_pct": 20.0,
    "i_own": true
   },
   {
@@ -3047,7 +3047,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 13.4,
+   "owned_globally_pct": 13.5,
    "i_own": false
   },
   {
@@ -3092,7 +3092,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 9.5,
+   "owned_globally_pct": 9.4,
    "i_own": false
   },
   {
@@ -3407,7 +3407,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 0.8,
+   "owned_globally_pct": 0.9,
    "i_own": false
   },
   {
@@ -3659,7 +3659,7 @@
    "pos": "MID",
    "price": 5.0,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.3,
+   "owned_globally_pct": 3.4,
    "i_own": false
   },
   {
