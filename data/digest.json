@@ -2,25 +2,25 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T19:12:44Z",
+ "generated_utc": "2026-12-06T19:35:05Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
  "squad_from_gw": 14,
  "entry_history": {
   "event": 14,
-  "points": 36,
+  "points": 48,
   "total_points": 817,
-  "rank": 5305511,
-  "rank_sort": 5334632,
+  "rank": 4504080,
+  "rank_sort": 4526519,
   "overall_rank": 1135672,
-  "percentile_rank": 50,
+  "percentile_rank": 40,
   "overall_rank_percentage": "10",
   "bank": 16,
   "value": 1018,
   "event_transfers": 1,
   "event_transfers_cost": 0,
-  "points_on_bench": 13
+  "points_on_bench": 17
  },
  "season_history": [
   {
@@ -220,18 +220,18 @@
   },
   {
    "event": 14,
-   "points": 36,
-   "total_points": 781,
-   "rank": 5305511,
-   "rank_sort": 5334632,
-   "overall_rank": 1033171,
-   "percentile_rank": 50,
-   "overall_rank_percentage": "9",
+   "points": 48,
+   "total_points": 817,
+   "rank": 4504080,
+   "rank_sort": 4526519,
+   "overall_rank": 1135672,
+   "percentile_rank": 40,
+   "overall_rank_percentage": "10",
    "bank": 16,
    "value": 1018,
    "event_transfers": 1,
    "event_transfers_cost": 0,
-   "points_on_bench": 13
+   "points_on_bench": 17
   }
  ],
  "squad": [
@@ -354,7 +354,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 7.0,
-   "owned_by": 38.3,
+   "owned_by": 38.2,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -2817,7 +2817,7 @@
    "pos": "MID",
    "price": 7.0,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 38.3,
+   "owned_globally_pct": 38.2,
    "i_own": true
   },
   {
@@ -2853,7 +2853,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 32.8,
+   "owned_globally_pct": 32.9,
    "i_own": false
   },
   {
