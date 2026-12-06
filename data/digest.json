@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T17:21:14Z",
+ "generated_utc": "2026-12-06T17:43:31Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -267,7 +267,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 45,
+   "gw_minutes": 52,
    "form": "3.6",
    "total_points": 71,
    "fixture_state": "in_progress",
@@ -335,7 +335,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 44.2,
+   "owned_by": 44.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -381,7 +381,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 45,
+   "gw_minutes": 52,
    "form": "4.0",
    "total_points": 59,
    "fixture_state": "in_progress",
@@ -514,7 +514,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 45,
+   "gw_minutes": 52,
    "form": "1.6",
    "total_points": 59,
    "fixture_state": "in_progress",
@@ -580,8 +580,8 @@
      "rank": 8,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 44,
-     "total": 719
+     "gw": 43,
+     "total": 718
     },
     {
      "rank": 9,
@@ -1676,7 +1676,7 @@
    "pos": "MID",
    "price": 11.6,
    "points": 16,
-   "owned_by": 20.0
+   "owned_by": 20.1
   },
   {
    "name": "Cunha",
@@ -2113,7 +2113,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 8,
-   "total": 719,
+   "total": 718,
    "chip": null,
    "squad": [
     "Raya",
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 44.2,
+   "owned_globally_pct": 44.1,
    "i_own": true
   },
   {
@@ -2853,7 +2853,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 32.7,
+   "owned_globally_pct": 32.8,
    "i_own": false
   },
   {
@@ -3006,7 +3006,7 @@
    "pos": "MID",
    "price": 11.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.0,
+   "owned_globally_pct": 20.1,
    "i_own": false
   },
   {
@@ -3204,7 +3204,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.8,
+   "owned_globally_pct": 3.7,
    "i_own": false
   },
   {
