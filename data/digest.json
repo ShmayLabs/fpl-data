@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T19:35:05Z",
+ "generated_utc": "2026-12-06T19:57:23Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -240,7 +240,7 @@
    "team": "BHA",
    "pos": "GK",
    "price": 4.8,
-   "owned_by": 26.5,
+   "owned_by": 26.6,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -468,7 +468,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 20.8,
+   "owned_by": 20.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1676,7 +1676,7 @@
    "pos": "MID",
    "price": 11.6,
    "points": 16,
-   "owned_by": 20.1
+   "owned_by": 20.2
   },
   {
    "name": "Cunha",
@@ -1788,7 +1788,7 @@
    "pos": "GK",
    "price": 4.8,
    "points": 9,
-   "owned_by": 26.5
+   "owned_by": 26.6
   },
   {
    "name": "Vuskovic",
@@ -2808,7 +2808,7 @@
    "pos": "FWD",
    "price": 7.2,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 33.8,
+   "owned_globally_pct": 33.7,
    "i_own": false
   },
   {
@@ -2862,7 +2862,7 @@
    "pos": "GK",
    "price": 4.8,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 26.5,
+   "owned_globally_pct": 26.6,
    "i_own": true
   },
   {
@@ -2871,7 +2871,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 20.8,
+   "owned_globally_pct": 20.9,
    "i_own": true
   },
   {
@@ -2943,7 +2943,7 @@
    "pos": "FWD",
    "price": 9.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 29.2,
+   "owned_globally_pct": 29.1,
    "i_own": false
   },
   {
@@ -3006,7 +3006,7 @@
    "pos": "MID",
    "price": 11.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.1,
+   "owned_globally_pct": 20.2,
    "i_own": false
   },
   {
@@ -3438,7 +3438,7 @@
    "pos": "DEF",
    "price": 4.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.0,
+   "owned_globally_pct": 5.1,
    "i_own": false
   },
   {
