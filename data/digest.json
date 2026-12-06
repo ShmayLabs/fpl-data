@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T18:50:26Z",
+ "generated_utc": "2026-12-06T19:12:44Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -335,7 +335,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 44.1,
+   "owned_by": 44.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -487,7 +487,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.7,
-   "owned_by": 13.4,
+   "owned_by": 13.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1708,7 +1708,7 @@
    "pos": "FWD",
    "price": 6.2,
    "points": 13,
-   "owned_by": 23.7
+   "owned_by": 23.8
   },
   {
    "name": "Yeremy",
@@ -1764,7 +1764,7 @@
    "pos": "MID",
    "price": 6.5,
    "points": 10,
-   "owned_by": 1.4
+   "owned_by": 1.5
   },
   {
    "name": "Mbaye",
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 44.1,
+   "owned_globally_pct": 44.0,
    "i_own": true
   },
   {
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 13.4,
+   "owned_globally_pct": 13.3,
    "i_own": true
   },
   {
@@ -2925,7 +2925,7 @@
    "pos": "FWD",
    "price": 6.2,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 23.7,
+   "owned_globally_pct": 23.8,
    "i_own": false
   },
   {
@@ -3483,7 +3483,7 @@
    "pos": "MID",
    "price": 5.0,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.6,
+   "owned_globally_pct": 1.7,
    "i_own": false
   },
   {
@@ -3627,7 +3627,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 17.6,
+   "owned_globally_pct": 17.7,
    "i_own": false
   },
   {
