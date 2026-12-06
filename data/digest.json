@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-06T03:15:19Z",
+ "generated_utc": "2026-12-06T07:04:04Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -283,7 +283,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 52.1,
+   "owned_by": 52.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -416,7 +416,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.8,
-   "owned_by": 32.2,
+   "owned_by": 32.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -511,7 +511,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 42.4,
+   "owned_by": 42.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1673,7 +1673,7 @@
    "pos": "MID",
    "price": 5.3,
    "points": 16,
-   "owned_by": 1.0
+   "owned_by": 1.1
   },
   {
    "name": "B.Fernandes",
@@ -1681,7 +1681,7 @@
    "pos": "MID",
    "price": 11.6,
    "points": 16,
-   "owned_by": 19.8
+   "owned_by": 19.9
   },
   {
    "name": "Cunha",
@@ -1689,7 +1689,7 @@
    "pos": "MID",
    "price": 7.7,
    "points": 14,
-   "owned_by": 5.2
+   "owned_by": 5.3
   },
   {
    "name": "Mateta",
@@ -2795,7 +2795,7 @@
    "pos": "FWD",
    "price": 6.8,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 32.2,
+   "owned_globally_pct": 32.1,
    "i_own": true
   },
   {
@@ -2804,7 +2804,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 52.1,
+   "owned_globally_pct": 52.2,
    "i_own": true
   },
   {
@@ -2813,7 +2813,7 @@
    "pos": "FWD",
    "price": 7.2,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 34.2,
+   "owned_globally_pct": 34.1,
    "i_own": false
   },
   {
@@ -2840,7 +2840,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 42.4,
+   "owned_globally_pct": 42.3,
    "i_own": true
   },
   {
@@ -2984,7 +2984,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 17.0,
+   "owned_globally_pct": 17.1,
    "i_own": false
   },
   {
@@ -3011,7 +3011,7 @@
    "pos": "MID",
    "price": 11.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 19.8,
+   "owned_globally_pct": 19.9,
    "i_own": false
   },
   {
