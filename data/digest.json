@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-06T10:02:33Z",
+ "generated_utc": "2026-12-06T10:24:52Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -245,7 +245,7 @@
    "team": "BHA",
    "pos": "GK",
    "price": 4.8,
-   "owned_by": 26.4,
+   "owned_by": 26.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1761,7 +1761,7 @@
    "pos": "GK",
    "price": 4.8,
    "points": 9,
-   "owned_by": 26.4
+   "owned_by": 26.5
   },
   {
    "name": "Vuskovic",
@@ -2867,7 +2867,7 @@
    "pos": "GK",
    "price": 4.8,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 26.4,
+   "owned_globally_pct": 26.5,
    "i_own": true
   },
   {
@@ -2948,7 +2948,7 @@
    "pos": "FWD",
    "price": 9.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 29.3,
+   "owned_globally_pct": 29.2,
    "i_own": false
   },
   {
@@ -3047,7 +3047,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 13.6,
+   "owned_globally_pct": 13.7,
    "i_own": false
   },
   {
@@ -3740,7 +3740,7 @@
    "pos": "MID",
    "price": 5.2,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.8,
+   "owned_globally_pct": 1.7,
    "i_own": false
   },
   {
