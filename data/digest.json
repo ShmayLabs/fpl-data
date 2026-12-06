@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T20:19:46Z",
+ "generated_utc": "2026-12-06T20:42:06Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -430,7 +430,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.7,
-   "owned_by": 10.9,
+   "owned_by": 11.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -506,7 +506,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 42.2,
+   "owned_by": 42.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1844,7 +1844,7 @@
    "pos": "FWD",
    "price": 5.7,
    "points": 8,
-   "owned_by": 10.9
+   "owned_by": 11.0
   },
   {
    "name": "Egan",
@@ -2835,7 +2835,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 42.2,
+   "owned_globally_pct": 42.1,
    "i_own": true
   },
   {
@@ -3132,7 +3132,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.9,
+   "owned_globally_pct": 17.8,
    "i_own": false
   },
   {
@@ -3168,7 +3168,7 @@
    "pos": "FWD",
    "price": 5.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 10.9,
+   "owned_globally_pct": 11.0,
    "i_own": true
   },
   {
