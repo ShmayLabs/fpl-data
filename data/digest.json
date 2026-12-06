@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T19:57:23Z",
+ "generated_utc": "2026-12-06T20:19:46Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -10,12 +10,12 @@
  "entry_history": {
   "event": 14,
   "points": 48,
-  "total_points": 817,
+  "total_points": 829,
   "rank": 4504080,
   "rank_sort": 4526519,
-  "overall_rank": 1135672,
+  "overall_rank": 1042074,
   "percentile_rank": 40,
-  "overall_rank_percentage": "10",
+  "overall_rank_percentage": "9",
   "bank": 16,
   "value": 1018,
   "event_transfers": 1,
@@ -439,7 +439,7 @@
    "news": "",
    "gw_points": 8,
    "gw_minutes": 90,
-   "form": "6.6",
+   "form": "4.2",
    "total_points": 72,
    "fixture_state": "played",
    "zero_minutes_means": null
@@ -1700,7 +1700,7 @@
    "pos": "FWD",
    "price": 6.3,
    "points": 13,
-   "owned_by": 1.4
+   "owned_by": 1.5
   },
   {
    "name": "Calvert-Lewin",
@@ -1780,7 +1780,7 @@
    "pos": "FWD",
    "price": 7.7,
    "points": 9,
-   "owned_by": 6.0
+   "owned_by": 6.1
   },
   {
    "name": "Verbruggen",
@@ -3384,7 +3384,7 @@
    "pos": "GK",
    "price": 5.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.2,
+   "owned_globally_pct": 4.1,
    "i_own": false
   },
   {
