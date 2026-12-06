@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-06T07:04:04Z",
+ "generated_utc": "2026-12-06T07:26:23Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -378,7 +378,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.6,
-   "owned_by": 15.1,
+   "owned_by": 15.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2966,7 +2966,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 15.1,
+   "owned_globally_pct": 15.0,
    "i_own": true
   },
   {
@@ -3146,7 +3146,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 22.1,
+   "owned_globally_pct": 22.0,
    "i_own": false
   },
   {
@@ -3533,7 +3533,7 @@
    "pos": "MID",
    "price": 4.3,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.7,
+   "owned_globally_pct": 1.6,
    "i_own": false
   },
   {
