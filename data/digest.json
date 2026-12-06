@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-06T18:28:07Z",
+ "generated_utc": "2026-12-06T18:50:26Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -468,7 +468,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 20.7,
+   "owned_by": 20.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1684,7 +1684,7 @@
    "pos": "MID",
    "price": 7.7,
    "points": 14,
-   "owned_by": 5.4
+   "owned_by": 5.5
   },
   {
    "name": "Hume",
@@ -1748,7 +1748,7 @@
    "pos": "DEF",
    "price": 8.2,
    "points": 10,
-   "owned_by": 28.0
+   "owned_by": 28.1
   },
   {
    "name": "Dewsbury-Hall",
@@ -1796,7 +1796,7 @@
    "pos": "DEF",
    "price": 5.4,
    "points": 9,
-   "owned_by": 11.8
+   "owned_by": 11.9
   },
   {
    "name": "Roefs",
@@ -2871,7 +2871,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 20.7,
+   "owned_globally_pct": 20.8,
    "i_own": true
   },
   {
@@ -2997,7 +2997,7 @@
    "pos": "DEF",
    "price": 8.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 28.0,
+   "owned_globally_pct": 28.1,
    "i_own": false
   },
   {
@@ -3033,7 +3033,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 11.8,
+   "owned_globally_pct": 11.9,
    "i_own": false
   },
   {
