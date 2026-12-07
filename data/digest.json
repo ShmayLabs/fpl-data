@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-07T09:56:12Z",
+ "generated_utc": "2026-12-07T10:18:38Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -11,10 +11,10 @@
   "event": 14,
   "points": 48,
   "total_points": 829,
-  "rank": 4504080,
-  "rank_sort": 4526519,
+  "rank": 5327688,
+  "rank_sort": 5350310,
   "overall_rank": 1042074,
-  "percentile_rank": 40,
+  "percentile_rank": 50,
   "overall_rank_percentage": "9",
   "bank": 16,
   "value": 1018,
@@ -221,12 +221,12 @@
   {
    "event": 14,
    "points": 48,
-   "total_points": 817,
-   "rank": 4504080,
-   "rank_sort": 4526519,
-   "overall_rank": 1135672,
-   "percentile_rank": 40,
-   "overall_rank_percentage": "10",
+   "total_points": 829,
+   "rank": 5327688,
+   "rank_sort": 5350310,
+   "overall_rank": 1042074,
+   "percentile_rank": 50,
+   "overall_rank_percentage": "9",
    "bank": 16,
    "value": 1018,
    "event_transfers": 1,
@@ -573,15 +573,15 @@
      "rank": 7,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 63,
-     "total": 736
+     "gw": 68,
+     "total": 741
     },
     {
      "rank": 8,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 47,
-     "total": 722
+     "gw": 48,
+     "total": 723
     },
     {
      "rank": 9,
@@ -594,15 +594,15 @@
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 45,
-     "total": 696
+     "gw": 46,
+     "total": 697
     },
     {
      "rank": 11,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 44,
-     "total": 692
+     "gw": 46,
+     "total": 694
     }
    ]
   },
@@ -773,17 +773,17 @@
     },
     {
      "rank": 24,
+     "team": "Who ate all Depays",
+     "player": "Saf Benzair",
+     "gw": 77,
+     "total": 779
+    },
+    {
+     "rank": 25,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
      "gw": 56,
      "total": 777
-    },
-    {
-     "rank": 25,
-     "team": "MightyGar",
-     "player": "Stephen Lowe",
-     "gw": 34,
-     "total": 773
     }
    ]
   },
@@ -870,31 +870,31 @@
     },
     {
      "rank": 12,
+     "team": "Millennium Falcons",
+     "player": "Jack Richardson",
+     "gw": 45,
+     "total": 726
+    },
+    {
+     "rank": 13,
      "team": "King Scarles",
      "player": "Tom Horsman",
      "gw": 37,
      "total": 717
     },
     {
-     "rank": 13,
+     "rank": 14,
      "team": "Prep Big B",
      "player": "Darren Heath",
      "gw": 42,
      "total": 717
     },
     {
-     "rank": 14,
-     "team": "Millennium Falcons",
-     "player": "Jack Richardson",
-     "gw": 35,
-     "total": 716
-    },
-    {
      "rank": 15,
      "team": "Jimbledon FC",
      "player": "James Martin",
-     "gw": 50,
-     "total": 642
+     "gw": 53,
+     "total": 645
     }
    ]
   }
@@ -2074,23 +2074,23 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 7,
-   "total": 736,
+   "total": 741,
    "chip": null,
    "squad": [
     "Kinsky",
     "Maguire",
     "Gvardiol",
     "Calafiori",
-    "B.Fernandes",
-    "E.Le F\u00e9e",
-    "Rogers",
-    "Ndiaye",
-    "Haaland",
-    "Jo\u00e3o Pedro",
-    "Calvert-Lewin",
-    "Lammens",
     "O'Shea",
     "Ajer",
+    "B.Fernandes",
+    "Ndiaye",
+    "Rogers",
+    "Haaland",
+    "Calvert-Lewin",
+    "Lammens",
+    "E.Le F\u00e9e",
+    "Jo\u00e3o Pedro",
     "Gro\u00df"
    ],
    "captain": "B.Fernandes",
@@ -2113,22 +2113,22 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 8,
-   "total": 722,
+   "total": 723,
    "chip": null,
    "squad": [
     "Raya",
     "Virgil",
-    "Calafiori",
     "De Cuyper",
+    "Calafiori",
     "Diop",
-    "Bruno G.",
+    "van Ewijk",
     "Gro\u00df",
     "B.Fernandes",
     "Cherki",
-    "Hughes",
+    "Bruno G.",
     "Haaland",
     "Dubravka",
-    "van Ewijk",
+    "Hughes",
     "Kusi-Asare",
     "Jo\u00e3o Pedro"
    ],
@@ -2140,8 +2140,8 @@
     "Virgil",
     "Jo\u00e3o Pedro",
     "B.Fernandes",
-    "Cherki",
     "van Ewijk",
+    "Cherki",
     "Dubravka",
     "Kusi-Asare",
     "Hughes",
@@ -2190,22 +2190,22 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 696,
+   "total": 697,
    "chip": null,
    "squad": [
     "Verbruggen",
     "Gu\u00e9hi",
     "Calafiori",
     "Gabriel",
+    "Diop",
     "Rogers",
     "Tavernier",
-    "Mbeumo",
     "Cherki",
-    "Yalcouy\u00e9",
-    "Haaland",
+    "Mbeumo",
     "Evanilson",
+    "Haaland",
     "Dubravka",
-    "Diop",
+    "Yalcouy\u00e9",
     "O'Nien",
     "Neave"
    ],
@@ -2225,22 +2225,22 @@
    "team": "The Goal Hangers",
    "manager": "Nik Barlow",
    "rank": 11,
-   "total": 692,
+   "total": 694,
    "chip": null,
    "squad": [
     "Verbruggen",
     "N.Williams",
     "Konsa",
     "Shaw",
-    "Mbeumo",
+    "Pedro Porro",
     "Semenyo",
     "Rice",
     "Wilson",
-    "Jo\u00e3o Pedro",
+    "Mbeumo",
     "Gy\u00f6keres",
     "Haaland",
     "Dubravka",
-    "Pedro Porro",
+    "Jo\u00e3o Pedro",
     "Gravenberch",
     "Thiaw"
    ],
@@ -2619,9 +2619,47 @@
    ]
   },
   {
+   "team": "Millennium Falcons",
+   "manager": "Jack Richardson",
+   "rank": 12,
+   "total": 726,
+   "chip": null,
+   "squad": [
+    "Petrovi\u0107",
+    "Vuskovic",
+    "De Cuyper",
+    "Gabriel",
+    "Wirtz",
+    "Tavernier",
+    "Gro\u00df",
+    "Barnes",
+    "Evanilson",
+    "Isak",
+    "Muniz",
+    "Raya",
+    "White",
+    "Dewsbury-Hall",
+    "Tarkowski"
+   ],
+   "captain": "Barnes",
+   "differentials_vs_me": [
+    "Raya",
+    "Gabriel",
+    "Tarkowski",
+    "White",
+    "Dewsbury-Hall",
+    "Wirtz",
+    "Muniz",
+    "Vuskovic",
+    "Petrovi\u0107",
+    "Isak",
+    "Gro\u00df"
+   ]
+  },
+  {
    "team": "King Scarles",
    "manager": "Tom Horsman",
-   "rank": 12,
+   "rank": 13,
    "total": 717,
    "chip": null,
    "squad": [
@@ -2658,7 +2696,7 @@
   {
    "team": "Prep Big B",
    "manager": "Darren Heath",
-   "rank": 13,
+   "rank": 14,
    "total": 717,
    "chip": null,
    "squad": [
@@ -2695,48 +2733,10 @@
    ]
   },
   {
-   "team": "Millennium Falcons",
-   "manager": "Jack Richardson",
-   "rank": 14,
-   "total": 716,
-   "chip": null,
-   "squad": [
-    "Petrovi\u0107",
-    "White",
-    "De Cuyper",
-    "Vuskovic",
-    "Tavernier",
-    "Wirtz",
-    "Barnes",
-    "Gro\u00df",
-    "Evanilson",
-    "Muniz",
-    "Isak",
-    "Raya",
-    "Gabriel",
-    "Dewsbury-Hall",
-    "Tarkowski"
-   ],
-   "captain": "Barnes",
-   "differentials_vs_me": [
-    "Raya",
-    "Gabriel",
-    "Tarkowski",
-    "White",
-    "Dewsbury-Hall",
-    "Wirtz",
-    "Muniz",
-    "Vuskovic",
-    "Petrovi\u0107",
-    "Isak",
-    "Gro\u00df"
-   ]
-  },
-  {
    "team": "Jimbledon FC",
    "manager": "James Martin",
    "rank": 15,
-   "total": 642,
+   "total": 645,
    "chip": null,
    "squad": [
     "Kelleher",
@@ -2747,12 +2747,12 @@
     "Diop",
     "Semenyo",
     "Rice",
-    "Jo\u00e3o Pedro",
+    "Janelt",
     "Haaland",
     "Calvert-Lewin",
     "Dubravka",
     "Xhaka",
-    "Janelt",
+    "Jo\u00e3o Pedro",
     "Bruno G."
    ],
    "captain": "Jo\u00e3o Pedro",
@@ -2763,8 +2763,8 @@
     "O'Reilly",
     "Virgil",
     "Kerkez",
-    "Jo\u00e3o Pedro",
     "Janelt",
+    "Jo\u00e3o Pedro",
     "Bruno G.",
     "Semenyo",
     "Rice",
@@ -3667,6 +3667,24 @@
    "i_own": false
   },
   {
+   "name": "White",
+   "team": "ARS",
+   "pos": "DEF",
+   "price": 5.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.4,
+   "i_own": false
+  },
+  {
+   "name": "Muniz",
+   "team": "FUL",
+   "pos": "FWD",
+   "price": 5.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.9,
+   "i_own": false
+  },
+  {
    "name": "Kostoulas",
    "team": "BHA",
    "pos": "FWD",
@@ -3709,24 +3727,6 @@
    "price": 5.5,
    "owned_in_league_pct": 4.0,
    "owned_globally_pct": 2.3,
-   "i_own": false
-  },
-  {
-   "name": "White",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 5.3,
-   "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.4,
-   "i_own": false
-  },
-  {
-   "name": "Muniz",
-   "team": "FUL",
-   "pos": "FWD",
-   "price": 5.3,
-   "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 0.9,
    "i_own": false
   },
   {
