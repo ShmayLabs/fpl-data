@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-07T00:21:30Z",
+ "generated_utc": "2026-12-07T00:43:49Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -335,7 +335,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 43.9,
+   "owned_by": 43.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1676,7 +1676,7 @@
    "pos": "MID",
    "price": 11.6,
    "points": 16,
-   "owned_by": 20.2
+   "owned_by": 20.3
   },
   {
    "name": "Cunha",
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 43.9,
+   "owned_globally_pct": 43.8,
    "i_own": true
   },
   {
@@ -3006,7 +3006,7 @@
    "pos": "MID",
    "price": 11.6,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.2,
+   "owned_globally_pct": 20.3,
    "i_own": false
   },
   {
