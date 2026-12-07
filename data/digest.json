@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-07T03:20:07Z",
+ "generated_utc": "2026-12-07T07:42:02Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": false,
@@ -259,7 +259,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.3,
-   "owned_by": 24.1,
+   "owned_by": 24.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -468,7 +468,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 21.0,
+   "owned_by": 21.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -506,7 +506,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 42.1,
+   "owned_by": 42.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1708,7 +1708,7 @@
    "pos": "FWD",
    "price": 6.3,
    "points": 13,
-   "owned_by": 23.9
+   "owned_by": 24.0
   },
   {
    "name": "Yeremy",
@@ -2808,7 +2808,7 @@
    "pos": "FWD",
    "price": 7.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 33.6,
+   "owned_globally_pct": 33.5,
    "i_own": false
   },
   {
@@ -2826,7 +2826,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 48.2,
+   "owned_globally_pct": 48.1,
    "i_own": false
   },
   {
@@ -2835,7 +2835,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 42.1,
+   "owned_globally_pct": 42.0,
    "i_own": true
   },
   {
@@ -2853,7 +2853,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 33.0,
+   "owned_globally_pct": 33.1,
    "i_own": false
   },
   {
@@ -2871,7 +2871,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 21.0,
+   "owned_globally_pct": 21.1,
    "i_own": true
   },
   {
@@ -2916,7 +2916,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 24.1,
+   "owned_globally_pct": 24.2,
    "i_own": true
   },
   {
@@ -2925,7 +2925,7 @@
    "pos": "FWD",
    "price": 6.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 23.9,
+   "owned_globally_pct": 24.0,
    "i_own": false
   },
   {
@@ -3141,7 +3141,7 @@
    "pos": "MID",
    "price": 7.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 21.7,
+   "owned_globally_pct": 21.6,
    "i_own": false
   },
   {
