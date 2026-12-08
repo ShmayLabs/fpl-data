@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-08T01:47:23Z",
+ "generated_utc": "2026-12-08T07:33:15Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": true,
@@ -354,7 +354,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 7.0,
-   "owned_by": 38.0,
+   "owned_by": 37.9,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -468,7 +468,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 21.4,
+   "owned_by": 21.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -487,7 +487,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.7,
-   "owned_by": 13.3,
+   "owned_by": 13.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -506,7 +506,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 41.9,
+   "owned_by": 41.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1780,7 +1780,7 @@
    "pos": "FWD",
    "price": 7.7,
    "points": 9,
-   "owned_by": 6.2
+   "owned_by": 6.3
   },
   {
    "name": "Verbruggen",
@@ -1796,7 +1796,7 @@
    "pos": "DEF",
    "price": 5.4,
    "points": 9,
-   "owned_by": 12.1
+   "owned_by": 12.2
   },
   {
    "name": "Roefs",
@@ -2817,7 +2817,7 @@
    "pos": "MID",
    "price": 7.0,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 38.0,
+   "owned_globally_pct": 37.9,
    "i_own": true
   },
   {
@@ -2835,7 +2835,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 41.9,
+   "owned_globally_pct": 41.8,
    "i_own": true
   },
   {
@@ -2853,7 +2853,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 33.3,
+   "owned_globally_pct": 33.4,
    "i_own": false
   },
   {
@@ -2871,7 +2871,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 21.4,
+   "owned_globally_pct": 21.5,
    "i_own": true
   },
   {
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 7.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 13.3,
+   "owned_globally_pct": 13.2,
    "i_own": true
   },
   {
@@ -3033,7 +3033,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.1,
+   "owned_globally_pct": 12.2,
    "i_own": false
   },
   {
@@ -3258,7 +3258,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.1,
+   "owned_globally_pct": 5.2,
    "i_own": false
   },
   {
