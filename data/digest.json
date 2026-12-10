@@ -3,7 +3,7 @@
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-10T10:51:48Z",
+ "generated_utc": "2026-12-10T11:14:06Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": true,
@@ -336,7 +336,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 42.9,
+   "owned_by": 42.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1797,7 +1797,7 @@
    "pos": "DEF",
    "price": 5.4,
    "points": 9,
-   "owned_by": 12.3
+   "owned_by": 12.4
   },
   {
    "name": "Roefs",
@@ -2845,7 +2845,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 42.9,
+   "owned_globally_pct": 42.8,
    "i_own": true
   },
   {
@@ -3034,7 +3034,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.3,
+   "owned_globally_pct": 12.4,
    "i_own": false
   },
   {
@@ -3088,7 +3088,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 9.2,
+   "owned_globally_pct": 9.1,
    "i_own": false
   },
   {
