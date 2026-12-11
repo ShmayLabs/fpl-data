@@ -3,7 +3,7 @@
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-11T21:04:39Z",
+ "generated_utc": "2026-12-11T21:27:03Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": true,
@@ -241,7 +241,7 @@
    "team": "BHA",
    "pos": "GK",
    "price": 4.8,
-   "owned_by": 27.0,
+   "owned_by": 27.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -412,7 +412,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.8,
-   "owned_by": 30.8,
+   "owned_by": 30.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1789,7 +1789,7 @@
    "pos": "GK",
    "price": 4.8,
    "points": 9,
-   "owned_by": 27.0
+   "owned_by": 27.1
   },
   {
    "name": "Vuskovic",
@@ -2791,7 +2791,7 @@
    "pos": "FWD",
    "price": 6.8,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 30.8,
+   "owned_globally_pct": 30.7,
    "i_own": true
   },
   {
@@ -2809,7 +2809,7 @@
    "pos": "FWD",
    "price": 7.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 32.3,
+   "owned_globally_pct": 32.2,
    "i_own": false
   },
   {
@@ -2854,7 +2854,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 34.7,
+   "owned_globally_pct": 34.8,
    "i_own": false
   },
   {
@@ -2863,7 +2863,7 @@
    "pos": "GK",
    "price": 4.8,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 27.0,
+   "owned_globally_pct": 27.1,
    "i_own": true
   },
   {
@@ -2935,7 +2935,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 17.4,
+   "owned_globally_pct": 17.5,
    "i_own": false
   },
   {
@@ -3403,7 +3403,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.5,
+   "owned_globally_pct": 1.6,
    "i_own": false
   },
   {
