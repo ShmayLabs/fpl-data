@@ -3,7 +3,7 @@
   "PRICE FALL: Rogers dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-11T22:56:40Z",
+ "generated_utc": "2026-12-11T23:19:05Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": true,
@@ -279,7 +279,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 52.7,
+   "owned_by": 52.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -336,7 +336,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 41.4,
+   "owned_by": 41.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1837,7 +1837,7 @@
    "pos": "MID",
    "price": 5.1,
    "points": 8,
-   "owned_by": 4.4
+   "owned_by": 4.5
   },
   {
    "name": "Barry",
@@ -2800,7 +2800,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 52.7,
+   "owned_globally_pct": 52.8,
    "i_own": true
   },
   {
@@ -2845,7 +2845,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 41.4,
+   "owned_globally_pct": 41.3,
    "i_own": true
   },
   {
@@ -3655,7 +3655,7 @@
    "pos": "MID",
    "price": 5.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.4,
+   "owned_globally_pct": 4.5,
    "i_own": false
   },
   {
