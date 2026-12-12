@@ -4,7 +4,7 @@
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-12T11:43:29Z",
+ "generated_utc": "2026-12-12T12:05:55Z",
  "next_gw": 15,
  "next_deadline_utc": "2026-12-12T13:30:00Z",
  "gw_finished": true,
@@ -337,7 +337,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 40.2,
+   "owned_by": 40.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -470,7 +470,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 24.6,
+   "owned_by": 24.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -508,7 +508,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.6,
-   "owned_by": 40.5,
+   "owned_by": 40.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1782,7 +1782,7 @@
    "pos": "FWD",
    "price": 7.7,
    "points": 9,
-   "owned_by": 7.3
+   "owned_by": 7.4
   },
   {
    "name": "Verbruggen",
@@ -2837,7 +2837,7 @@
    "pos": "DEF",
    "price": 5.6,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 40.5,
+   "owned_globally_pct": 40.4,
    "i_own": true
   },
   {
@@ -2846,7 +2846,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 40.2,
+   "owned_globally_pct": 40.1,
    "i_own": true
   },
   {
@@ -2855,7 +2855,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 35.7,
+   "owned_globally_pct": 35.8,
    "i_own": false
   },
   {
@@ -2873,7 +2873,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 24.6,
+   "owned_globally_pct": 24.7,
    "i_own": true
   },
   {
@@ -2891,7 +2891,7 @@
    "pos": "DEF",
    "price": 4.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 20.5,
+   "owned_globally_pct": 20.4,
    "i_own": false
   },
   {
@@ -3044,7 +3044,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 16.4,
+   "owned_globally_pct": 16.5,
    "i_own": false
   },
   {
