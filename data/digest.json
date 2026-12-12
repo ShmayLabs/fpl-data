@@ -1,28 +1,40 @@
 {
  "SQUAD_ALERTS_READ_THIS_FIRST": [
-  "PRICE FALL: Rogers dropped \u00a30.1m this gameweek.",
-  "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek.",
-  "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek."
+  "NOT YET PLAYED: Verbruggen (BHA) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: De Cuyper (BHA) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Gibbs-White (NFO) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Tavernier (BOU) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: \u00d8degaard (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Haaland (MCI) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Evanilson (BOU) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Tzolakis (HUL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Muharemovi\u0107 (LEE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Bogle (LEE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-12T14:03:08Z",
- "next_gw": 15,
- "next_deadline_utc": "2026-12-12T13:30:00Z",
- "gw_finished": true,
- "squad_from_gw": 14,
+ "generated_utc": "2026-12-12T14:25:50Z",
+ "next_gw": 16,
+ "next_deadline_utc": "2026-12-19T11:00:00Z",
+ "gw_finished": false,
+ "squad_from_gw": 15,
  "entry_history": {
-  "event": 14,
-  "points": 48,
+  "event": 15,
+  "points": 0,
   "total_points": 829,
-  "rank": 5327688,
-  "rank_sort": 5350310,
+  "rank": null,
+  "rank_sort": null,
   "overall_rank": 1050981,
-  "percentile_rank": 50,
-  "overall_rank_percentage": "9",
+  "percentile_rank": null,
+  "overall_rank_percentage": null,
   "bank": 16,
-  "value": 1018,
+  "value": 1019,
   "event_transfers": 1,
   "event_transfers_cost": 0,
-  "points_on_bench": 17
+  "points_on_bench": 0
  },
  "season_history": [
   {
@@ -234,6 +246,21 @@
    "event_transfers": 1,
    "event_transfers_cost": 0,
    "points_on_bench": 17
+  },
+  {
+   "event": 15,
+   "points": 0,
+   "total_points": 829,
+   "rank": null,
+   "rank_sort": null,
+   "overall_rank": 1050981,
+   "percentile_rank": null,
+   "overall_rank_percentage": null,
+   "bank": 16,
+   "value": 1019,
+   "event_transfers": 1,
+   "event_transfers_cost": 0,
+   "points_on_bench": 0
   }
  ],
  "squad": [
@@ -249,12 +276,31 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 9,
-   "gw_minutes": 90,
-   "form": "5.8",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "4.6",
    "total_points": 80,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.7,
+   "owned_by": 53.2,
+   "is_captain": false,
+   "is_vice": true,
+   "on_bench": false,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "2.8",
+   "total_points": 89,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Van Hecke",
@@ -268,88 +314,50 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
-   "form": "3.8",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "3.0",
    "total_points": 72,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
-   "name": "De Cuyper",
-   "team": "BHA",
+   "name": "Calafiori",
+   "team": "ARS",
    "pos": "DEF",
-   "price": 5.7,
-   "owned_by": 53.2,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 6,
-   "gw_minutes": 67,
-   "form": "3.5",
-   "total_points": 89,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "Muharemovi\u0107",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 5.3,
-   "owned_by": 11.3,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 4,
-   "gw_minutes": 90,
-   "form": "3.8",
-   "total_points": 71,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "Bogle",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 4.9,
-   "owned_by": 11.4,
+   "price": 5.6,
+   "owned_by": 40.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
-   "form": "2.8",
-   "total_points": 69,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "0.6",
+   "total_points": 60,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
-   "name": "Rogers",
-   "team": "CHE",
+   "name": "Gibbs-White",
+   "team": "NFO",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 39.6,
+   "owned_by": 17.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
    "status": "a",
-   "chance_next": null,
+   "chance_next": 100,
    "news": "",
-   "gw_points": 3,
-   "gw_minutes": 90,
-   "form": "3.0",
-   "total_points": 64,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "5.2",
+   "total_points": 65,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Tavernier",
@@ -357,18 +365,18 @@
    "pos": "MID",
    "price": 7.0,
    "owned_by": 35.4,
-   "is_captain": true,
+   "is_captain": false,
    "is_vice": false,
    "on_bench": false,
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 75,
-   "form": "5.2",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "4.2",
    "total_points": 79,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "\u00d8degaard",
@@ -382,12 +390,31 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 61,
-   "form": "2.5",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "2.0",
    "total_points": 60,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "Barnes",
+   "team": "NEW",
+   "pos": "MID",
+   "price": 6.4,
+   "owned_by": 25.3,
+   "is_captain": false,
+   "is_vice": false,
+   "on_bench": false,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "6.6",
+   "total_points": 77,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Haaland",
@@ -395,18 +422,18 @@
    "pos": "FWD",
    "price": 15.8,
    "owned_by": 77.5,
-   "is_captain": false,
-   "is_vice": true,
+   "is_captain": true,
+   "is_vice": false,
    "on_bench": false,
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 6,
-   "gw_minutes": 90,
-   "form": "6.2",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "5.0",
    "total_points": 95,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Evanilson",
@@ -420,12 +447,12 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
-   "form": "4.2",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "3.4",
    "total_points": 78,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Barry",
@@ -439,12 +466,12 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 8,
-   "gw_minutes": 90,
-   "form": "4.2",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "3.4",
    "total_points": 72,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Tzolakis",
@@ -454,35 +481,35 @@
    "owned_by": 14.3,
    "is_captain": false,
    "is_vice": false,
-   "on_bench": true,
+   "on_bench": false,
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 11,
-   "gw_minutes": 90,
-   "form": "6.2",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "5.0",
    "total_points": 74,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
-   "name": "Barnes",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 6.4,
-   "owned_by": 25.2,
+   "name": "Muharemovi\u0107",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 5.3,
+   "owned_by": 11.3,
    "is_captain": false,
    "is_vice": false,
-   "on_bench": true,
+   "on_bench": false,
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
-   "form": "8.2",
-   "total_points": 77,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "3.0",
+   "total_points": 71,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Mbeumo",
@@ -492,35 +519,35 @@
    "owned_by": 12.7,
    "is_captain": false,
    "is_vice": false,
-   "on_bench": true,
+   "on_bench": false,
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 75,
-   "form": "2.0",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "1.6",
    "total_points": 54,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
-   "name": "Calafiori",
-   "team": "ARS",
+   "name": "Bogle",
+   "team": "LEE",
    "pos": "DEF",
-   "price": 5.6,
-   "owned_by": 40.3,
+   "price": 4.9,
+   "owned_by": 11.4,
    "is_captain": false,
    "is_vice": false,
-   "on_bench": true,
+   "on_bench": false,
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 60,
-   "form": "0.8",
-   "total_points": 60,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "2.2",
+   "total_points": 69,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   }
  ],
  "flagged_players": [],
@@ -533,77 +560,77 @@
      "rank": 1,
      "team": "Bayer Neverlusen",
      "player": "Jamie Mourant",
-     "gw": 61,
+     "gw": 0,
      "total": 846
     },
     {
      "rank": 2,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 48,
+     "gw": 0,
      "total": 829
     },
     {
      "rank": 3,
      "team": "HaCunha Matata",
      "player": "Oliver Norris",
-     "gw": 44,
+     "gw": 0,
      "total": 826
     },
     {
      "rank": 4,
      "team": "I\u2019m a Baleba",
      "player": "Tom Healey",
-     "gw": 38,
+     "gw": 0,
      "total": 808
     },
     {
      "rank": 5,
      "team": "Tics Champs By Xmas",
      "player": "Kieron Murphy",
-     "gw": 34,
+     "gw": 0,
      "total": 770
     },
     {
      "rank": 6,
      "team": "Class of 94",
      "player": "Dan Healey",
-     "gw": 32,
+     "gw": 0,
      "total": 766
     },
     {
      "rank": 7,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 68,
+     "gw": 0,
      "total": 741
     },
     {
      "rank": 8,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 48,
+     "gw": 0,
      "total": 723
     },
     {
      "rank": 9,
      "team": "hitmeinthesaka",
      "player": "Liam Fearnley",
-     "gw": 45,
+     "gw": 0,
      "total": 704
     },
     {
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 46,
+     "gw": 0,
      "total": 697
     },
     {
      "rank": 11,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 46,
+     "gw": 0,
      "total": 694
     }
    ]
@@ -616,175 +643,175 @@
      "rank": 1,
      "team": "HMH Ath",
      "player": "Craig Hughes",
-     "gw": 57,
+     "gw": 0,
      "total": 884
     },
     {
      "rank": 2,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 36,
+     "gw": 0,
      "total": 866
     },
     {
      "rank": 3,
      "team": "ChickenTikka Mangala",
      "player": "James Davies",
-     "gw": 79,
+     "gw": 0,
      "total": 861
     },
     {
      "rank": 4,
      "team": "Expected Toulouse",
      "player": "Joe McClelland",
-     "gw": 47,
+     "gw": 0,
      "total": 853
     },
     {
      "rank": 5,
      "team": "Kash FC",
      "player": "Prakash Shan",
-     "gw": 42,
+     "gw": 0,
      "total": 852
     },
     {
      "rank": 6,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 38,
+     "gw": 0,
      "total": 837
     },
     {
      "rank": 7,
      "team": "Paul's Team",
      "player": "Paul Larkin",
-     "gw": 57,
+     "gw": 0,
      "total": 835
     },
     {
      "rank": 8,
      "team": "Matt's Team",
      "player": "Matt Lowe",
-     "gw": 45,
+     "gw": 0,
      "total": 834
     },
     {
      "rank": 9,
      "team": "Not too Xabi",
      "player": "Niall Walsh",
-     "gw": 30,
+     "gw": 0,
      "total": 829
     },
     {
      "rank": 10,
      "team": "Spring Thyme Rovers",
      "player": "Derek Holden",
-     "gw": 64,
+     "gw": 0,
      "total": 829
     },
     {
-     "rank": 10,
+     "rank": 11,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 48,
+     "gw": 0,
      "total": 829
     },
     {
      "rank": 12,
      "team": "Man (Zambi) On",
      "player": "Liam Brockhurst",
-     "gw": 40,
+     "gw": 0,
      "total": 825
     },
     {
      "rank": 13,
      "team": "L&K 11",
      "player": "Lee Gorman",
-     "gw": 33,
+     "gw": 0,
      "total": 818
     },
     {
      "rank": 14,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
-     "gw": 65,
+     "gw": 0,
      "total": 818
     },
     {
      "rank": 15,
      "team": "Blind Faith",
      "player": "Janied Inayat",
-     "gw": 46,
+     "gw": 0,
      "total": 816
     },
     {
      "rank": 16,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 39,
+     "gw": 0,
      "total": 806
     },
     {
      "rank": 17,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 77,
+     "gw": 0,
      "total": 806
     },
     {
      "rank": 18,
      "team": "Ctrl Alt De Ligt",
      "player": "Ian Cox",
-     "gw": 56,
+     "gw": 0,
      "total": 800
     },
     {
      "rank": 19,
      "team": "How I met your mata",
      "player": "Paul Gittins",
-     "gw": 45,
+     "gw": 0,
      "total": 796
     },
     {
      "rank": 20,
-     "team": "Grab your Jacquet",
-     "player": "Jon Marlow",
-     "gw": 49,
+     "team": "Crew Alexander",
+     "player": "Alex Brumby",
+     "gw": 0,
      "total": 791
     },
     {
      "rank": 21,
-     "team": "Crew Alexander",
-     "player": "Alex Brumby",
-     "gw": 52,
+     "team": "Grab your Jacquet",
+     "player": "Jon Marlow",
+     "gw": 0,
      "total": 791
     },
     {
      "rank": 22,
      "team": "Boundary Park Blues",
      "player": "Ben McNamara",
-     "gw": 34,
+     "gw": 0,
      "total": 788
     },
     {
      "rank": 23,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
-     "gw": 43,
+     "gw": 0,
      "total": 782
     },
     {
      "rank": 24,
      "team": "Who ate all Depays",
      "player": "Saf Benzair",
-     "gw": 77,
+     "gw": 0,
      "total": 779
     },
     {
      "rank": 25,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 56,
+     "gw": 0,
      "total": 777
     }
    ]
@@ -797,156 +824,112 @@
      "rank": 1,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 38,
+     "gw": 0,
      "total": 837
     },
     {
      "rank": 2,
      "team": "JTindall Solo Album",
      "player": "Niall Ballinger",
-     "gw": 38,
+     "gw": 0,
      "total": 831
     },
     {
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 48,
+     "gw": 0,
      "total": 829
     },
     {
      "rank": 4,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 77,
+     "gw": 0,
      "total": 806
     },
     {
      "rank": 5,
      "team": "Tzolis and Gromit",
      "player": "Alex Midmore",
-     "gw": 35,
+     "gw": 0,
      "total": 803
     },
     {
      "rank": 6,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 37,
+     "gw": 0,
      "total": 802
     },
     {
      "rank": 7,
      "team": "Norris FC",
      "player": "Rob Norris",
-     "gw": 39,
+     "gw": 0,
      "total": 797
     },
     {
      "rank": 8,
      "team": "Tramontozpor",
      "player": "Kwadwo David",
-     "gw": 46,
+     "gw": 0,
      "total": 793
     },
     {
      "rank": 9,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
-     "gw": 40,
+     "gw": 0,
      "total": 791
     },
     {
      "rank": 10,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 56,
+     "gw": 0,
      "total": 777
     },
     {
      "rank": 11,
      "team": "RebellTeam",
      "player": "Santi Rebella",
-     "gw": 60,
+     "gw": 0,
      "total": 735
     },
     {
      "rank": 12,
      "team": "Millennium Falcons",
      "player": "Jack Richardson",
-     "gw": 45,
+     "gw": 0,
      "total": 726
     },
     {
      "rank": 13,
      "team": "King Scarles",
      "player": "Tom Horsman",
-     "gw": 37,
+     "gw": 0,
      "total": 717
     },
     {
      "rank": 14,
      "team": "Prep Big B",
      "player": "Darren Heath",
-     "gw": 42,
+     "gw": 0,
      "total": 717
     },
     {
      "rank": 15,
      "team": "Jimbledon FC",
      "player": "James Martin",
-     "gw": 53,
+     "gw": 0,
      "total": 645
     }
    ]
   }
  ],
  "fixtures_next_6": {
-  "FUL": [
-   {
-    "gw": 15,
-    "opp": "BRE",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 16,
-    "opp": "LEE",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "BHA",
-    "ha": "H",
-    "difficulty": 4
-   },
-   {
-    "gw": 18,
-    "opp": "ARS",
-    "ha": "H",
-    "difficulty": 4
-   },
-   {
-    "gw": 19,
-    "opp": "NFO",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 20,
-    "opp": "TOT",
-    "ha": "H",
-    "difficulty": 3
-   }
-  ],
   "BRE": [
-   {
-    "gw": 15,
-    "opp": "FUL",
-    "ha": "A",
-    "difficulty": 3
-   },
    {
     "gw": 16,
     "opp": "NEW",
@@ -976,54 +959,16 @@
     "opp": "ARS",
     "ha": "A",
     "difficulty": 5
-   }
-  ],
-  "IPS": [
-   {
-    "gw": 15,
-    "opp": "NEW",
-    "ha": "H",
-    "difficulty": 3
    },
    {
-    "gw": 16,
+    "gw": 21,
     "opp": "BHA",
-    "ha": "A",
-    "difficulty": 4
-   },
-   {
-    "gw": 17,
-    "opp": "BRE",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "CHE",
     "ha": "H",
     "difficulty": 4
-   },
-   {
-    "gw": 19,
-    "opp": "ARS",
-    "ha": "A",
-    "difficulty": 5
-   },
-   {
-    "gw": 20,
-    "opp": "COV",
-    "ha": "H",
-    "difficulty": 2
    }
   ],
   "NEW": [
    {
-    "gw": 15,
-    "opp": "IPS",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
     "gw": 16,
     "opp": "BRE",
     "ha": "A",
@@ -1052,206 +997,16 @@
     "opp": "MUN",
     "ha": "A",
     "difficulty": 3
-   }
-  ],
-  "LIV": [
-   {
-    "gw": 15,
-    "opp": "LEE",
-    "ha": "H",
-    "difficulty": 3
    },
    {
-    "gw": 16,
-    "opp": "TOT",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "HUL",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 18,
-    "opp": "AVL",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "COV",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 20,
-    "opp": "SUN",
-    "ha": "A",
-    "difficulty": 3
-   }
-  ],
-  "LEE": [
-   {
-    "gw": 15,
-    "opp": "LIV",
-    "ha": "A",
-    "difficulty": 4
-   },
-   {
-    "gw": 16,
+    "gw": 21,
     "opp": "FUL",
     "ha": "H",
     "difficulty": 2
-   },
-   {
-    "gw": 17,
-    "opp": "AVL",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "HUL",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 19,
-    "opp": "EVE",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 20,
-    "opp": "MCI",
-    "ha": "H",
-    "difficulty": 4
-   }
-  ],
-  "MCI": [
-   {
-    "gw": 15,
-    "opp": "CHE",
-    "ha": "H",
-    "difficulty": 4
-   },
-   {
-    "gw": 16,
-    "opp": "HUL",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 17,
-    "opp": "NEW",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "EVE",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "TOT",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 20,
-    "opp": "LEE",
-    "ha": "A",
-    "difficulty": 3
-   }
-  ],
-  "CHE": [
-   {
-    "gw": 15,
-    "opp": "MCI",
-    "ha": "A",
-    "difficulty": 5
-   },
-   {
-    "gw": 16,
-    "opp": "AVL",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "COV",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 18,
-    "opp": "IPS",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 19,
-    "opp": "NEW",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 20,
-    "opp": "CRY",
-    "ha": "A",
-    "difficulty": 2
-   }
-  ],
-  "ARS": [
-   {
-    "gw": 15,
-    "opp": "BOU",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 16,
-    "opp": "MUN",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "CRY",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 18,
-    "opp": "FUL",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "IPS",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 20,
-    "opp": "BRE",
-    "ha": "H",
-    "difficulty": 3
    }
   ],
   "BOU": [
    {
-    "gw": 15,
-    "opp": "ARS",
-    "ha": "A",
-    "difficulty": 5
-   },
-   {
     "gw": 16,
     "opp": "COV",
     "ha": "H",
@@ -1280,168 +1035,16 @@
     "opp": "BHA",
     "ha": "A",
     "difficulty": 4
-   }
-  ],
-  "BHA": [
-   {
-    "gw": 15,
-    "opp": "EVE",
-    "ha": "H",
-    "difficulty": 3
    },
    {
-    "gw": 16,
+    "gw": 21,
     "opp": "IPS",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 17,
-    "opp": "FUL",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "TOT",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "MUN",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 20,
-    "opp": "BOU",
-    "ha": "H",
-    "difficulty": 3
-   }
-  ],
-  "EVE": [
-   {
-    "gw": 15,
-    "opp": "BHA",
-    "ha": "A",
-    "difficulty": 4
-   },
-   {
-    "gw": 16,
-    "opp": "NFO",
-    "ha": "A",
-    "difficulty": 2
-   },
-   {
-    "gw": 17,
-    "opp": "SUN",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 18,
-    "opp": "MCI",
-    "ha": "H",
-    "difficulty": 4
-   },
-   {
-    "gw": 19,
-    "opp": "LEE",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 20,
-    "opp": "AVL",
-    "ha": "H",
-    "difficulty": 3
-   }
-  ],
-  "SUN": [
-   {
-    "gw": 15,
-    "opp": "NFO",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 16,
-    "opp": "CRY",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 17,
-    "opp": "EVE",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "MUN",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "HUL",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 20,
-    "opp": "LIV",
-    "ha": "H",
-    "difficulty": 4
-   }
-  ],
-  "NFO": [
-   {
-    "gw": 15,
-    "opp": "SUN",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 16,
-    "opp": "EVE",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "MUN",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "NEW",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 19,
-    "opp": "FUL",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 20,
-    "opp": "HUL",
     "ha": "H",
     "difficulty": 2
    }
   ],
   "COV": [
    {
-    "gw": 15,
-    "opp": "AVL",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
     "gw": 16,
     "opp": "BOU",
     "ha": "A",
@@ -1470,129 +1073,129 @@
     "opp": "IPS",
     "ha": "A",
     "difficulty": 2
+   },
+   {
+    "gw": 21,
+    "opp": "EVE",
+    "ha": "H",
+    "difficulty": 3
    }
   ],
-  "AVL": [
+  "LEE": [
    {
-    "gw": 15,
-    "opp": "COV",
-    "ha": "A",
+    "gw": 16,
+    "opp": "FUL",
+    "ha": "H",
     "difficulty": 2
    },
    {
-    "gw": 16,
-    "opp": "CHE",
-    "ha": "A",
-    "difficulty": 4
-   },
-   {
     "gw": 17,
-    "opp": "LEE",
-    "ha": "H",
+    "opp": "AVL",
+    "ha": "A",
     "difficulty": 3
    },
    {
     "gw": 18,
-    "opp": "LIV",
+    "opp": "HUL",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 19,
+    "opp": "EVE",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 20,
+    "opp": "MCI",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 21,
+    "opp": "TOT",
+    "ha": "A",
+    "difficulty": 3
+   }
+  ],
+  "FUL": [
+   {
+    "gw": 16,
+    "opp": "LEE",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
+    "opp": "BHA",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 18,
+    "opp": "ARS",
     "ha": "H",
     "difficulty": 4
    },
    {
     "gw": 19,
-    "opp": "BOU",
+    "opp": "NFO",
     "ha": "A",
-    "difficulty": 4
+    "difficulty": 2
    },
    {
     "gw": 20,
+    "opp": "TOT",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "NEW",
+    "ha": "A",
+    "difficulty": 3
+   }
+  ],
+  "MCI": [
+   {
+    "gw": 16,
+    "opp": "HUL",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 17,
+    "opp": "NEW",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
     "opp": "EVE",
     "ha": "A",
     "difficulty": 3
-   }
-  ],
-  "CRY": [
-   {
-    "gw": 15,
-    "opp": "MUN",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 16,
-    "opp": "SUN",
-    "ha": "A",
-    "difficulty": 3
-   },
-   {
-    "gw": 17,
-    "opp": "ARS",
-    "ha": "H",
-    "difficulty": 4
-   },
-   {
-    "gw": 18,
-    "opp": "BOU",
-    "ha": "H",
-    "difficulty": 3
    },
    {
     "gw": 19,
-    "opp": "BRE",
-    "ha": "A",
-    "difficulty": 4
+    "opp": "TOT",
+    "ha": "H",
+    "difficulty": 3
    },
    {
     "gw": 20,
-    "opp": "CHE",
-    "ha": "H",
-    "difficulty": 4
-   }
-  ],
-  "MUN": [
-   {
-    "gw": 15,
-    "opp": "CRY",
+    "opp": "LEE",
     "ha": "A",
-    "difficulty": 2
+    "difficulty": 3
    },
    {
-    "gw": 16,
-    "opp": "ARS",
-    "ha": "A",
-    "difficulty": 5
-   },
-   {
-    "gw": 17,
+    "gw": 21,
     "opp": "NFO",
-    "ha": "H",
-    "difficulty": 3
-   },
-   {
-    "gw": 18,
-    "opp": "SUN",
-    "ha": "H",
-    "difficulty": 2
-   },
-   {
-    "gw": 19,
-    "opp": "BHA",
-    "ha": "A",
-    "difficulty": 4
-   },
-   {
-    "gw": 20,
-    "opp": "NEW",
     "ha": "H",
     "difficulty": 3
    }
   ],
   "HUL": [
-   {
-    "gw": 15,
-    "opp": "TOT",
-    "ha": "H",
-    "difficulty": 3
-   },
    {
     "gw": 16,
     "opp": "MCI",
@@ -1622,15 +1225,53 @@
     "opp": "NFO",
     "ha": "A",
     "difficulty": 2
+   },
+   {
+    "gw": 21,
+    "opp": "ARS",
+    "ha": "H",
+    "difficulty": 4
    }
   ],
-  "TOT": [
+  "LIV": [
    {
-    "gw": 15,
+    "gw": 16,
+    "opp": "TOT",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
     "opp": "HUL",
     "ha": "A",
     "difficulty": 2
    },
+   {
+    "gw": 18,
+    "opp": "AVL",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "COV",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 20,
+    "opp": "SUN",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "CRY",
+    "ha": "H",
+    "difficulty": 2
+   }
+  ],
+  "TOT": [
    {
     "gw": 16,
     "opp": "LIV",
@@ -1660,211 +1301,396 @@
     "opp": "FUL",
     "ha": "A",
     "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "LEE",
+    "ha": "H",
+    "difficulty": 3
+   }
+  ],
+  "BHA": [
+   {
+    "gw": 16,
+    "opp": "IPS",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 17,
+    "opp": "FUL",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "TOT",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "MUN",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 20,
+    "opp": "BOU",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "BRE",
+    "ha": "A",
+    "difficulty": 4
+   }
+  ],
+  "IPS": [
+   {
+    "gw": 16,
+    "opp": "BHA",
+    "ha": "A",
+    "difficulty": 4
+   },
+   {
+    "gw": 17,
+    "opp": "BRE",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "CHE",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 19,
+    "opp": "ARS",
+    "ha": "A",
+    "difficulty": 5
+   },
+   {
+    "gw": 20,
+    "opp": "COV",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 21,
+    "opp": "BOU",
+    "ha": "A",
+    "difficulty": 4
+   }
+  ],
+  "NFO": [
+   {
+    "gw": 16,
+    "opp": "EVE",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
+    "opp": "MUN",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "NEW",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "FUL",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 20,
+    "opp": "HUL",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 21,
+    "opp": "MCI",
+    "ha": "A",
+    "difficulty": 5
+   }
+  ],
+  "EVE": [
+   {
+    "gw": 16,
+    "opp": "NFO",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 17,
+    "opp": "SUN",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 18,
+    "opp": "MCI",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 19,
+    "opp": "LEE",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 20,
+    "opp": "AVL",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "COV",
+    "ha": "A",
+    "difficulty": 2
+   }
+  ],
+  "SUN": [
+   {
+    "gw": 16,
+    "opp": "CRY",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 17,
+    "opp": "EVE",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "MUN",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "HUL",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 20,
+    "opp": "LIV",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 21,
+    "opp": "CHE",
+    "ha": "A",
+    "difficulty": 4
+   }
+  ],
+  "CRY": [
+   {
+    "gw": 16,
+    "opp": "SUN",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
+    "opp": "ARS",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 18,
+    "opp": "BOU",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "BRE",
+    "ha": "A",
+    "difficulty": 4
+   },
+   {
+    "gw": 20,
+    "opp": "CHE",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 21,
+    "opp": "LIV",
+    "ha": "A",
+    "difficulty": 4
+   }
+  ],
+  "ARS": [
+   {
+    "gw": 16,
+    "opp": "MUN",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
+    "opp": "CRY",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 18,
+    "opp": "FUL",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 19,
+    "opp": "IPS",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 20,
+    "opp": "BRE",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "HUL",
+    "ha": "A",
+    "difficulty": 2
+   }
+  ],
+  "MUN": [
+   {
+    "gw": 16,
+    "opp": "ARS",
+    "ha": "A",
+    "difficulty": 5
+   },
+   {
+    "gw": 17,
+    "opp": "NFO",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "SUN",
+    "ha": "H",
+    "difficulty": 2
+   },
+   {
+    "gw": 19,
+    "opp": "BHA",
+    "ha": "A",
+    "difficulty": 4
+   },
+   {
+    "gw": 20,
+    "opp": "NEW",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "AVL",
+    "ha": "A",
+    "difficulty": 3
+   }
+  ],
+  "CHE": [
+   {
+    "gw": 16,
+    "opp": "AVL",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 17,
+    "opp": "COV",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 18,
+    "opp": "IPS",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 19,
+    "opp": "NEW",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 20,
+    "opp": "CRY",
+    "ha": "A",
+    "difficulty": 2
+   },
+   {
+    "gw": 21,
+    "opp": "SUN",
+    "ha": "H",
+    "difficulty": 2
+   }
+  ],
+  "AVL": [
+   {
+    "gw": 16,
+    "opp": "CHE",
+    "ha": "A",
+    "difficulty": 4
+   },
+   {
+    "gw": 17,
+    "opp": "LEE",
+    "ha": "H",
+    "difficulty": 3
+   },
+   {
+    "gw": 18,
+    "opp": "LIV",
+    "ha": "H",
+    "difficulty": 4
+   },
+   {
+    "gw": 19,
+    "opp": "BOU",
+    "ha": "A",
+    "difficulty": 4
+   },
+   {
+    "gw": 20,
+    "opp": "EVE",
+    "ha": "A",
+    "difficulty": 3
+   },
+   {
+    "gw": 21,
+    "opp": "MUN",
+    "ha": "H",
+    "difficulty": 3
    }
   ]
  },
- "top_scorers_this_gw": [
-  {
-   "name": "Caicedo",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 5.3,
-   "points": 16,
-   "owned_by": 1.3
-  },
-  {
-   "name": "B.Fernandes",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 11.6,
-   "points": 16,
-   "owned_by": 22.5
-  },
-  {
-   "name": "Cunha",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 7.8,
-   "points": 14,
-   "owned_by": 7.2
-  },
-  {
-   "name": "Hume",
-   "team": "SUN",
-   "pos": "DEF",
-   "price": 4.1,
-   "points": 14,
-   "owned_by": 2.0
-  },
-  {
-   "name": "Mateta",
-   "team": "CRY",
-   "pos": "FWD",
-   "price": 6.3,
-   "points": 13,
-   "owned_by": 3.2
-  },
-  {
-   "name": "Calvert-Lewin",
-   "team": "LEE",
-   "pos": "FWD",
-   "price": 6.3,
-   "points": 13,
-   "owned_by": 25.1
-  },
-  {
-   "name": "Yeremy",
-   "team": "CRY",
-   "pos": "MID",
-   "price": 5.5,
-   "points": 12,
-   "owned_by": 0.5
-  },
-  {
-   "name": "O'Reilly",
-   "team": "MCI",
-   "pos": "DEF",
-   "price": 6.2,
-   "points": 11,
-   "owned_by": 7.6
-  },
-  {
-   "name": "Murillo",
-   "team": "NFO",
-   "pos": "DEF",
-   "price": 5.5,
-   "points": 11,
-   "owned_by": 2.4
-  },
-  {
-   "name": "Tzolakis",
-   "team": "HUL",
-   "pos": "GK",
-   "price": 4.7,
-   "points": 11,
-   "owned_by": 14.3
-  },
-  {
-   "name": "Gabriel",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 8.2,
-   "points": 10,
-   "owned_by": 29.4
-  },
-  {
-   "name": "Dewsbury-Hall",
-   "team": "EVE",
-   "pos": "MID",
-   "price": 6.7,
-   "points": 10,
-   "owned_by": 7.1
-  },
-  {
-   "name": "Kudus",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 6.5,
-   "points": 10,
-   "owned_by": 1.7
-  },
-  {
-   "name": "Mbaye",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 6.0,
-   "points": 10,
-   "owned_by": 0.2
-  },
-  {
-   "name": "Thiago",
-   "team": "BRE",
-   "pos": "FWD",
-   "price": 7.7,
-   "points": 9,
-   "owned_by": 7.5
-  },
-  {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 4.9,
-   "points": 9,
-   "owned_by": 27.3
-  },
-  {
-   "name": "Vuskovic",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.5,
-   "points": 9,
-   "owned_by": 13.3
-  },
-  {
-   "name": "Roefs",
-   "team": "SUN",
-   "pos": "GK",
-   "price": 4.8,
-   "points": 9,
-   "owned_by": 2.2
-  },
-  {
-   "name": "Florentino",
-   "team": "IPS",
-   "pos": "MID",
-   "price": 4.8,
-   "points": 9,
-   "owned_by": 0.1
-  },
-  {
-   "name": "Gourna-Douath",
-   "team": "HUL",
-   "pos": "MID",
-   "price": 4.9,
-   "points": 9,
-   "owned_by": 0.0
-  },
-  {
-   "name": "Est\u00eav\u00e3o",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 6.3,
-   "points": 8,
-   "owned_by": 1.0
-  },
-  {
-   "name": "Rudoni",
-   "team": "COV",
-   "pos": "MID",
-   "price": 5.1,
-   "points": 8,
-   "owned_by": 5.0
-  },
-  {
-   "name": "Barry",
-   "team": "EVE",
-   "pos": "FWD",
-   "price": 5.7,
-   "points": 8,
-   "owned_by": 11.5
-  },
-  {
-   "name": "Egan",
-   "team": "HUL",
-   "pos": "DEF",
-   "price": 3.9,
-   "points": 8,
-   "owned_by": 5.2
-  },
-  {
-   "name": "Ajayi",
-   "team": "HUL",
-   "pos": "DEF",
-   "price": 4.2,
-   "points": 8,
-   "owned_by": 11.9
-  }
- ],
+ "top_scorers_this_gw": [],
  "rival_count": 25,
  "rival_squads": [
   {
@@ -1928,9 +1754,7 @@
     "Bogle"
    ],
    "captain": "Haaland",
-   "differentials_vs_me": [
-    "Gibbs-White"
-   ]
+   "differentials_vs_me": []
   },
   {
    "team": "HaCunha Matata",
@@ -1959,6 +1783,7 @@
    "differentials_vs_me": [
     "Slater",
     "N.Jackson",
+    "Rogers",
     "Wirtz",
     "Dubravka",
     "Egan",
@@ -1993,6 +1818,7 @@
    "captain": "Haaland",
    "differentials_vs_me": [
     "Raya",
+    "Rogers",
     "Emegha",
     "van Ewijk",
     "Kinsky",
@@ -2064,10 +1890,10 @@
    ],
    "captain": "Evanilson",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Hall",
     "Virgil",
     "N.Jackson",
+    "Rogers",
     "Palmer",
     "Barcola",
     "Isak",
@@ -2102,6 +1928,7 @@
     "Maguire",
     "Jo\u00e3o Pedro",
     "Gvardiol",
+    "Rogers",
     "B.Fernandes",
     "Ndiaye",
     "Kinsky",
@@ -2218,6 +2045,7 @@
     "Diop",
     "Gu\u00e9hi",
     "Gabriel",
+    "Rogers",
     "Cherki",
     "Dubravka",
     "Neave",
@@ -2324,7 +2152,6 @@
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Raya",
     "Jacquet",
     "Thiago",
@@ -2363,7 +2190,6 @@
    ],
    "captain": "B.Fernandes",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Virgil",
     "Gabriel",
     "B.Fernandes",
@@ -2400,7 +2226,6 @@
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Hall",
     "N.Jackson",
     "Wirtz",
@@ -2437,9 +2262,9 @@
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Raya",
     "N.Jackson",
+    "Rogers",
     "Wirtz",
     "Szoboszlai",
     "Dubravka",
@@ -2471,7 +2296,6 @@
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Diop",
     "N.Jackson",
     "Thomas",
@@ -2548,6 +2372,7 @@
     "Slater",
     "N.Jackson",
     "Gvardiol",
+    "Rogers",
     "Wirtz",
     "Dubravka",
     "Egan",
@@ -2582,6 +2407,7 @@
    "captain": "Haaland",
    "differentials_vs_me": [
     "Gabriel",
+    "Rogers",
     "Manzambi",
     "Rudoni",
     "Leno",
@@ -2695,6 +2521,7 @@
     "Raya",
     "Hall",
     "Gvardiol",
+    "Rogers",
     "Jacquet",
     "Kostoulas",
     "Rice",
@@ -2729,7 +2556,6 @@
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "Gibbs-White",
     "Trafford",
     "Hall",
     "Thiago",
@@ -2837,7 +2663,7 @@
    "pos": "DEF",
    "price": 5.6,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 40.3,
+   "owned_globally_pct": 40.2,
    "i_own": true
   },
   {
@@ -2855,7 +2681,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 25.2,
+   "owned_globally_pct": 25.3,
    "i_own": true
   },
   {
@@ -2864,7 +2690,7 @@
    "pos": "FWD",
    "price": 7.1,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 31.4,
+   "owned_globally_pct": 31.3,
    "i_own": false
   },
   {
@@ -2882,8 +2708,8 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 39.6,
-   "i_own": true
+   "owned_globally_pct": 39.5,
+   "i_own": false
   },
   {
    "name": "Gibbs-White",
@@ -2891,8 +2717,8 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 16.9,
-   "i_own": false
+   "owned_globally_pct": 17.0,
+   "i_own": true
   },
   {
    "name": "Van Hecke",
@@ -3035,7 +2861,7 @@
    "pos": "DEF",
    "price": 6.5,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 14.7,
+   "owned_globally_pct": 14.6,
    "i_own": false
   },
   {
@@ -3089,7 +2915,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 2.0,
+   "owned_globally_pct": 2.1,
    "i_own": false
   },
   {
@@ -3287,7 +3113,7 @@
    "pos": "FWD",
    "price": 7.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 7.5,
+   "owned_globally_pct": 7.6,
    "i_own": false
   },
   {
@@ -3476,7 +3302,7 @@
    "pos": "MID",
    "price": 5.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.9,
+   "owned_globally_pct": 1.8,
    "i_own": false
   },
   {
@@ -3692,7 +3518,7 @@
    "pos": "MID",
    "price": 7.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.1,
+   "owned_globally_pct": 3.0,
    "i_own": false
   },
   {
