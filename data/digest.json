@@ -5,7 +5,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "NOT YET PLAYED: Tzolakis (HUL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-13T19:59:00Z",
+ "generated_utc": "2026-12-13T20:21:21Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": false,
@@ -512,8 +512,8 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 1,
-   "gw_minutes": 45,
+   "gw_points": 2,
+   "gw_minutes": 61,
    "form": "1.8",
    "total_points": 55,
    "fixture_state": "in_progress",
@@ -549,8 +549,8 @@
      "rank": 1,
      "team": "Bayer Neverlusen",
      "player": "Jamie Mourant",
-     "gw": 58,
-     "total": 904
+     "gw": 59,
+     "total": 905
     },
     {
      "rank": 2,
@@ -563,22 +563,22 @@
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 62,
-     "total": 891
+     "gw": 63,
+     "total": 892
     },
     {
      "rank": 4,
      "team": "I\u2019m a Baleba",
      "player": "Tom Healey",
-     "gw": 50,
-     "total": 858
+     "gw": 51,
+     "total": 859
     },
     {
      "rank": 5,
      "team": "Tics Champs By Xmas",
      "player": "Kieron Murphy",
-     "gw": 67,
-     "total": 837
+     "gw": 72,
+     "total": 842
     },
     {
      "rank": 6,
@@ -591,8 +591,8 @@
      "rank": 7,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 35,
-     "total": 776
+     "gw": 37,
+     "total": 778
     },
     {
      "rank": 8,
@@ -605,22 +605,22 @@
      "rank": 9,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 41,
-     "total": 764
+     "gw": 42,
+     "total": 765
     },
     {
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 38,
-     "total": 735
+     "gw": 39,
+     "total": 736
     },
     {
      "rank": 11,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 24,
-     "total": 718
+     "gw": 25,
+     "total": 719
     }
    ]
   },
@@ -639,15 +639,15 @@
      "rank": 2,
      "team": "HMH Ath",
      "player": "Craig Hughes",
-     "gw": 44,
-     "total": 928
+     "gw": 45,
+     "total": 929
     },
     {
      "rank": 3,
      "team": "ChickenTikka Mangala",
      "player": "James Davies",
-     "gw": 60,
-     "total": 921
+     "gw": 61,
+     "total": 922
     },
     {
      "rank": 4,
@@ -723,29 +723,29 @@
      "rank": 14,
      "team": "Spring Thyme Rovers",
      "player": "Derek Holden",
-     "gw": 38,
-     "total": 867
+     "gw": 39,
+     "total": 868
     },
     {
      "rank": 15,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
-     "gw": 41,
-     "total": 859
+     "gw": 42,
+     "total": 860
     },
     {
      "rank": 16,
+     "team": "Ctrl Alt De Ligt",
+     "player": "Ian Cox",
+     "gw": 59,
+     "total": 859
+    },
+    {
+     "rank": 17,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
      "gw": 64,
      "total": 855
-    },
-    {
-     "rank": 17,
-     "team": "Ctrl Alt De Ligt",
-     "player": "Ian Cox",
-     "gw": 53,
-     "total": 853
     },
     {
      "rank": 18,
@@ -779,8 +779,8 @@
      "rank": 22,
      "team": "Grab your Jacquet",
      "player": "Jon Marlow",
-     "gw": 46,
-     "total": 837
+     "gw": 47,
+     "total": 838
     },
     {
      "rank": 23,
@@ -793,8 +793,8 @@
      "rank": 24,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 27,
-     "total": 833
+     "gw": 29,
+     "total": 835
     },
     {
      "rank": 25,
@@ -876,8 +876,8 @@
      "rank": 10,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 27,
-     "total": 833
+     "gw": 29,
+     "total": 835
     },
     {
      "rank": 11,
@@ -904,8 +904,8 @@
      "rank": 14,
      "team": "Millennium Falcons",
      "player": "Jack Richardson",
-     "gw": 31,
-     "total": 757
+     "gw": 33,
+     "total": 759
     },
     {
      "rank": 15,
@@ -1705,6 +1705,14 @@
    "owned_by": 1.8
   },
   {
+   "name": "Mateta",
+   "team": "CRY",
+   "pos": "FWD",
+   "price": 6.4,
+   "points": 13,
+   "owned_by": 2.7
+  },
+  {
    "name": "Ndoye",
    "team": "NFO",
    "pos": "MID",
@@ -1767,6 +1775,14 @@
    "price": 5.9,
    "points": 11,
    "owned_by": 0.1
+  },
+  {
+   "name": "Osorio",
+   "team": "CRY",
+   "pos": "MID",
+   "price": 5.4,
+   "points": 11,
+   "owned_by": 0.0
   },
   {
    "name": "Rogers",
@@ -1863,22 +1879,6 @@
    "price": 5.4,
    "points": 8,
    "owned_by": 5.2
-  },
-  {
-   "name": "Mateta",
-   "team": "CRY",
-   "pos": "FWD",
-   "price": 6.4,
-   "points": 8,
-   "owned_by": 2.7
-  },
-  {
-   "name": "Gudmundsson",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 4.5,
-   "points": 8,
-   "owned_by": 0.2
   }
  ],
  "rival_count": 25,
@@ -1887,7 +1887,7 @@
    "team": "Bayer Neverlusen",
    "manager": "Jamie Mourant",
    "rank": 1,
-   "total": 904,
+   "total": 905,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -1986,7 +1986,7 @@
    "team": "I\u2019m a Baleba",
    "manager": "Tom Healey",
    "rank": 4,
-   "total": 858,
+   "total": 859,
    "chip": null,
    "squad": [
     "Raya",
@@ -2020,7 +2020,7 @@
    "team": "Tics Champs By Xmas",
    "manager": "Kieron Murphy",
    "rank": 5,
-   "total": 837,
+   "total": 842,
    "chip": null,
    "squad": [
     "Suzuki",
@@ -2094,7 +2094,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 7,
-   "total": 776,
+   "total": 778,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2172,7 +2172,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 9,
-   "total": 764,
+   "total": 765,
    "chip": null,
    "squad": [
     "Raya",
@@ -2211,7 +2211,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 735,
+   "total": 736,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2247,7 +2247,7 @@
    "team": "The Goal Hangers",
    "manager": "Nik Barlow",
    "rank": 11,
-   "total": 718,
+   "total": 719,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2573,7 +2573,7 @@
    "team": "Bruno Dos Tres",
    "manager": "David Taylor",
    "rank": 10,
-   "total": 833,
+   "total": 835,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2723,7 +2723,7 @@
    "team": "Millennium Falcons",
    "manager": "Jack Richardson",
    "rank": 14,
-   "total": 757,
+   "total": 759,
    "chip": "freehit",
    "squad": [
     "Raya",
@@ -2979,7 +2979,7 @@
    "pos": "GK",
    "price": 6.2,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 42.7,
+   "owned_globally_pct": 42.6,
    "i_own": false
   },
   {
@@ -2997,7 +2997,7 @@
    "pos": "DEF",
    "price": 4.7,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 19.9,
+   "owned_globally_pct": 19.8,
    "i_own": false
   },
   {
@@ -3690,7 +3690,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.2,
+   "owned_globally_pct": 2.1,
    "i_own": false
   },
   {
@@ -3807,7 +3807,7 @@
    "pos": "MID",
    "price": 7.8,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 6.8,
+   "owned_globally_pct": 6.7,
    "i_own": false
   },
   {
