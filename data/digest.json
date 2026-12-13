@@ -5,7 +5,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "NOT YET PLAYED: Tzolakis (HUL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-13T20:21:21Z",
+ "generated_utc": "2026-12-13T20:43:43Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": false,
@@ -512,10 +512,10 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 61,
-   "form": "1.8",
-   "total_points": 55,
+   "gw_points": 6,
+   "gw_minutes": 82,
+   "form": "2.8",
+   "total_points": 60,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -554,24 +554,24 @@
     },
     {
      "rank": 2,
+     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
+     "player": "Aidan Whitehouse",
+     "gw": 67,
+     "total": 896
+    },
+    {
+     "rank": 3,
      "team": "HaCunha Matata",
      "player": "Oliver Norris",
      "gw": 68,
      "total": 894
     },
     {
-     "rank": 3,
-     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
-     "player": "Aidan Whitehouse",
-     "gw": 63,
-     "total": 892
-    },
-    {
      "rank": 4,
      "team": "I\u2019m a Baleba",
      "player": "Tom Healey",
-     "gw": 51,
-     "total": 859
+     "gw": 55,
+     "total": 863
     },
     {
      "rank": 5,
@@ -612,15 +612,15 @@
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 39,
-     "total": 736
+     "gw": 43,
+     "total": 740
     },
     {
      "rank": 11,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 25,
-     "total": 719
+     "gw": 29,
+     "total": 723
     }
    ]
   },
@@ -658,17 +658,17 @@
     },
     {
      "rank": 5,
+     "team": "Expected Toulouse",
+     "player": "Joe McClelland",
+     "gw": 60,
+     "total": 913
+    },
+    {
+     "rank": 6,
      "team": "Not too Xabi",
      "player": "Niall Walsh",
      "gw": 83,
      "total": 912
-    },
-    {
-     "rank": 6,
-     "team": "Expected Toulouse",
-     "player": "Joe McClelland",
-     "gw": 55,
-     "total": 908
     },
     {
      "rank": 7,
@@ -695,8 +695,8 @@
      "rank": 10,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 62,
-     "total": 891
+     "gw": 67,
+     "total": 896
     },
     {
      "rank": 11,
@@ -728,38 +728,38 @@
     },
     {
      "rank": 15,
+     "team": "Ctrl Alt De Ligt",
+     "player": "Ian Cox",
+     "gw": 64,
+     "total": 864
+    },
+    {
+     "rank": 16,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
      "gw": 42,
      "total": 860
     },
     {
-     "rank": 16,
-     "team": "Ctrl Alt De Ligt",
-     "player": "Ian Cox",
-     "gw": 59,
-     "total": 859
+     "rank": 17,
+     "team": "How I met your mata",
+     "player": "Paul Gittins",
+     "gw": 60,
+     "total": 856
     },
     {
-     "rank": 17,
+     "rank": 18,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
      "gw": 64,
      "total": 855
     },
     {
-     "rank": 18,
+     "rank": 19,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
      "gw": 71,
      "total": 853
-    },
-    {
-     "rank": 19,
-     "team": "How I met your mata",
-     "player": "Paul Gittins",
-     "gw": 55,
-     "total": 851
     },
     {
      "rank": 20,
@@ -777,24 +777,24 @@
     },
     {
      "rank": 22,
+     "team": "Bruno Dos Tres",
+     "player": "David Taylor",
+     "gw": 34,
+     "total": 840
+    },
+    {
+     "rank": 23,
      "team": "Grab your Jacquet",
      "player": "Jon Marlow",
      "gw": 47,
      "total": 838
     },
     {
-     "rank": 23,
+     "rank": 24,
      "team": "Boundary Park Blues",
      "player": "Ben McNamara",
      "gw": 48,
      "total": 836
-    },
-    {
-     "rank": 24,
-     "team": "Bruno Dos Tres",
-     "player": "David Taylor",
-     "gw": 29,
-     "total": 835
     },
     {
      "rank": 25,
@@ -820,8 +820,8 @@
      "rank": 2,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 62,
-     "total": 891
+     "gw": 67,
+     "total": 896
     },
     {
      "rank": 3,
@@ -876,8 +876,8 @@
      "rank": 10,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 29,
-     "total": 835
+     "gw": 34,
+     "total": 840
     },
     {
      "rank": 11,
@@ -1814,7 +1814,7 @@
    "pos": "MID",
    "price": 5.6,
    "points": 9,
-   "owned_by": 2.9
+   "owned_by": 3.0
   },
   {
    "name": "Neto",
@@ -1921,9 +1921,35 @@
    ]
   },
   {
+   "team": "Claude Mak\u00e9l\u00e9l\u00e9",
+   "manager": "Aidan Whitehouse",
+   "rank": 2,
+   "total": 896,
+   "chip": "bboost",
+   "squad": [
+    "Verbruggen",
+    "De Cuyper",
+    "Van Hecke",
+    "Calafiori",
+    "Gibbs-White",
+    "Tavernier",
+    "\u00d8degaard",
+    "Barnes",
+    "Haaland",
+    "Evanilson",
+    "Barry",
+    "Tzolakis",
+    "Muharemovi\u0107",
+    "Mbeumo",
+    "Bogle"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": []
+  },
+  {
    "team": "HaCunha Matata",
    "manager": "Oliver Norris",
-   "rank": 2,
+   "rank": 3,
    "total": 894,
    "chip": null,
    "squad": [
@@ -1957,36 +1983,10 @@
    ]
   },
   {
-   "team": "Claude Mak\u00e9l\u00e9l\u00e9",
-   "manager": "Aidan Whitehouse",
-   "rank": 2,
-   "total": 891,
-   "chip": "bboost",
-   "squad": [
-    "Verbruggen",
-    "De Cuyper",
-    "Van Hecke",
-    "Calafiori",
-    "Gibbs-White",
-    "Tavernier",
-    "\u00d8degaard",
-    "Barnes",
-    "Haaland",
-    "Evanilson",
-    "Barry",
-    "Tzolakis",
-    "Muharemovi\u0107",
-    "Mbeumo",
-    "Bogle"
-   ],
-   "captain": "Haaland",
-   "differentials_vs_me": []
-  },
-  {
    "team": "I\u2019m a Baleba",
    "manager": "Tom Healey",
    "rank": 4,
-   "total": 859,
+   "total": 863,
    "chip": null,
    "squad": [
     "Raya",
@@ -2211,7 +2211,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 736,
+   "total": 740,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2247,7 +2247,7 @@
    "team": "The Goal Hangers",
    "manager": "Nik Barlow",
    "rank": 11,
-   "total": 719,
+   "total": 723,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2573,7 +2573,7 @@
    "team": "Bruno Dos Tres",
    "manager": "David Taylor",
    "rank": 10,
-   "total": 835,
+   "total": 840,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 36.2,
+   "owned_globally_pct": 36.3,
    "i_own": false
   },
   {
@@ -2884,15 +2884,6 @@
    "i_own": false
   },
   {
-   "name": "Rogers",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 8.0,
-   "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 40.7,
-   "i_own": false
-  },
-  {
    "name": "Verbruggen",
    "team": "BHA",
    "pos": "GK",
@@ -2902,12 +2893,12 @@
    "i_own": true
   },
   {
-   "name": "Dubravka",
-   "team": "TOT",
-   "pos": "GK",
-   "price": 3.8,
-   "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 13.1,
+   "name": "Rogers",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 8.0,
+   "owned_in_league_pct": 36.0,
+   "owned_globally_pct": 40.7,
    "i_own": false
   },
   {
@@ -2929,12 +2920,21 @@
    "i_own": true
   },
   {
+   "name": "Dubravka",
+   "team": "TOT",
+   "pos": "GK",
+   "price": 3.8,
+   "owned_in_league_pct": 32.0,
+   "owned_globally_pct": 13.1,
+   "i_own": false
+  },
+  {
    "name": "Calvert-Lewin",
    "team": "LEE",
    "pos": "FWD",
    "price": 6.3,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 26.2,
+   "owned_globally_pct": 26.3,
    "i_own": false
   },
   {
@@ -2947,21 +2947,21 @@
    "i_own": false
   },
   {
-   "name": "Mbeumo",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 7.6,
-   "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 12.6,
-   "i_own": true
-  },
-  {
    "name": "Bogle",
    "team": "LEE",
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
    "owned_globally_pct": 11.7,
+   "i_own": true
+  },
+  {
+   "name": "Mbeumo",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 7.6,
+   "owned_in_league_pct": 28.0,
+   "owned_globally_pct": 12.6,
    "i_own": true
   },
   {
@@ -2988,7 +2988,7 @@
    "pos": "MID",
    "price": 11.7,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 21.4,
+   "owned_globally_pct": 21.3,
    "i_own": false
   },
   {
@@ -3051,7 +3051,7 @@
    "pos": "DEF",
    "price": 6.5,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 14.4,
+   "owned_globally_pct": 14.3,
    "i_own": false
   },
   {
@@ -3073,15 +3073,6 @@
    "i_own": false
   },
   {
-   "name": "Egan",
-   "team": "HUL",
-   "pos": "DEF",
-   "price": 3.9,
-   "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 5.1,
-   "i_own": false
-  },
-  {
    "name": "\u00d8degaard",
    "team": "ARS",
    "pos": "MID",
@@ -3089,6 +3080,15 @@
    "owned_in_league_pct": 12.0,
    "owned_globally_pct": 14.8,
    "i_own": true
+  },
+  {
+   "name": "Egan",
+   "team": "HUL",
+   "pos": "DEF",
+   "price": 3.9,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 5.1,
+   "i_own": false
   },
   {
    "name": "Hill",
@@ -3132,7 +3132,7 @@
    "pos": "MID",
    "price": 7.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 19.7,
+   "owned_globally_pct": 19.6,
    "i_own": false
   },
   {
@@ -3181,6 +3181,15 @@
    "i_own": false
   },
   {
+   "name": "Tzolakis",
+   "team": "HUL",
+   "pos": "GK",
+   "price": 4.7,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 14.3,
+   "i_own": true
+  },
+  {
    "name": "Slater",
    "team": "HUL",
    "pos": "MID",
@@ -3197,15 +3206,6 @@
    "owned_in_league_pct": 8.0,
    "owned_globally_pct": 6.3,
    "i_own": false
-  },
-  {
-   "name": "Tzolakis",
-   "team": "HUL",
-   "pos": "GK",
-   "price": 4.7,
-   "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 14.3,
-   "i_own": true
   },
   {
    "name": "van Ewijk",
@@ -3735,7 +3735,7 @@
    "pos": "MID",
    "price": 5.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 3.0,
    "i_own": false
   },
   {
