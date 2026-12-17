@@ -4,7 +4,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "FLAGGED: Van Hecke (TOT) -- Illness - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-17T18:18:58Z",
+ "generated_utc": "2026-12-17T18:41:21Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": true,
@@ -352,7 +352,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 16.9,
+   "owned_by": 17.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1705,7 +1705,7 @@
    "pos": "FWD",
    "price": 7.1,
    "points": 20,
-   "owned_by": 31.5
+   "owned_by": 31.6
   },
   {
    "name": "\u00d8degaard",
@@ -1713,7 +1713,7 @@
    "pos": "MID",
    "price": 6.7,
    "points": 15,
-   "owned_by": 16.9
+   "owned_by": 17.0
   },
   {
    "name": "Alysson",
@@ -1865,7 +1865,7 @@
    "pos": "DEF",
    "price": 4.2,
    "points": 9,
-   "owned_by": 11.9
+   "owned_by": 12.0
   },
   {
    "name": "Hall",
@@ -2899,7 +2899,7 @@
    "pos": "FWD",
    "price": 7.1,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 31.5,
+   "owned_globally_pct": 31.6,
    "i_own": false
   },
   {
@@ -2953,7 +2953,7 @@
    "pos": "FWD",
    "price": 6.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 27.1,
+   "owned_globally_pct": 27.0,
    "i_own": false
   },
   {
@@ -3007,7 +3007,7 @@
    "pos": "MID",
    "price": 11.7,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 20.6,
+   "owned_globally_pct": 20.5,
    "i_own": false
   },
   {
@@ -3097,7 +3097,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 16.9,
+   "owned_globally_pct": 17.0,
    "i_own": true
   },
   {
@@ -3151,7 +3151,7 @@
    "pos": "MID",
    "price": 7.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 19.1,
+   "owned_globally_pct": 19.0,
    "i_own": false
   },
   {
@@ -3718,7 +3718,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.0,
+   "owned_globally_pct": 1.9,
    "i_own": false
   },
   {
