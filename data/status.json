@@ -1,9 +1,9 @@
 {
-  "last_successful_pull_utc": "2026-12-17T20:33:13Z",
+  "last_successful_pull_utc": "2026-12-17T21:05:43Z",
   "data_is_stale": false,
-  "pass_started_utc": "2026-12-17T20:30:52Z",
-  "pass_finished_utc": "2026-12-17T20:33:13Z",
-  "pass_number": 12,
+  "pass_started_utc": "2026-12-17T21:03:22Z",
+  "pass_finished_utc": "2026-12-17T21:05:43Z",
+  "pass_number": 1,
   "gameweek_seen": "16",
   "files_ok": [
     "bootstrap.json",
@@ -36,6 +36,6 @@
   "digest": "ok",
   "render": "ok",
   "healthy": true,
-  "run_url": "https://github.com/ShmayLabs/fpl-data/actions/runs/50100383104",
+  "run_url": "https://github.com/ShmayLabs/fpl-data/actions/runs/50156961054",
   "triggered_by": "schedule"
 }
