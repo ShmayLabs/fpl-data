@@ -4,7 +4,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Van Hecke (TOT) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-18T19:02:50Z",
+ "generated_utc": "2026-12-18T19:40:06Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": true,
@@ -295,7 +295,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.7,
-   "owned_by": 53.8,
+   "owned_by": 53.9,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -314,7 +314,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 5.4,
-   "owned_by": 14.0,
+   "owned_by": 14.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -352,7 +352,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 18.0,
+   "owned_by": 18.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -390,7 +390,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 37.4,
+   "owned_by": 37.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -428,7 +428,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.7,
-   "owned_by": 32.4,
+   "owned_by": 32.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1693,7 +1693,7 @@
    "pos": "MID",
    "price": 6.7,
    "points": 15,
-   "owned_by": 18.0
+   "owned_by": 18.1
   },
   {
    "name": "Alysson",
@@ -1741,7 +1741,7 @@
    "pos": "GK",
    "price": 5.0,
    "points": 11,
-   "owned_by": 6.5
+   "owned_by": 6.6
   },
   {
    "name": "Gomez",
@@ -1749,7 +1749,7 @@
    "pos": "MID",
    "price": 5.0,
    "points": 11,
-   "owned_by": 4.5
+   "owned_by": 4.6
   },
   {
    "name": "Delap",
@@ -1853,7 +1853,7 @@
    "pos": "DEF",
    "price": 5.2,
    "points": 9,
-   "owned_by": 17.6
+   "owned_by": 17.5
   },
   {
    "name": "Bruno G.",
@@ -2816,7 +2816,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 53.8,
+   "owned_globally_pct": 53.9,
    "i_own": true
   },
   {
@@ -2825,7 +2825,7 @@
    "pos": "FWD",
    "price": 6.7,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 32.4,
+   "owned_globally_pct": 32.5,
    "i_own": true
   },
   {
@@ -2861,7 +2861,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 37.4,
+   "owned_globally_pct": 37.5,
    "i_own": true
   },
   {
@@ -2969,7 +2969,7 @@
    "pos": "FWD",
    "price": 9.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 25.6,
+   "owned_globally_pct": 25.5,
    "i_own": false
   },
   {
@@ -3005,7 +3005,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 17.6,
+   "owned_globally_pct": 17.5,
    "i_own": false
   },
   {
@@ -3023,7 +3023,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 14.0,
+   "owned_globally_pct": 14.1,
    "i_own": true
   },
   {
@@ -3077,7 +3077,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 18.0,
+   "owned_globally_pct": 18.1,
    "i_own": true
   },
   {
@@ -3095,7 +3095,7 @@
    "pos": "DEF",
    "price": 5.9,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 12.3,
+   "owned_globally_pct": 12.4,
    "i_own": false
   },
   {
@@ -3104,7 +3104,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 2.6,
+   "owned_globally_pct": 2.7,
    "i_own": false
   },
   {
@@ -3176,7 +3176,7 @@
    "pos": "MID",
    "price": 5.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 4.5,
+   "owned_globally_pct": 4.6,
    "i_own": false
   },
   {
@@ -3230,7 +3230,7 @@
    "pos": "GK",
    "price": 5.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.5,
+   "owned_globally_pct": 6.6,
    "i_own": false
   },
   {
@@ -3302,7 +3302,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.9,
+   "owned_globally_pct": 7.0,
    "i_own": false
   },
   {
