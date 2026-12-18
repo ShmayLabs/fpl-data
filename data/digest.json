@@ -4,7 +4,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Van Hecke (TOT) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-18T17:10:54Z",
+ "generated_utc": "2026-12-18T17:33:23Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": true,
@@ -352,7 +352,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 17.8,
+   "owned_by": 17.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -447,7 +447,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.7,
-   "owned_by": 11.2,
+   "owned_by": 11.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1693,7 +1693,7 @@
    "pos": "MID",
    "price": 6.7,
    "points": 15,
-   "owned_by": 17.8
+   "owned_by": 17.9
   },
   {
    "name": "Alysson",
@@ -1709,7 +1709,7 @@
    "pos": "FWD",
    "price": 6.4,
    "points": 13,
-   "owned_by": 3.4
+   "owned_by": 3.5
   },
   {
    "name": "Ndoye",
@@ -3050,7 +3050,7 @@
    "pos": "DEF",
    "price": 6.5,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 13.3,
+   "owned_globally_pct": 13.2,
    "i_own": false
   },
   {
@@ -3077,7 +3077,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.8,
+   "owned_globally_pct": 17.9,
    "i_own": true
   },
   {
@@ -3401,7 +3401,7 @@
    "pos": "FWD",
    "price": 5.7,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 11.2,
+   "owned_globally_pct": 11.3,
    "i_own": true
   },
   {
@@ -3419,7 +3419,7 @@
    "pos": "FWD",
    "price": 6.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.4,
+   "owned_globally_pct": 3.5,
    "i_own": false
   },
   {
@@ -3446,7 +3446,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 0.5,
+   "owned_globally_pct": 0.6,
    "i_own": false
   },
   {
