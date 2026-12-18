@@ -4,7 +4,7 @@
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
   "ZERO MINUTES: Van Hecke (TOT) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-18T23:32:14Z",
+ "generated_utc": "2026-12-18T23:59:45Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": true,
@@ -352,7 +352,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 18.4,
+   "owned_by": 18.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -447,7 +447,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.7,
-   "owned_by": 11.3,
+   "owned_by": 11.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -504,7 +504,7 @@
    "team": "MUN",
    "pos": "MID",
    "price": 7.6,
-   "owned_by": 11.9,
+   "owned_by": 11.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1685,7 +1685,7 @@
    "pos": "FWD",
    "price": 7.1,
    "points": 20,
-   "owned_by": 31.3
+   "owned_by": 31.2
   },
   {
    "name": "\u00d8degaard",
@@ -1693,7 +1693,7 @@
    "pos": "MID",
    "price": 6.7,
    "points": 15,
-   "owned_by": 18.4
+   "owned_by": 18.5
   },
   {
    "name": "Alysson",
@@ -1789,7 +1789,7 @@
    "pos": "MID",
    "price": 8.0,
    "points": 10,
-   "owned_by": 41.5
+   "owned_by": 41.6
   },
   {
    "name": "Anthony",
@@ -2879,7 +2879,7 @@
    "pos": "FWD",
    "price": 7.1,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 31.3,
+   "owned_globally_pct": 31.2,
    "i_own": false
   },
   {
@@ -2897,7 +2897,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 41.5,
+   "owned_globally_pct": 41.6,
    "i_own": false
   },
   {
@@ -2960,7 +2960,7 @@
    "pos": "MID",
    "price": 7.6,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 11.9,
+   "owned_globally_pct": 11.8,
    "i_own": true
   },
   {
@@ -3077,7 +3077,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 18.4,
+   "owned_globally_pct": 18.5,
    "i_own": true
   },
   {
@@ -3401,7 +3401,7 @@
    "pos": "FWD",
    "price": 5.7,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 11.3,
+   "owned_globally_pct": 11.2,
    "i_own": true
   },
   {
@@ -3563,7 +3563,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 3.0,
    "i_own": false
   },
   {
