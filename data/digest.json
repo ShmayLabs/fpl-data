@@ -2,9 +2,9 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Tavernier dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
-  "FLAGGED: Van Hecke (TOT) -- Illness - 75% chance of playing (75% chance)."
+  "ZERO MINUTES: Van Hecke (TOT) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-18T14:56:40Z",
+ "generated_utc": "2026-12-18T15:19:03Z",
  "next_gw": 16,
  "next_deadline_utc": "2026-12-19T11:00:00Z",
  "gw_finished": true,
@@ -489,9 +489,9 @@
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
-   "status": "d",
-   "chance_next": 75,
-   "news": "Illness - 75% chance of playing",
+   "status": "a",
+   "chance_next": 100,
+   "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
    "form": "3.0",
@@ -538,27 +538,7 @@
    "zero_minutes_means": null
   }
  ],
- "flagged_players": [
-  {
-   "name": "Van Hecke",
-   "team": "TOT",
-   "pos": "DEF",
-   "price": 5.3,
-   "owned_by": 21.7,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "d",
-   "chance_next": 75,
-   "news": "Illness - 75% chance of playing",
-   "gw_points": 0,
-   "gw_minutes": 0,
-   "form": "3.0",
-   "total_points": 72,
-   "fixture_state": "played",
-   "zero_minutes_means": "match finished and he played no part"
-  }
- ],
+ "flagged_players": [],
  "mini_leagues": [
   {
    "id": "799195",
