@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T19:10:02Z",
+ "generated_utc": "2026-12-19T19:32:25Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -511,11 +511,11 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 4,
-   "gw_minutes": 79,
-   "form": "3.2",
-   "total_points": 76,
-   "fixture_state": "in_progress",
+   "gw_points": 3,
+   "gw_minutes": 90,
+   "form": "3.0",
+   "total_points": 75,
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -595,8 +595,8 @@
      "rank": 5,
      "team": "Tics Champs By Xmas",
      "player": "Kieron Murphy",
-     "gw": 34,
-     "total": 876
+     "gw": 37,
+     "total": 879
     },
     {
      "rank": 6,
@@ -609,15 +609,15 @@
      "rank": 7,
      "team": "hitmeinthesaka",
      "player": "Liam Fearnley",
-     "gw": 57,
-     "total": 841
+     "gw": 59,
+     "total": 843
     },
     {
      "rank": 8,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 36,
-     "total": 825
+     "gw": 34,
+     "total": 823
     },
     {
      "rank": 9,
@@ -664,8 +664,8 @@
      "rank": 3,
      "team": "Kash FC",
      "player": "Prakash Shan",
-     "gw": 82,
-     "total": 982
+     "gw": 81,
+     "total": 981
     },
     {
      "rank": 4,
@@ -678,15 +678,15 @@
      "rank": 5,
      "team": "Expected Toulouse",
      "player": "Joe McClelland",
-     "gw": 59,
-     "total": 972
+     "gw": 61,
+     "total": 974
     },
     {
      "rank": 6,
      "team": "HMH Ath",
      "player": "Craig Hughes",
-     "gw": 38,
-     "total": 971
+     "gw": 40,
+     "total": 973
     },
     {
      "rank": 7,
@@ -697,30 +697,30 @@
     },
     {
      "rank": 8,
-     "team": "Paul's Team",
-     "player": "Paul Larkin",
-     "gw": 52,
-     "total": 962
-    },
-    {
-     "rank": 9,
      "team": "Matt's Team",
      "player": "Matt Lowe",
      "gw": 53,
      "total": 961
     },
     {
+     "rank": 9,
+     "team": "Paul's Team",
+     "player": "Paul Larkin",
+     "gw": 50,
+     "total": 960
+    },
+    {
      "rank": 10,
-     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
-     "player": "Aidan Whitehouse",
-     "gw": 31,
-     "total": 937
+     "team": "Blind Faith",
+     "player": "Janied Inayat",
+     "gw": 57,
+     "total": 942
     },
     {
      "rank": 11,
-     "team": "Blind Faith",
-     "player": "Janied Inayat",
-     "gw": 52,
+     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
+     "player": "Aidan Whitehouse",
+     "gw": 31,
      "total": 937
     },
     {
@@ -741,15 +741,15 @@
      "rank": 14,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
-     "gw": 53,
-     "total": 923
+     "gw": 52,
+     "total": 922
     },
     {
      "rank": 15,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
-     "gw": 56,
-     "total": 921
+     "gw": 54,
+     "total": 919
     },
     {
      "rank": 16,
@@ -776,8 +776,8 @@
      "rank": 19,
      "team": "How I met your mata",
      "player": "Paul Gittins",
-     "gw": 35,
-     "total": 894
+     "gw": 36,
+     "total": 895
     },
     {
      "rank": 20,
@@ -1707,6 +1707,14 @@
    "owned_by": 23.3
   },
   {
+   "name": "Gakpo",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 7.0,
+   "points": 15,
+   "owned_by": 4.8
+  },
+  {
    "name": "Haaland",
    "team": "MCI",
    "pos": "FWD",
@@ -1731,14 +1739,6 @@
    "owned_by": 26.5
   },
   {
-   "name": "Maddison",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 6.2,
-   "points": 10,
-   "owned_by": 1.3
-  },
-  {
    "name": "Silva",
    "team": "BOU",
    "pos": "DEF",
@@ -1747,12 +1747,12 @@
    "owned_by": 7.4
   },
   {
-   "name": "Gakpo",
-   "team": "LIV",
+   "name": "Maddison",
+   "team": "TOT",
    "pos": "MID",
-   "price": 7.0,
+   "price": 6.2,
    "points": 9,
-   "owned_by": 4.7
+   "owned_by": 1.3
   },
   {
    "name": "Sakamoto",
@@ -2038,7 +2038,7 @@
    "team": "Tics Champs By Xmas",
    "manager": "Kieron Murphy",
    "rank": 5,
-   "total": 876,
+   "total": 879,
    "chip": "3xc",
    "squad": [
     "Kelleher",
@@ -2108,7 +2108,7 @@
    "team": "hitmeinthesaka",
    "manager": "Liam Fearnley",
    "rank": 7,
-   "total": 841,
+   "total": 843,
    "chip": null,
    "squad": [
     "Petrovi\u0107",
@@ -2146,7 +2146,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 8,
-   "total": 825,
+   "total": 823,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -3080,7 +3080,7 @@
    "pos": "FWD",
    "price": 9.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 24.8,
+   "owned_globally_pct": 24.7,
    "i_own": false
   },
   {
@@ -3404,7 +3404,7 @@
    "pos": "FWD",
    "price": 4.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 0.8,
+   "owned_globally_pct": 0.7,
    "i_own": false
   },
   {
