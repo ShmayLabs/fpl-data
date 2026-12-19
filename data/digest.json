@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T22:42:48Z",
+ "generated_utc": "2026-12-19T22:56:50Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -542,7 +542,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.5,
-   "owned_by": 23.4,
+   "owned_by": 23.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1704,7 +1704,7 @@
    "pos": "MID",
    "price": 6.5,
    "points": 18,
-   "owned_by": 23.4
+   "owned_by": 23.5
   },
   {
    "name": "Gakpo",
@@ -2900,7 +2900,7 @@
    "pos": "MID",
    "price": 6.5,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 23.4,
+   "owned_globally_pct": 23.5,
    "i_own": true
   },
   {
