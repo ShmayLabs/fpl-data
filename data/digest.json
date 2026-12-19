@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T20:06:00Z",
+ "generated_utc": "2026-12-19T20:28:24Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -390,7 +390,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 37.6,
+   "owned_by": 37.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -447,7 +447,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.8,
-   "owned_by": 33.0,
+   "owned_by": 32.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1800,7 +1800,7 @@
    "pos": "DEF",
    "price": 5.2,
    "points": 7,
-   "owned_by": 17.5
+   "owned_by": 17.6
   },
   {
    "name": "Hamer",
@@ -2837,7 +2837,7 @@
    "pos": "FWD",
    "price": 6.8,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 33.0,
+   "owned_globally_pct": 32.9,
    "i_own": true
   },
   {
@@ -2846,7 +2846,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 37.6,
+   "owned_globally_pct": 37.5,
    "i_own": true
   },
   {
@@ -3026,7 +3026,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 17.5,
+   "owned_globally_pct": 17.6,
    "i_own": false
   },
   {
