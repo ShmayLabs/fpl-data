@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T21:13:14Z",
+ "generated_utc": "2026-12-19T21:35:40Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -16,12 +16,12 @@
  "entry_history": {
   "event": 16,
   "points": 31,
-  "total_points": 906,
+  "total_points": 937,
   "rank": 7692999,
   "rank_sort": 7745871,
-  "overall_rank": 758085,
+  "overall_rank": 1204650,
   "percentile_rank": 70,
-  "overall_rank_percentage": "7",
+  "overall_rank_percentage": "11",
   "bank": 16,
   "value": 1020,
   "event_transfers": 0,
@@ -1736,7 +1736,7 @@
    "pos": "FWD",
    "price": 6.4,
    "points": 11,
-   "owned_by": 26.6
+   "owned_by": 26.7
   },
   {
    "name": "Silva",
@@ -1835,6 +1835,14 @@
    "owned_by": 0.3
   },
   {
+   "name": "Adams",
+   "team": "BOU",
+   "pos": "MID",
+   "price": 5.0,
+   "points": 6,
+   "owned_by": 0.3
+  },
+  {
    "name": "Enzo",
    "team": "MCI",
    "pos": "MID",
@@ -1889,14 +1897,6 @@
    "price": 5.2,
    "points": 6,
    "owned_by": 11.0
-  },
-  {
-   "name": "J.Ramsey",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 4.8,
-   "points": 6,
-   "owned_by": 0.1
   }
  ],
  "rival_count": 25,
@@ -2972,7 +2972,7 @@
    "pos": "FWD",
    "price": 6.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 26.6,
+   "owned_globally_pct": 26.7,
    "i_own": false
   },
   {
@@ -3080,7 +3080,7 @@
    "pos": "FWD",
    "price": 9.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 24.6,
+   "owned_globally_pct": 24.5,
    "i_own": false
   },
   {
