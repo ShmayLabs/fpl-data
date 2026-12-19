@@ -15,7 +15,7 @@
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T14:25:26Z",
+ "generated_utc": "2026-12-19T14:47:50Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -549,7 +549,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.5,
-   "owned_by": 23.0,
+   "owned_by": 23.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -560,7 +560,7 @@
    "gw_minutes": 90,
    "form": "9.0",
    "total_points": 98,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   }
  ],
@@ -781,17 +781,17 @@
     },
     {
      "rank": 19,
+     "team": "How I met your mata",
+     "player": "Paul Gittins",
+     "gw": 2,
+     "total": 861
+    },
+    {
+     "rank": 20,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
      "gw": 7,
      "total": 860
-    },
-    {
-     "rank": 20,
-     "team": "How I met your mata",
-     "player": "Paul Gittins",
-     "gw": 0,
-     "total": 859
     },
     {
      "rank": 21,
@@ -1711,7 +1711,7 @@
    "pos": "MID",
    "price": 6.5,
    "points": 18,
-   "owned_by": 23.0
+   "owned_by": 23.1
   },
   {
    "name": "O.Dango",
@@ -1770,6 +1770,14 @@
    "owned_by": 0.0
   },
   {
+   "name": "L.Miley",
+   "team": "NEW",
+   "pos": "MID",
+   "price": 5.5,
+   "points": 4,
+   "owned_by": 0.1
+  },
+  {
    "name": "Burn",
    "team": "NEW",
    "pos": "DEF",
@@ -1784,6 +1792,14 @@
    "price": 5.6,
    "points": 2,
    "owned_by": 3.9
+  },
+  {
+   "name": "Ajer",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.7,
+   "points": 2,
+   "owned_by": 6.0
   },
   {
    "name": "Janelt",
@@ -1808,14 +1824,6 @@
    "price": 4.9,
    "points": 2,
    "owned_by": 2.2
-  },
-  {
-   "name": "L.Miley",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 5.5,
-   "points": 2,
-   "owned_by": 0.1
   },
   {
    "name": "M.Sangar\u00e9",
@@ -1896,14 +1904,6 @@
    "price": 5.0,
    "points": 1,
    "owned_by": 0.4
-  },
-  {
-   "name": "Bamba",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 4.7,
-   "points": 1,
-   "owned_by": 0.1
   }
  ],
  "rival_count": 25,
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 6.5,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 23.0,
+   "owned_globally_pct": 23.1,
    "i_own": true
   },
   {
