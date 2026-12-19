@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T18:47:41Z",
+ "generated_utc": "2026-12-19T19:10:02Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -511,10 +511,10 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 1,
-   "gw_minutes": 57,
-   "form": "2.7",
-   "total_points": 73,
+   "gw_points": 4,
+   "gw_minutes": 79,
+   "form": "3.2",
+   "total_points": 76,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -574,8 +574,8 @@
      "rank": 2,
      "team": "HaCunha Matata",
      "player": "Oliver Norris",
-     "gw": 43,
-     "total": 943
+     "gw": 44,
+     "total": 944
     },
     {
      "rank": 3,
@@ -595,8 +595,8 @@
      "rank": 5,
      "team": "Tics Champs By Xmas",
      "player": "Kieron Murphy",
-     "gw": 33,
-     "total": 875
+     "gw": 34,
+     "total": 876
     },
     {
      "rank": 6,
@@ -609,15 +609,15 @@
      "rank": 7,
      "team": "hitmeinthesaka",
      "player": "Liam Fearnley",
-     "gw": 56,
-     "total": 840
+     "gw": 57,
+     "total": 841
     },
     {
      "rank": 8,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 34,
-     "total": 823
+     "gw": 36,
+     "total": 825
     },
     {
      "rank": 9,
@@ -650,64 +650,64 @@
      "rank": 1,
      "team": "Not too Xabi",
      "player": "Niall Walsh",
-     "gw": 72,
-     "total": 984
+     "gw": 73,
+     "total": 985
     },
     {
      "rank": 2,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 42,
-     "total": 978
+     "gw": 47,
+     "total": 983
     },
     {
      "rank": 3,
      "team": "Kash FC",
      "player": "Prakash Shan",
-     "gw": 78,
-     "total": 978
+     "gw": 82,
+     "total": 982
     },
     {
      "rank": 4,
      "team": "ChickenTikka Mangala",
      "player": "James Davies",
-     "gw": 52,
-     "total": 975
+     "gw": 53,
+     "total": 976
     },
     {
      "rank": 5,
      "team": "Expected Toulouse",
      "player": "Joe McClelland",
-     "gw": 57,
-     "total": 970
+     "gw": 59,
+     "total": 972
     },
     {
      "rank": 6,
      "team": "HMH Ath",
      "player": "Craig Hughes",
-     "gw": 36,
-     "total": 969
+     "gw": 38,
+     "total": 971
     },
     {
      "rank": 7,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 44,
-     "total": 963
+     "gw": 45,
+     "total": 964
     },
     {
      "rank": 8,
-     "team": "Matt's Team",
-     "player": "Matt Lowe",
+     "team": "Paul's Team",
+     "player": "Paul Larkin",
      "gw": 52,
-     "total": 960
+     "total": 962
     },
     {
      "rank": 9,
-     "team": "Paul's Team",
-     "player": "Paul Larkin",
-     "gw": 48,
-     "total": 958
+     "team": "Matt's Team",
+     "player": "Matt Lowe",
+     "gw": 53,
+     "total": 961
     },
     {
      "rank": 10,
@@ -720,36 +720,36 @@
      "rank": 11,
      "team": "Blind Faith",
      "player": "Janied Inayat",
-     "gw": 50,
-     "total": 935
+     "gw": 52,
+     "total": 937
     },
     {
      "rank": 12,
      "team": "Man (Zambi) On",
      "player": "Liam Brockhurst",
-     "gw": 43,
-     "total": 928
+     "gw": 45,
+     "total": 930
     },
     {
      "rank": 13,
      "team": "L&K 11",
      "player": "Lee Gorman",
-     "gw": 51,
-     "total": 922
+     "gw": 53,
+     "total": 924
     },
     {
      "rank": 14,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
-     "gw": 50,
-     "total": 920
+     "gw": 53,
+     "total": 923
     },
     {
      "rank": 15,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
-     "gw": 53,
-     "total": 918
+     "gw": 56,
+     "total": 921
     },
     {
      "rank": 16,
@@ -762,36 +762,36 @@
      "rank": 17,
      "team": "Spring Thyme Rovers",
      "player": "Derek Holden",
-     "gw": 45,
-     "total": 913
+     "gw": 46,
+     "total": 914
     },
     {
      "rank": 18,
      "team": "Boundary Park Blues",
      "player": "Ben McNamara",
-     "gw": 67,
-     "total": 909
+     "gw": 69,
+     "total": 911
     },
     {
      "rank": 19,
+     "team": "How I met your mata",
+     "player": "Paul Gittins",
+     "gw": 35,
+     "total": 894
+    },
+    {
+     "rank": 20,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
      "gw": 45,
      "total": 894
     },
     {
-     "rank": 20,
-     "team": "How I met your mata",
-     "player": "Paul Gittins",
-     "gw": 34,
-     "total": 893
-    },
-    {
      "rank": 21,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 49,
-     "total": 892
+     "gw": 50,
+     "total": 893
     },
     {
      "rank": 22,
@@ -804,22 +804,22 @@
      "rank": 23,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 39,
-     "total": 887
+     "gw": 40,
+     "total": 888
     },
     {
      "rank": 24,
      "team": "MightyGar",
      "player": "Stephen Lowe",
-     "gw": 41,
-     "total": 882
+     "gw": 43,
+     "total": 884
     },
     {
      "rank": 25,
      "team": "Cruckle FC",
      "player": "Michael Clarkson",
-     "gw": 48,
-     "total": 872
+     "gw": 49,
+     "total": 873
     }
    ]
   },
@@ -831,15 +831,15 @@
      "rank": 1,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 44,
-     "total": 963
+     "gw": 45,
+     "total": 964
     },
     {
      "rank": 2,
      "team": "JTindall Solo Album",
      "player": "Niall Ballinger",
-     "gw": 66,
-     "total": 945
+     "gw": 67,
+     "total": 946
     },
     {
      "rank": 3,
@@ -857,31 +857,31 @@
     },
     {
      "rank": 5,
-     "team": "beef cherki",
-     "player": "Samuel Dennis",
-     "gw": 54,
-     "total": 923
+     "team": "Accringtonali FC",
+     "player": "Kyle Broadhurst",
+     "gw": 36,
+     "total": 924
     },
     {
      "rank": 6,
-     "team": "Accringtonali FC",
-     "player": "Kyle Broadhurst",
-     "gw": 34,
-     "total": 922
+     "team": "beef cherki",
+     "player": "Samuel Dennis",
+     "gw": 55,
+     "total": 924
     },
     {
      "rank": 7,
      "team": "Tzolis and Gromit",
      "player": "Alex Midmore",
-     "gw": 51,
-     "total": 919
+     "gw": 52,
+     "total": 920
     },
     {
      "rank": 8,
      "team": "Norris FC",
      "player": "Rob Norris",
-     "gw": 47,
-     "total": 911
+     "gw": 48,
+     "total": 912
     },
     {
      "rank": 9,
@@ -894,22 +894,22 @@
      "rank": 10,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 49,
-     "total": 892
+     "gw": 50,
+     "total": 893
     },
     {
      "rank": 11,
      "team": "Prep Big B",
      "player": "Darren Heath",
-     "gw": 74,
-     "total": 855
+     "gw": 75,
+     "total": 856
     },
     {
      "rank": 12,
      "team": "King Scarles",
      "player": "Tom Horsman",
-     "gw": 72,
-     "total": 843
+     "gw": 73,
+     "total": 844
     },
     {
      "rank": 13,
@@ -922,15 +922,15 @@
      "rank": 14,
      "team": "RebellTeam",
      "player": "Santi Rebella",
-     "gw": 19,
-     "total": 799
+     "gw": 21,
+     "total": 801
     },
     {
      "rank": 15,
      "team": "Jimbledon FC",
      "player": "James Martin",
-     "gw": 22,
-     "total": 708
+     "gw": 23,
+     "total": 709
     }
    ]
   }
@@ -1728,7 +1728,15 @@
    "pos": "FWD",
    "price": 6.4,
    "points": 11,
-   "owned_by": 26.4
+   "owned_by": 26.5
+  },
+  {
+   "name": "Maddison",
+   "team": "TOT",
+   "pos": "MID",
+   "price": 6.2,
+   "points": 10,
+   "owned_by": 1.3
   },
   {
    "name": "Silva",
@@ -1753,14 +1761,6 @@
    "price": 4.8,
    "points": 8,
    "owned_by": 0.1
-  },
-  {
-   "name": "Maddison",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 6.2,
-   "points": 8,
-   "owned_by": 1.3
   },
   {
    "name": "O.Dango",
@@ -1875,6 +1875,14 @@
    "owned_by": 14.5
   },
   {
+   "name": "Wirtz",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 8.1,
+   "points": 6,
+   "owned_by": 37.0
+  },
+  {
    "name": "Trafford",
    "team": "LEE",
    "pos": "GK",
@@ -1889,14 +1897,6 @@
    "price": 4.8,
    "points": 6,
    "owned_by": 0.1
-  },
-  {
-   "name": "Hill",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.9,
-   "points": 5,
-   "owned_by": 13.0
   }
  ],
  "rival_count": 25,
@@ -1942,7 +1942,7 @@
    "team": "HaCunha Matata",
    "manager": "Oliver Norris",
    "rank": 2,
-   "total": 943,
+   "total": 944,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2038,7 +2038,7 @@
    "team": "Tics Champs By Xmas",
    "manager": "Kieron Murphy",
    "rank": 5,
-   "total": 875,
+   "total": 876,
    "chip": "3xc",
    "squad": [
     "Kelleher",
@@ -2108,7 +2108,7 @@
    "team": "hitmeinthesaka",
    "manager": "Liam Fearnley",
    "rank": 7,
-   "total": 840,
+   "total": 841,
    "chip": null,
    "squad": [
     "Petrovi\u0107",
@@ -2146,7 +2146,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 8,
-   "total": 823,
+   "total": 825,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2300,7 +2300,7 @@
    "team": "Gangsters Allardyce",
    "manager": "Jordan White",
    "rank": 1,
-   "total": 963,
+   "total": 964,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2335,7 +2335,7 @@
    "team": "JTindall Solo Album",
    "manager": "Niall Ballinger",
    "rank": 2,
-   "total": 945,
+   "total": 946,
    "chip": null,
    "squad": [
     "Raya",
@@ -2407,44 +2407,10 @@
    ]
   },
   {
-   "team": "beef cherki",
-   "manager": "Samuel Dennis",
-   "rank": 5,
-   "total": 923,
-   "chip": null,
-   "squad": [
-    "Raya",
-    "De Cuyper",
-    "Calafiori",
-    "Bogle",
-    "Wirtz",
-    "Rogers",
-    "Gibbs-White",
-    "Tavernier",
-    "Haaland",
-    "Calvert-Lewin",
-    "Evanilson",
-    "Dubravka",
-    "Szoboszlai",
-    "Kayode",
-    "Van Hecke"
-   ],
-   "captain": "Haaland",
-   "differentials_vs_me": [
-    "Raya",
-    "Rogers",
-    "Wirtz",
-    "Szoboszlai",
-    "Dubravka",
-    "Kayode",
-    "Calvert-Lewin"
-   ]
-  },
-  {
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
-   "rank": 6,
-   "total": 922,
+   "rank": 5,
+   "total": 924,
    "chip": null,
    "squad": [
     "Tzolakis",
@@ -2479,10 +2445,44 @@
    ]
   },
   {
+   "team": "beef cherki",
+   "manager": "Samuel Dennis",
+   "rank": 6,
+   "total": 924,
+   "chip": null,
+   "squad": [
+    "Raya",
+    "De Cuyper",
+    "Calafiori",
+    "Bogle",
+    "Wirtz",
+    "Rogers",
+    "Gibbs-White",
+    "Tavernier",
+    "Haaland",
+    "Calvert-Lewin",
+    "Evanilson",
+    "Dubravka",
+    "Szoboszlai",
+    "Kayode",
+    "Van Hecke"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Raya",
+    "Rogers",
+    "Wirtz",
+    "Szoboszlai",
+    "Dubravka",
+    "Kayode",
+    "Calvert-Lewin"
+   ]
+  },
+  {
    "team": "Tzolis and Gromit",
    "manager": "Alex Midmore",
    "rank": 7,
-   "total": 919,
+   "total": 920,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2518,7 +2518,7 @@
    "team": "Norris FC",
    "manager": "Rob Norris",
    "rank": 8,
-   "total": 911,
+   "total": 912,
    "chip": null,
    "squad": [
     "Lammens",
@@ -2588,7 +2588,7 @@
    "team": "Static FC",
    "manager": "Nathaniel Josephs",
    "rank": 10,
-   "total": 892,
+   "total": 893,
    "chip": "3xc",
    "squad": [
     "Verbruggen",
@@ -2622,7 +2622,7 @@
    "team": "Prep Big B",
    "manager": "Darren Heath",
    "rank": 11,
-   "total": 855,
+   "total": 856,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2660,7 +2660,7 @@
    "team": "King Scarles",
    "manager": "Tom Horsman",
    "rank": 12,
-   "total": 843,
+   "total": 844,
    "chip": null,
    "squad": [
     "Raya",
@@ -2736,7 +2736,7 @@
    "team": "RebellTeam",
    "manager": "Santi Rebella",
    "rank": 14,
-   "total": 799,
+   "total": 801,
    "chip": null,
    "squad": [
     "Pickford",
@@ -2774,7 +2774,7 @@
    "team": "Jimbledon FC",
    "manager": "James Martin",
    "rank": 15,
-   "total": 708,
+   "total": 709,
    "chip": null,
    "squad": [
     "Kelleher",
@@ -2972,7 +2972,7 @@
    "pos": "FWD",
    "price": 6.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 26.4,
+   "owned_globally_pct": 26.5,
    "i_own": false
   },
   {
@@ -3170,7 +3170,7 @@
    "pos": "FWD",
    "price": 7.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 7.9,
+   "owned_globally_pct": 8.0,
    "i_own": false
   },
   {
