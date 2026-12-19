@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-19T20:50:51Z",
+ "generated_utc": "2026-12-19T21:13:14Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -409,7 +409,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 19.4,
+   "owned_by": 19.5,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -1768,7 +1768,7 @@
    "pos": "MID",
    "price": 6.3,
    "points": 7,
-   "owned_by": 3.0
+   "owned_by": 3.1
   },
   {
    "name": "Torp",
@@ -2954,7 +2954,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 19.4,
+   "owned_globally_pct": 19.5,
    "i_own": true
   },
   {
@@ -3017,7 +3017,7 @@
    "pos": "DEF",
    "price": 4.6,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 17.1,
+   "owned_globally_pct": 17.0,
    "i_own": false
   },
   {
@@ -3134,7 +3134,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 3.0,
+   "owned_globally_pct": 3.1,
    "i_own": false
   },
   {
