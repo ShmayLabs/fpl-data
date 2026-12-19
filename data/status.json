@@ -1,15 +1,13 @@
 {
-  "last_successful_pull_utc": "2026-12-19T10:59:59Z",
+  "last_successful_pull_utc": "2026-12-19T11:26:08Z",
   "data_is_stale": false,
-  "pass_started_utc": "2026-12-19T10:57:36Z",
-  "pass_finished_utc": "2026-12-19T10:59:59Z",
-  "pass_number": 2,
+  "pass_started_utc": "2026-12-19T11:20:01Z",
+  "pass_finished_utc": "2026-12-19T11:26:08Z",
+  "pass_number": 3,
   "gameweek_seen": "16",
   "files_ok": [
     "bootstrap.json",
     "fixtures.json",
-    "my_entry.json",
-    "my_history.json",
     "my_transfers.json",
     "picks_gw1.json",
     "picks_gw2.json",
@@ -26,16 +24,46 @@
     "picks_gw13.json",
     "picks_gw14.json",
     "picks_gw15.json",
-    "live_gw16.json",
     "live_gw15.json"
   ],
-  "files_failed": [],
-  "files_skipped": [
-    "picks_gw16.json"
+  "files_failed": [
+    {
+      "file": "my_entry.json",
+      "error": "HTTP 503 after 3 attempts"
+    },
+    {
+      "file": "my_history.json",
+      "error": "HTTP 503 after 3 attempts"
+    },
+    {
+      "file": "picks_gw16.json",
+      "error": "HTTP 503 after 3 attempts"
+    },
+    {
+      "file": "live_gw16.json",
+      "error": "HTTP 503 after 3 attempts"
+    },
+    {
+      "file": "league_431170",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "league_861373",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "league_1263138",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "file": "league_2430021",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
   ],
+  "files_skipped": [],
   "digest": "ok",
   "render": "ok",
-  "healthy": true,
+  "healthy": false,
   "run_url": "https://github.com/ShmayLabs/fpl-data/actions/runs/50476929031",
   "triggered_by": "schedule"
 }
