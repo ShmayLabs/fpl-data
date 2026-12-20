@@ -2,25 +2,25 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available."
  ],
- "generated_utc": "2026-12-20T19:14:17Z",
+ "generated_utc": "2026-12-20T19:36:40Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
  "squad_from_gw": 16,
  "entry_history": {
   "event": 16,
-  "points": 31,
+  "points": 62,
   "total_points": 937,
-  "rank": 7692999,
-  "rank_sort": 7745871,
+  "rank": 5899984,
+  "rank_sort": 5938827,
   "overall_rank": 1204650,
-  "percentile_rank": 70,
+  "percentile_rank": 55,
   "overall_rank_percentage": "11",
   "bank": 16,
   "value": 1020,
   "event_transfers": 0,
   "event_transfers_cost": 0,
-  "points_on_bench": 21
+  "points_on_bench": 23
  },
  "season_history": [
   {
@@ -250,18 +250,18 @@
   },
   {
    "event": 16,
-   "points": 31,
-   "total_points": 906,
-   "rank": 7692999,
-   "rank_sort": 7745871,
-   "overall_rank": 758085,
-   "percentile_rank": 70,
-   "overall_rank_percentage": "7",
+   "points": 62,
+   "total_points": 937,
+   "rank": 5899984,
+   "rank_sort": 5938827,
+   "overall_rank": 1204650,
+   "percentile_rank": 55,
+   "overall_rank_percentage": "11",
    "bank": 16,
    "value": 1020,
    "event_transfers": 0,
    "event_transfers_cost": 0,
-   "points_on_bench": 21
+   "points_on_bench": 23
   }
  ],
  "squad": [
@@ -327,7 +327,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.6,
-   "owned_by": 39.9,
+   "owned_by": 39.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2858,7 +2858,7 @@
    "pos": "DEF",
    "price": 5.6,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 39.9,
+   "owned_globally_pct": 39.8,
    "i_own": true
   },
   {
