@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is in_progress -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-20T18:02:14Z",
+ "generated_utc": "2026-12-20T18:24:32Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -289,7 +289,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.8,
-   "owned_by": 54.3,
+   "owned_by": 54.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -411,7 +411,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 67,
+   "gw_minutes": 82,
    "form": "4.5",
    "total_points": 77,
    "fixture_state": "in_progress",
@@ -525,7 +525,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 67,
+   "gw_minutes": 78,
    "form": "2.7",
    "total_points": 62,
    "fixture_state": "in_progress",
@@ -582,8 +582,8 @@
      "rank": 4,
      "team": "I\u2019m a Baleba",
      "player": "Tom Healey",
-     "gw": 85,
-     "total": 946
+     "gw": 86,
+     "total": 947
     },
     {
      "rank": 5,
@@ -617,8 +617,8 @@
      "rank": 9,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 71,
-     "total": 835
+     "gw": 72,
+     "total": 836
     },
     {
      "rank": 10,
@@ -1730,7 +1730,7 @@
    "pos": "DEF",
    "price": 5.8,
    "points": 14,
-   "owned_by": 54.3
+   "owned_by": 54.4
   },
   {
    "name": "Haaland",
@@ -1834,7 +1834,7 @@
    "pos": "FWD",
    "price": 7.4,
    "points": 8,
-   "owned_by": 6.3
+   "owned_by": 6.4
   },
   {
    "name": "Verbruggen",
@@ -1998,7 +1998,7 @@
    "team": "I\u2019m a Baleba",
    "manager": "Tom Healey",
    "rank": 4,
-   "total": 946,
+   "total": 947,
    "chip": null,
    "squad": [
     "Raya",
@@ -2180,7 +2180,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 9,
-   "total": 835,
+   "total": 836,
    "chip": null,
    "squad": [
     "Raya",
@@ -2822,7 +2822,7 @@
    "pos": "DEF",
    "price": 5.8,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 54.3,
+   "owned_globally_pct": 54.4,
    "i_own": true
   },
   {
@@ -3065,7 +3065,7 @@
    "pos": "DEF",
    "price": 8.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 30.3,
+   "owned_globally_pct": 30.4,
    "i_own": false
   },
   {
@@ -3605,7 +3605,7 @@
    "pos": "MID",
    "price": 5.3,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.5,
+   "owned_globally_pct": 3.4,
    "i_own": false
   },
   {
@@ -3614,7 +3614,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.2,
+   "owned_globally_pct": 5.1,
    "i_own": false
   },
   {
