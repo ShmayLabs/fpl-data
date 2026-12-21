@@ -3,7 +3,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-21T23:14:58Z",
+ "generated_utc": "2026-12-21T23:37:24Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -11,12 +11,12 @@
  "entry_history": {
   "event": 16,
   "points": 61,
-  "total_points": 968,
+  "total_points": 967,
   "rank": 6717764,
   "rank_sort": 6754580,
-  "overall_rank": 1162022,
+  "overall_rank": 1261357,
   "percentile_rank": 60,
-  "overall_rank_percentage": "10",
+  "overall_rank_percentage": "11",
   "bank": 16,
   "value": 1020,
   "event_transfers": 0,
@@ -385,7 +385,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 36.1,
+   "owned_by": 36.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2841,7 +2841,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 36.1,
+   "owned_globally_pct": 36.0,
    "i_own": true
   },
   {
@@ -3057,7 +3057,7 @@
    "pos": "FWD",
    "price": 7.5,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 23.1,
+   "owned_globally_pct": 23.2,
    "i_own": false
   },
   {
@@ -3165,7 +3165,7 @@
    "pos": "FWD",
    "price": 7.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 8.6,
+   "owned_globally_pct": 8.7,
    "i_own": false
   },
   {
