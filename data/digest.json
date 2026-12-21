@@ -1,8 +1,9 @@
 {
  "SQUAD_ALERTS_READ_THIS_FIRST": [
-  "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available."
+  "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
+  "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-20T23:42:54Z",
+ "generated_utc": "2026-12-21T00:05:13Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": false,
@@ -402,7 +403,7 @@
    "name": "\u00d8degaard",
    "team": "ARS",
    "pos": "MID",
-   "price": 6.7,
+   "price": 6.8,
    "owned_by": 19.7,
    "is_captain": true,
    "is_vice": false,
@@ -516,7 +517,7 @@
    "name": "Mbeumo",
    "team": "MUN",
    "pos": "MID",
-   "price": 7.6,
+   "price": 7.5,
    "owned_by": 11.5,
    "is_captain": false,
    "is_vice": false,
@@ -1760,7 +1761,7 @@
    "name": "Calvert-Lewin",
    "team": "LEE",
    "pos": "FWD",
-   "price": 6.4,
+   "price": 6.5,
    "points": 11,
    "owned_by": 27.8
   },
@@ -1866,7 +1867,7 @@
    "pos": "DEF",
    "price": 4.1,
    "points": 8,
-   "owned_by": 2.2
+   "owned_by": 2.3
   },
   {
    "name": "Hincapie",
@@ -2946,7 +2947,7 @@
    "name": "\u00d8degaard",
    "team": "ARS",
    "pos": "MID",
-   "price": 6.7,
+   "price": 6.8,
    "owned_in_league_pct": 28.0,
    "owned_globally_pct": 19.7,
    "i_own": true
@@ -2964,7 +2965,7 @@
    "name": "Calvert-Lewin",
    "team": "LEE",
    "pos": "FWD",
-   "price": 6.4,
+   "price": 6.5,
    "owned_in_league_pct": 28.0,
    "owned_globally_pct": 27.8,
    "i_own": false
@@ -2982,7 +2983,7 @@
    "name": "Mbeumo",
    "team": "MUN",
    "pos": "MID",
-   "price": 7.6,
+   "price": 7.5,
    "owned_in_league_pct": 24.0,
    "owned_globally_pct": 11.5,
    "i_own": true
@@ -3164,7 +3165,7 @@
    "pos": "FWD",
    "price": 7.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 8.3,
+   "owned_globally_pct": 8.4,
    "i_own": false
   },
   {
@@ -3261,7 +3262,7 @@
    "name": "Cherki",
    "team": "MCI",
    "pos": "MID",
-   "price": 7.5,
+   "price": 7.4,
    "owned_in_league_pct": 8.0,
    "owned_globally_pct": 18.4,
    "i_own": false
