@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-23T00:20:16Z",
+ "generated_utc": "2026-12-23T00:42:38Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -407,7 +407,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 35.1,
+   "owned_by": 35.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 35.1,
+   "owned_globally_pct": 35.0,
    "i_own": true
   },
   {
@@ -2889,7 +2889,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 30.6,
+   "owned_globally_pct": 30.5,
    "i_own": false
   },
   {
@@ -3150,7 +3150,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.6,
+   "owned_globally_pct": 17.5,
    "i_own": false
   },
   {
