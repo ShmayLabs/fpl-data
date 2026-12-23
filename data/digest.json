@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-23T20:34:06Z",
+ "generated_utc": "2026-12-23T20:56:28Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -274,7 +274,7 @@
    "team": "BHA",
    "pos": "GK",
    "price": 5.0,
-   "owned_by": 28.6,
+   "owned_by": 28.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -407,7 +407,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 34.6,
+   "owned_by": 34.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -540,7 +540,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.6,
-   "owned_by": 24.7,
+   "owned_by": 24.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1702,7 +1702,7 @@
    "pos": "MID",
    "price": 6.6,
    "points": 18,
-   "owned_by": 24.7
+   "owned_by": 24.8
   },
   {
    "name": "Gomez",
@@ -1726,7 +1726,7 @@
    "pos": "MID",
    "price": 7.0,
    "points": 15,
-   "owned_by": 5.4
+   "owned_by": 5.5
   },
   {
    "name": "B.Fernandes",
@@ -1878,7 +1878,7 @@
    "pos": "GK",
    "price": 5.0,
    "points": 8,
-   "owned_by": 28.6
+   "owned_by": 28.7
   },
   {
    "name": "Gro\u00df",
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 34.6,
+   "owned_globally_pct": 34.5,
    "i_own": true
   },
   {
@@ -2898,7 +2898,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 24.7,
+   "owned_globally_pct": 24.8,
    "i_own": true
   },
   {
@@ -2934,7 +2934,7 @@
    "pos": "GK",
    "price": 5.0,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 28.6,
+   "owned_globally_pct": 28.7,
    "i_own": true
   },
   {
@@ -3303,7 +3303,7 @@
    "pos": "MID",
    "price": 7.4,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 11.6,
+   "owned_globally_pct": 11.5,
    "i_own": false
   },
   {
