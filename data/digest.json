@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-23T22:48:19Z",
+ "generated_utc": "2026-12-23T23:10:41Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -369,7 +369,7 @@
    "team": "NFO",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 15.0,
+   "owned_by": 14.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -388,7 +388,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 19.9,
+   "owned_by": 20.0,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -1718,7 +1718,7 @@
    "pos": "MID",
    "price": 5.1,
    "points": 15,
-   "owned_by": 3.5
+   "owned_by": 3.6
   },
   {
    "name": "Gakpo",
@@ -1734,7 +1734,7 @@
    "pos": "MID",
    "price": 11.7,
    "points": 15,
-   "owned_by": 20.4
+   "owned_by": 20.5
   },
   {
    "name": "De Cuyper",
@@ -2916,7 +2916,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 15.0,
+   "owned_globally_pct": 14.9,
    "i_own": true
   },
   {
@@ -2952,7 +2952,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 19.9,
+   "owned_globally_pct": 20.0,
    "i_own": true
   },
   {
@@ -3087,7 +3087,7 @@
    "pos": "MID",
    "price": 11.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 20.4,
+   "owned_globally_pct": 20.5,
    "i_own": false
   },
   {
@@ -3213,7 +3213,7 @@
    "pos": "GK",
    "price": 5.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.0,
+   "owned_globally_pct": 5.9,
    "i_own": false
   },
   {
@@ -3465,7 +3465,7 @@
    "pos": "MID",
    "price": 5.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.5,
+   "owned_globally_pct": 3.6,
    "i_own": false
   },
   {
