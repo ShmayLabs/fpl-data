@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-24T18:12:08Z",
+ "generated_utc": "2026-12-24T18:34:35Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -350,7 +350,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.8,
-   "owned_by": 55.2,
+   "owned_by": 55.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -407,7 +407,7 @@
    "team": "BOU",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 34.0,
+   "owned_by": 33.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1742,7 +1742,7 @@
    "pos": "DEF",
    "price": 5.8,
    "points": 14,
-   "owned_by": 55.2
+   "owned_by": 55.3
   },
   {
    "name": "Haaland",
@@ -2826,7 +2826,7 @@
    "pos": "DEF",
    "price": 5.8,
    "owned_in_league_pct": 64.0,
-   "owned_globally_pct": 55.2,
+   "owned_globally_pct": 55.3,
    "i_own": true
   },
   {
@@ -2844,7 +2844,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 34.0,
+   "owned_globally_pct": 33.9,
    "i_own": true
   },
   {
