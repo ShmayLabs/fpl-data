@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-24T23:03:39Z",
+ "generated_utc": "2026-12-24T23:25:56Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -388,7 +388,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 20.0,
+   "owned_by": 20.1,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -1710,7 +1710,7 @@
    "pos": "MID",
    "price": 5.1,
    "points": 16,
-   "owned_by": 6.1
+   "owned_by": 6.2
   },
   {
    "name": "Alysson",
@@ -2952,7 +2952,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 20.0,
+   "owned_globally_pct": 20.1,
    "i_own": true
   },
   {
@@ -3051,7 +3051,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 8.9,
+   "owned_globally_pct": 9.0,
    "i_own": false
   },
   {
@@ -3132,7 +3132,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 4.8,
+   "owned_globally_pct": 4.9,
    "i_own": false
   },
   {
@@ -3177,7 +3177,7 @@
    "pos": "MID",
    "price": 5.1,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.1,
+   "owned_globally_pct": 6.2,
    "i_own": false
   },
   {
@@ -3213,7 +3213,7 @@
    "pos": "GK",
    "price": 5.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.9,
+   "owned_globally_pct": 5.8,
    "i_own": false
   },
   {
