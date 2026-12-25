@@ -6,7 +6,7 @@
   "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
   "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-25T17:37:01Z",
+ "generated_utc": "2026-12-25T17:59:25Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
@@ -426,7 +426,7 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_by": 78.8,
+   "owned_by": 78.7,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -445,7 +445,7 @@
    "team": "BOU",
    "pos": "FWD",
    "price": 6.7,
-   "owned_by": 27.8,
+   "owned_by": 27.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -502,7 +502,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 37.6,
+   "owned_by": 37.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1750,7 +1750,7 @@
    "pos": "FWD",
    "price": 15.9,
    "points": 13,
-   "owned_by": 78.8
+   "owned_by": 78.7
   },
   {
    "name": "Osorio",
@@ -2817,7 +2817,7 @@
    "pos": "FWD",
    "price": 15.9,
    "owned_in_league_pct": 92.0,
-   "owned_globally_pct": 78.8,
+   "owned_globally_pct": 78.7,
    "i_own": true
   },
   {
@@ -2835,7 +2835,7 @@
    "pos": "FWD",
    "price": 6.7,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 27.8,
+   "owned_globally_pct": 27.7,
    "i_own": true
   },
   {
@@ -2862,7 +2862,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 37.6,
+   "owned_globally_pct": 37.5,
    "i_own": true
   },
   {
@@ -2889,7 +2889,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 29.8,
+   "owned_globally_pct": 29.7,
    "i_own": false
   },
   {
@@ -3060,7 +3060,7 @@
    "pos": "FWD",
    "price": 7.5,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 26.4,
+   "owned_globally_pct": 26.5,
    "i_own": false
   },
   {
@@ -3168,7 +3168,7 @@
    "pos": "FWD",
    "price": 7.9,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 10.9,
+   "owned_globally_pct": 11.0,
    "i_own": false
   },
   {
