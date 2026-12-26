@@ -5,7 +5,7 @@
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T21:30:52Z",
+ "generated_utc": "2026-12-26T21:53:14Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -326,7 +326,7 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 16.0,
+   "owned_by": 16.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -448,7 +448,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 12,
-   "gw_minutes": 66,
+   "gw_minutes": 89,
    "form": "9.0",
    "total_points": 126,
    "fixture_state": "in_progress",
@@ -459,7 +459,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.5,
-   "owned_by": 30.6,
+   "owned_by": 30.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -524,7 +524,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 66,
+   "gw_minutes": 84,
    "form": "8.2",
    "total_points": 100,
    "fixture_state": "in_progress",
@@ -635,15 +635,15 @@
      "rank": 9,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 45,
-     "total": 884
+     "gw": 46,
+     "total": 885
     },
     {
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 36,
-     "total": 829
+     "gw": 37,
+     "total": 830
     },
     {
      "rank": 11,
@@ -830,8 +830,8 @@
      "rank": 25,
      "team": "Cruckle FC",
      "player": "Michael Clarkson",
-     "gw": 56,
-     "total": 951
+     "gw": 57,
+     "total": 952
     }
    ]
   },
@@ -934,8 +934,8 @@
      "rank": 14,
      "team": "RebellTeam",
      "player": "Santi Rebella",
-     "gw": 11,
-     "total": 825
+     "gw": 13,
+     "total": 827
     },
     {
      "rank": 15,
@@ -1852,7 +1852,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 8,
-   "owned_by": 9.5
+   "owned_by": 9.6
   },
   {
    "name": "Diop",
@@ -2200,7 +2200,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 9,
-   "total": 884,
+   "total": 885,
    "chip": null,
    "squad": [
     "Raya",
@@ -2238,7 +2238,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 829,
+   "total": 830,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2758,7 +2758,7 @@
    "team": "RebellTeam",
    "manager": "Santi Rebella",
    "rank": 14,
-   "total": 825,
+   "total": 827,
    "chip": null,
    "squad": [
     "Pickford",
@@ -2859,7 +2859,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 37.4,
+   "owned_globally_pct": 37.3,
    "i_own": false
   },
   {
@@ -2877,7 +2877,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 30.6,
+   "owned_globally_pct": 30.7,
    "i_own": true
   },
   {
@@ -2967,7 +2967,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 16.0,
+   "owned_globally_pct": 16.1,
    "i_own": true
   },
   {
@@ -2976,7 +2976,7 @@
    "pos": "FWD",
    "price": 7.5,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 28.6,
+   "owned_globally_pct": 28.7,
    "i_own": false
   },
   {
@@ -3075,7 +3075,7 @@
    "pos": "MID",
    "price": 11.7,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.9,
+   "owned_globally_pct": 21.0,
    "i_own": false
   },
   {
@@ -3138,7 +3138,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 9.5,
+   "owned_globally_pct": 9.6,
    "i_own": false
   },
   {
@@ -3228,7 +3228,7 @@
    "pos": "DEF",
    "price": 4.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 7.3,
+   "owned_globally_pct": 7.4,
    "i_own": false
   },
   {
