@@ -5,7 +5,7 @@
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T23:22:46Z",
+ "generated_utc": "2026-12-26T23:45:09Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -774,8 +774,8 @@
      "rank": 17,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 50,
-     "total": 999
+     "gw": 51,
+     "total": 1000
     },
     {
      "rank": 18,
@@ -830,8 +830,8 @@
      "rank": 25,
      "team": "Cruckle FC",
      "player": "Michael Clarkson",
-     "gw": 56,
-     "total": 951
+     "gw": 57,
+     "total": 952
     }
    ]
   },
@@ -878,8 +878,8 @@
      "rank": 6,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 50,
-     "total": 999
+     "gw": 51,
+     "total": 1000
     },
     {
      "rank": 7,
@@ -892,8 +892,8 @@
      "rank": 8,
      "team": "Norris FC",
      "player": "Rob Norris",
-     "gw": 49,
-     "total": 989
+     "gw": 50,
+     "total": 990
     },
     {
      "rank": 9,
@@ -1852,7 +1852,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 8,
-   "owned_by": 9.6
+   "owned_by": 9.7
   },
   {
    "name": "Diop",
@@ -1903,12 +1903,12 @@
    "owned_by": 3.7
   },
   {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 5.0,
+   "name": "Ajer",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.7,
    "points": 7,
-   "owned_by": 29.2
+   "owned_by": 7.4
   }
  ],
  "rival_count": 25,
@@ -2460,7 +2460,7 @@
    "team": "Static FC",
    "manager": "Nathaniel Josephs",
    "rank": 6,
-   "total": 999,
+   "total": 1000,
    "chip": null,
    "squad": [
     "Raya",
@@ -2534,7 +2534,7 @@
    "team": "Norris FC",
    "manager": "Rob Norris",
    "rank": 8,
-   "total": 989,
+   "total": 990,
    "chip": "wildcard",
    "squad": [
     "Raya",
@@ -2976,7 +2976,7 @@
    "pos": "FWD",
    "price": 7.5,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 28.7,
+   "owned_globally_pct": 28.8,
    "i_own": false
   },
   {
@@ -3138,7 +3138,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 9.6,
+   "owned_globally_pct": 9.7,
    "i_own": false
   },
   {
@@ -3219,7 +3219,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.4,
+   "owned_globally_pct": 17.5,
    "i_own": false
   },
   {
@@ -3372,7 +3372,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.5,
+   "owned_globally_pct": 6.4,
    "i_own": false
   },
   {
