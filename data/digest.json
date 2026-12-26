@@ -5,7 +5,7 @@
   "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T21:53:14Z",
+ "generated_utc": "2026-12-26T22:15:36Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -448,10 +448,10 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 12,
-   "gw_minutes": 89,
+   "gw_minutes": 90,
    "form": "9.0",
    "total_points": 126,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -516,7 +516,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.6,
-   "owned_by": 25.7,
+   "owned_by": 25.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -527,7 +527,7 @@
    "gw_minutes": 84,
    "form": "8.2",
    "total_points": 100,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -635,15 +635,15 @@
      "rank": 9,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 46,
-     "total": 885
+     "gw": 45,
+     "total": 884
     },
     {
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 37,
-     "total": 830
+     "gw": 36,
+     "total": 829
     },
     {
      "rank": 11,
@@ -830,8 +830,8 @@
      "rank": 25,
      "team": "Cruckle FC",
      "player": "Michael Clarkson",
-     "gw": 57,
-     "total": 952
+     "gw": 56,
+     "total": 951
     }
    ]
   },
@@ -2200,7 +2200,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 9,
-   "total": 885,
+   "total": 884,
    "chip": null,
    "squad": [
     "Raya",
@@ -2238,7 +2238,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 830,
+   "total": 829,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2913,7 +2913,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 25.7,
+   "owned_globally_pct": 25.8,
    "i_own": true
   },
   {
