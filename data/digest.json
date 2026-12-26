@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T17:42:33Z",
+ "generated_utc": "2026-12-26T18:04:58Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -506,10 +506,10 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 1,
-   "gw_minutes": 9,
-   "form": "4.3",
-   "total_points": 85,
+   "gw_points": 5,
+   "gw_minutes": 31,
+   "form": "5.0",
+   "total_points": 89,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -878,17 +878,17 @@
     },
     {
      "rank": 6,
+     "team": "Accringtonali FC",
+     "player": "Kyle Broadhurst",
+     "gw": 26,
+     "total": 978
+    },
+    {
+     "rank": 7,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
      "gw": 26,
      "total": 975
-    },
-    {
-     "rank": 7,
-     "team": "Accringtonali FC",
-     "player": "Kyle Broadhurst",
-     "gw": 22,
-     "total": 974
     },
     {
      "rank": 8,
@@ -1734,7 +1734,7 @@
    "pos": "FWD",
    "price": 5.4,
    "points": 11,
-   "owned_by": 5.1
+   "owned_by": 5.2
   },
   {
    "name": "Maddison",
@@ -1766,7 +1766,7 @@
    "pos": "DEF",
    "price": 4.9,
    "points": 10,
-   "owned_by": 0.5
+   "owned_by": 0.6
   },
   {
    "name": "De Cuyper",
@@ -1782,7 +1782,7 @@
    "pos": "DEF",
    "price": 3.9,
    "points": 10,
-   "owned_by": 3.0
+   "owned_by": 3.1
   },
   {
    "name": "Van Hecke",
@@ -2459,46 +2459,10 @@
    ]
   },
   {
-   "team": "Static FC",
-   "manager": "Nathaniel Josephs",
-   "rank": 6,
-   "total": 975,
-   "chip": null,
-   "squad": [
-    "Raya",
-    "Ajer",
-    "Gabriel",
-    "De Cuyper",
-    "Alysson",
-    "Rogers",
-    "\u00d8degaard",
-    "Gomez",
-    "Manzambi",
-    "Jo\u00e3o Pedro",
-    "Haaland",
-    "Verbruggen",
-    "Fernandez-Pardo",
-    "Bogle",
-    "Van Hecke"
-   ],
-   "captain": "Haaland",
-   "differentials_vs_me": [
-    "Raya",
-    "Gabriel",
-    "Jo\u00e3o Pedro",
-    "Rogers",
-    "Alysson",
-    "Manzambi",
-    "Ajer",
-    "Fernandez-Pardo",
-    "Gomez"
-   ]
-  },
-  {
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
-   "rank": 7,
-   "total": 974,
+   "rank": 6,
+   "total": 978,
    "chip": "3xc",
    "squad": [
     "Tzolakis",
@@ -2530,6 +2494,42 @@
     "Kayode",
     "Isak",
     "O.Dango"
+   ]
+  },
+  {
+   "team": "Static FC",
+   "manager": "Nathaniel Josephs",
+   "rank": 7,
+   "total": 975,
+   "chip": null,
+   "squad": [
+    "Raya",
+    "Ajer",
+    "Gabriel",
+    "De Cuyper",
+    "Alysson",
+    "Rogers",
+    "\u00d8degaard",
+    "Gomez",
+    "Manzambi",
+    "Jo\u00e3o Pedro",
+    "Haaland",
+    "Verbruggen",
+    "Fernandez-Pardo",
+    "Bogle",
+    "Van Hecke"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Raya",
+    "Gabriel",
+    "Jo\u00e3o Pedro",
+    "Rogers",
+    "Alysson",
+    "Manzambi",
+    "Ajer",
+    "Fernandez-Pardo",
+    "Gomez"
    ]
   },
   {
@@ -3536,7 +3536,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.0,
+   "owned_globally_pct": 3.1,
    "i_own": false
   },
   {
@@ -3599,7 +3599,7 @@
    "pos": "FWD",
    "price": 6.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.8,
+   "owned_globally_pct": 2.7,
    "i_own": false
   },
   {
@@ -3662,7 +3662,7 @@
    "pos": "FWD",
    "price": 5.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.1,
+   "owned_globally_pct": 5.2,
    "i_own": false
   },
   {
