@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T16:57:43Z",
+ "generated_utc": "2026-12-26T17:20:06Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -300,9 +300,9 @@
    "news": "",
    "gw_points": 7,
    "gw_minutes": 90,
-   "form": "6.2",
-   "total_points": 96,
-   "fixture_state": "in_progress",
+   "form": "6.3",
+   "total_points": 97,
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -321,7 +321,7 @@
    "gw_minutes": 80,
    "form": "6.5",
    "total_points": 115,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -397,7 +397,7 @@
    "gw_minutes": 90,
    "form": "4.8",
    "total_points": 103,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -462,7 +462,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.5,
-   "owned_by": 30.5,
+   "owned_by": 30.6,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -492,7 +492,7 @@
    "gw_minutes": 90,
    "form": "3.5",
    "total_points": 78,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -549,7 +549,7 @@
    "gw_minutes": 90,
    "form": "3.5",
    "total_points": 84,
-   "fixture_state": "in_progress",
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -2880,7 +2880,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 30.5,
+   "owned_globally_pct": 30.6,
    "i_own": true
   },
   {
@@ -3348,7 +3348,7 @@
    "pos": "GK",
    "price": 5.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 7.7,
+   "owned_globally_pct": 7.6,
    "i_own": false
   },
   {
