@@ -7,7 +7,7 @@
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T19:12:10Z",
+ "generated_utc": "2026-12-26T19:34:34Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -385,7 +385,7 @@
    "team": "BHA",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 50.2,
+   "owned_by": 50.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -442,7 +442,7 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_by": 78.8,
+   "owned_by": 78.9,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -506,11 +506,11 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 3,
-   "gw_minutes": 79,
-   "form": "4.7",
-   "total_points": 87,
-   "fixture_state": "in_progress",
+   "gw_points": 4,
+   "gw_minutes": 90,
+   "form": "4.8",
+   "total_points": 88,
+   "fixture_state": "played",
    "zero_minutes_means": null
   },
   {
@@ -739,17 +739,17 @@
     },
     {
      "rank": 12,
+     "team": "Woodys Wanderers",
+     "player": "Stephen Wood",
+     "gw": 26,
+     "total": 990
+    },
+    {
+     "rank": 13,
      "team": "Blind Faith",
      "player": "Janied Inayat",
      "gw": 24,
      "total": 988
-    },
-    {
-     "rank": 13,
-     "team": "Woodys Wanderers",
-     "player": "Stephen Wood",
-     "gw": 23,
-     "total": 987
     },
     {
      "rank": 14,
@@ -859,8 +859,8 @@
      "rank": 3,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 50,
-     "total": 994
+     "gw": 53,
+     "total": 997
     },
     {
      "rank": 4,
@@ -880,8 +880,8 @@
      "rank": 6,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
-     "gw": 26,
-     "total": 978
+     "gw": 27,
+     "total": 979
     },
     {
      "rank": 7,
@@ -943,8 +943,8 @@
      "rank": 15,
      "team": "Jimbledon FC",
      "player": "James Martin",
-     "gw": 12,
-     "total": 735
+     "gw": 11,
+     "total": 734
     }
    ]
   }
@@ -1777,12 +1777,12 @@
    "owned_by": 55.8
   },
   {
-   "name": "Mac Allister",
+   "name": "Szoboszlai",
    "team": "LIV",
    "pos": "MID",
-   "price": 5.4,
+   "price": 6.9,
    "points": 10,
-   "owned_by": 1.1
+   "owned_by": 16.1
   },
   {
    "name": "O'Nien",
@@ -1815,6 +1815,14 @@
    "price": 7.0,
    "points": 9,
    "owned_by": 29.3
+  },
+  {
+   "name": "Mac Allister",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 5.4,
+   "points": 9,
+   "owned_by": 1.1
   },
   {
    "name": "Kinsky",
@@ -1889,28 +1897,20 @@
    "owned_by": 0.5
   },
   {
-   "name": "Szoboszlai",
-   "team": "LIV",
-   "pos": "MID",
-   "price": 6.9,
-   "points": 7,
-   "owned_by": 16.1
-  },
-  {
-   "name": "Thomas",
-   "team": "HUL",
-   "pos": "MID",
-   "price": 5.5,
-   "points": 7,
-   "owned_by": 0.0
-  },
-  {
    "name": "Mings",
    "team": "AVL",
    "pos": "DEF",
    "price": 4.4,
    "points": 6,
    "owned_by": 0.3
+  },
+  {
+   "name": "Maatsen",
+   "team": "AVL",
+   "pos": "DEF",
+   "price": 4.4,
+   "points": 6,
+   "owned_by": 0.6
   }
  ],
  "rival_count": 25,
@@ -2353,7 +2353,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 3,
-   "total": 994,
+   "total": 997,
    "chip": "bboost",
    "squad": [
     "Raya",
@@ -2462,7 +2462,7 @@
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
    "rank": 6,
-   "total": 978,
+   "total": 979,
    "chip": "3xc",
    "squad": [
     "Tzolakis",
@@ -2799,7 +2799,7 @@
    "team": "Jimbledon FC",
    "manager": "James Martin",
    "rank": 15,
-   "total": 735,
+   "total": 734,
    "chip": null,
    "squad": [
     "Kelleher",
@@ -2843,7 +2843,7 @@
    "pos": "FWD",
    "price": 15.9,
    "owned_in_league_pct": 88.0,
-   "owned_globally_pct": 78.8,
+   "owned_globally_pct": 78.9,
    "i_own": true
   },
   {
@@ -2888,7 +2888,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 50.2,
+   "owned_globally_pct": 50.1,
    "i_own": true
   },
   {
