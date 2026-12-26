@@ -13,7 +13,7 @@
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T13:06:04Z",
+ "generated_utc": "2026-12-26T13:28:22Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -342,7 +342,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 31,
+   "gw_minutes": 45,
    "form": "4.5",
    "total_points": 85,
    "fixture_state": "in_progress",
@@ -361,7 +361,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 31,
+   "gw_minutes": 45,
    "form": "3.3",
    "total_points": 82,
    "fixture_state": "in_progress",
@@ -475,7 +475,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 31,
+   "gw_minutes": 45,
    "form": "6.0",
    "total_points": 84,
    "fixture_state": "in_progress",
@@ -1735,20 +1735,12 @@
    "owned_by": 9.1
   },
   {
-   "name": "McGinn",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 5.3,
-   "points": 2,
-   "owned_by": 3.2
-  },
-  {
-   "name": "Cash",
+   "name": "Maatsen",
    "team": "AVL",
    "pos": "DEF",
-   "price": 4.3,
-   "points": 1,
-   "owned_by": 2.9
+   "price": 4.4,
+   "points": 2,
+   "owned_by": 0.6
   },
   {
    "name": "Mings",
@@ -1759,20 +1751,20 @@
    "owned_by": 0.3
   },
   {
-   "name": "Maatsen",
-   "team": "AVL",
-   "pos": "DEF",
-   "price": 4.4,
-   "points": 1,
-   "owned_by": 0.6
-  },
-  {
    "name": "Buend\u00eda",
    "team": "AVL",
    "pos": "MID",
    "price": 5.6,
    "points": 1,
    "owned_by": 0.8
+  },
+  {
+   "name": "McGinn",
+   "team": "AVL",
+   "pos": "MID",
+   "price": 5.3,
+   "points": 1,
+   "owned_by": 3.2
   },
   {
    "name": "Barkley",
@@ -2886,7 +2878,7 @@
    "pos": "DEF",
    "price": 8.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 31.1,
+   "owned_globally_pct": 31.2,
    "i_own": false
   },
   {
