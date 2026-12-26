@@ -1,14 +1,16 @@
 {
-  "last_successful_pull_utc": "2026-12-26T11:36:50Z",
+  "last_successful_pull_utc": "2026-12-26T11:59:09Z",
   "data_is_stale": false,
-  "pass_started_utc": "2026-12-26T11:34:46Z",
-  "pass_finished_utc": "2026-12-26T11:36:50Z",
-  "pass_number": 6,
-  "gameweek_seen": "17",
+  "pass_started_utc": "2026-12-26T11:56:52Z",
+  "pass_finished_utc": "2026-12-26T11:59:09Z",
+  "pass_number": 7,
+  "gameweek_seen": "18",
   "files_ok": [
     "bootstrap.json",
     "fixtures.json",
     "my_entry.json",
+    "my_history.json",
+    "my_transfers.json",
     "picks_gw1.json",
     "picks_gw2.json",
     "picks_gw3.json",
@@ -26,23 +28,16 @@
     "picks_gw15.json",
     "picks_gw16.json",
     "picks_gw17.json",
-    "live_gw17.json",
-    "live_gw16.json"
+    "live_gw18.json",
+    "live_gw17.json"
   ],
-  "files_failed": [
-    {
-      "file": "my_history.json",
-      "error": "HTTP 503 after 3 attempts"
-    },
-    {
-      "file": "my_transfers.json",
-      "error": "HTTP 503 after 3 attempts"
-    }
+  "files_failed": [],
+  "files_skipped": [
+    "picks_gw18.json"
   ],
-  "files_skipped": [],
   "digest": "ok",
   "render": "ok",
-  "healthy": false,
+  "healthy": true,
   "run_url": "https://github.com/ShmayLabs/fpl-data/actions/runs/51929432686",
   "triggered_by": "schedule"
 }
