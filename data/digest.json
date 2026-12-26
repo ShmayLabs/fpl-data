@@ -1,30 +1,42 @@
 {
  "SQUAD_ALERTS_READ_THIS_FIRST": [
-  "PRICE FALL: Tavernier dropped \u00a30.1m this gameweek.",
-  "PRICE FALL: Evanilson dropped \u00a30.1m this gameweek.",
+  "NOT YET PLAYED: Verbruggen (BHA) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: De Cuyper (BHA) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Muharemovi\u0107 (LEE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Bogle (LEE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Gibbs-White (NFO) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Gro\u00df (BHA) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: \u00d8degaard (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek.",
+  "NOT YET PLAYED: Mbeumo (MUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Haaland (MCI) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Calvert-Lewin (LEE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Tzolakis (HUL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
+  "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "PRICE FALL: Calafiori dropped \u00a30.1m this gameweek.",
-  "ZERO MINUTES: Calafiori (ARS) played no part in a FINISHED match despite being available.",
-  "PRICE FALL: Mbeumo dropped \u00a30.1m this gameweek."
+  "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T11:14:44Z",
+ "generated_utc": "2026-12-26T11:36:50Z",
  "next_gw": 17,
  "next_deadline_utc": "2026-12-26T11:00:00Z",
  "gw_finished": true,
- "squad_from_gw": 16,
+ "squad_from_gw": 17,
  "entry_history": {
-  "event": 16,
-  "points": 64,
+  "event": 17,
+  "points": 0,
   "total_points": 970,
-  "rank": 6622768,
-  "rank_sort": 6661826,
+  "rank": null,
+  "rank_sort": null,
   "overall_rank": 1227791,
-  "percentile_rank": 60,
-  "overall_rank_percentage": "11",
-  "bank": 16,
-  "value": 1020,
-  "event_transfers": 0,
+  "percentile_rank": null,
+  "overall_rank_percentage": null,
+  "bank": 18,
+  "value": 1018,
+  "event_transfers": 2,
   "event_transfers_cost": 0,
-  "points_on_bench": 20
+  "points_on_bench": 0
  },
  "season_history": [
   {
@@ -281,12 +293,31 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 8,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "6.2",
    "total_points": 90,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.8,
+   "owned_by": 56.0,
+   "is_captain": true,
+   "is_vice": false,
+   "on_bench": false,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "5.8",
+   "total_points": 105,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Muharemovi\u0107",
@@ -300,31 +331,12 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 6,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "5.4",
    "total_points": 85,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "Van Hecke",
-   "team": "TOT",
-   "pos": "DEF",
-   "price": 5.2,
-   "owned_by": 19.0,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "a",
-   "chance_next": 100,
-   "news": "",
-   "gw_points": 3,
-   "gw_minutes": 90,
-   "form": "2.4",
-   "total_points": 75,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Bogle",
@@ -338,31 +350,12 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 7,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "4.0",
    "total_points": 82,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.8,
-   "owned_by": 56.0,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 14,
-   "gw_minutes": 86,
-   "form": "5.8",
-   "total_points": 105,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Gibbs-White",
@@ -376,12 +369,31 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "5.6",
    "total_points": 69,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "Gro\u00df",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 6.4,
+   "owned_by": 49.9,
+   "is_captain": false,
+   "is_vice": false,
+   "on_bench": false,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "5.2",
+   "total_points": 100,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "\u00d8degaard",
@@ -389,37 +401,37 @@
    "pos": "MID",
    "price": 6.8,
    "owned_by": 20.5,
-   "is_captain": true,
-   "is_vice": false,
-   "on_bench": false,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 2,
-   "gw_minutes": 82,
-   "form": "4.4",
-   "total_points": 77,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "Tavernier",
-   "team": "BOU",
-   "pos": "MID",
-   "price": 6.8,
-   "owned_by": 30.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 3,
-   "gw_minutes": 80,
-   "form": "3.6",
-   "total_points": 84,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "4.4",
+   "total_points": 77,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "Mbeumo",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 7.5,
+   "owned_by": 10.9,
+   "is_captain": false,
+   "is_vice": false,
+   "on_bench": false,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "3.0",
+   "total_points": 62,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Haaland",
@@ -433,31 +445,31 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 13,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "8.4",
    "total_points": 114,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
-   "name": "Evanilson",
-   "team": "BOU",
+   "name": "Calvert-Lewin",
+   "team": "LEE",
    "pos": "FWD",
-   "price": 6.7,
-   "owned_by": 24.9,
+   "price": 6.5,
+   "owned_by": 30.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
    "status": "a",
-   "chance_next": null,
+   "chance_next": 100,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 64,
-   "form": "3.0",
-   "total_points": 82,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "7.0",
+   "total_points": 83,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Barry",
@@ -471,12 +483,12 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 2,
-   "gw_minutes": 90,
+   "gw_points": 0,
+   "gw_minutes": 0,
    "form": "3.8",
    "total_points": 76,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Tzolakis",
@@ -491,11 +503,49 @@
    "chance_next": null,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 90,
+   "gw_minutes": 0,
    "form": "5.0",
    "total_points": 84,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "Barnes",
+   "team": "NEW",
+   "pos": "MID",
+   "price": 6.6,
+   "owned_by": 24.9,
+   "is_captain": false,
+   "is_vice": false,
+   "on_bench": true,
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "9.4",
+   "total_points": 98,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+  },
+  {
+   "name": "Van Hecke",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 5.2,
+   "owned_by": 19.0,
+   "is_captain": false,
+   "is_vice": false,
+   "on_bench": true,
+   "status": "a",
+   "chance_next": 100,
+   "news": "",
+   "gw_points": 0,
+   "gw_minutes": 0,
+   "form": "2.4",
+   "total_points": 75,
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   },
   {
    "name": "Calafiori",
@@ -513,50 +563,276 @@
    "gw_minutes": 0,
    "form": "1.4",
    "total_points": 65,
-   "fixture_state": "played",
-   "zero_minutes_means": "match finished and he played no part"
-  },
-  {
-   "name": "Mbeumo",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 7.5,
-   "owned_by": 10.9,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": true,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 2,
-   "gw_minutes": 78,
-   "form": "3.0",
-   "total_points": 62,
-   "fixture_state": "played",
-   "zero_minutes_means": null
-  },
-  {
-   "name": "Barnes",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 6.6,
-   "owned_by": 24.9,
-   "is_captain": false,
-   "is_vice": false,
-   "on_bench": true,
-   "status": "a",
-   "chance_next": null,
-   "news": "",
-   "gw_points": 18,
-   "gw_minutes": 90,
-   "form": "9.4",
-   "total_points": 98,
-   "fixture_state": "played",
-   "zero_minutes_means": null
+   "fixture_state": "not_kicked_off",
+   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
   }
  ],
  "flagged_players": [],
  "mini_leagues": [
+  {
+   "id": "799195",
+   "name": "Fellas League",
+   "table": [
+    {
+     "rank": 1,
+     "team": "Bayer Neverlusen",
+     "player": "Jamie Mourant",
+     "gw": 116,
+     "total": 1023
+    },
+    {
+     "rank": 2,
+     "team": "HaCunha Matata",
+     "player": "Oliver Norris",
+     "gw": 81,
+     "total": 981
+    },
+    {
+     "rank": 3,
+     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
+     "player": "Aidan Whitehouse",
+     "gw": 64,
+     "total": 970
+    },
+    {
+     "rank": 4,
+     "team": "I\u2019m a Baleba",
+     "player": "Tom Healey",
+     "gw": 88,
+     "total": 949
+    },
+    {
+     "rank": 5,
+     "team": "Class of 94",
+     "player": "Dan Healey",
+     "gw": 69,
+     "total": 904
+    },
+    {
+     "rank": 6,
+     "team": "Tics Champs By Xmas",
+     "player": "Kieron Murphy",
+     "gw": 59,
+     "total": 901
+    },
+    {
+     "rank": 7,
+     "team": "hitmeinthesaka",
+     "player": "Liam Fearnley",
+     "gw": 98,
+     "total": 882
+    },
+    {
+     "rank": 8,
+     "team": "net six and chill",
+     "player": "william batterbury",
+     "gw": 75,
+     "total": 864
+    },
+    {
+     "rank": 9,
+     "team": "T_R",
+     "player": "Tom Roberts",
+     "gw": 75,
+     "total": 839
+    },
+    {
+     "rank": 10,
+     "team": "Wunited",
+     "player": "Luke Woodward",
+     "gw": 54,
+     "total": 793
+    },
+    {
+     "rank": 11,
+     "team": "The Goal Hangers",
+     "player": "Nik Barlow",
+     "gw": 52,
+     "total": 783
+    }
+   ]
+  },
+  {
+   "id": "861373",
+   "name": "Co-op DT&D Championship",
+   "table": [
+    {
+     "rank": 1,
+     "team": "Not too Xabi",
+     "player": "Niall Walsh",
+     "gw": 115,
+     "total": 1027
+    },
+    {
+     "rank": 2,
+     "team": "Kash FC",
+     "player": "Prakash Shan",
+     "gw": 116,
+     "total": 1016
+    },
+    {
+     "rank": 3,
+     "team": "HMH Ath",
+     "player": "Craig Hughes",
+     "gw": 77,
+     "total": 1010
+    },
+    {
+     "rank": 4,
+     "team": "Previously Athletic",
+     "player": "Phil Dudson",
+     "gw": 73,
+     "total": 1009
+    },
+    {
+     "rank": 5,
+     "team": "ChickenTikka Mangala",
+     "player": "James Davies",
+     "gw": 83,
+     "total": 1006
+    },
+    {
+     "rank": 6,
+     "team": "Expected Toulouse",
+     "player": "Joe McClelland",
+     "gw": 79,
+     "total": 992
+    },
+    {
+     "rank": 7,
+     "team": "Matt's Team",
+     "player": "Matt Lowe",
+     "gw": 82,
+     "total": 990
+    },
+    {
+     "rank": 8,
+     "team": "Gangsters Allardyce",
+     "player": "Jordan White",
+     "gw": 70,
+     "total": 989
+    },
+    {
+     "rank": 9,
+     "team": "Paul's Team",
+     "player": "Paul Larkin",
+     "gw": 76,
+     "total": 986
+    },
+    {
+     "rank": 10,
+     "team": "Claude Mak\u00e9l\u00e9l\u00e9",
+     "player": "Aidan Whitehouse",
+     "gw": 64,
+     "total": 970
+    },
+    {
+     "rank": 11,
+     "team": "Ctrl Alt De Ligt",
+     "player": "Ian Cox",
+     "gw": 99,
+     "total": 969
+    },
+    {
+     "rank": 12,
+     "team": "Blind Faith",
+     "player": "Janied Inayat",
+     "gw": 79,
+     "total": 964
+    },
+    {
+     "rank": 13,
+     "team": "Woodys Wanderers",
+     "player": "Stephen Wood",
+     "gw": 94,
+     "total": 964
+    },
+    {
+     "rank": 14,
+     "team": "Man (Zambi) On",
+     "player": "Liam Brockhurst",
+     "gw": 74,
+     "total": 959
+    },
+    {
+     "rank": 15,
+     "team": "L&K 11",
+     "player": "Lee Gorman",
+     "gw": 82,
+     "total": 953
+    },
+    {
+     "rank": 16,
+     "team": "Static FC",
+     "player": "Nathaniel Josephs",
+     "gw": 106,
+     "total": 949
+    },
+    {
+     "rank": 17,
+     "team": "Crew Alexander",
+     "player": "Alex Brumby",
+     "gw": 84,
+     "total": 949
+    },
+    {
+     "rank": 18,
+     "team": "Spring Thyme Rovers",
+     "player": "Derek Holden",
+     "gw": 79,
+     "total": 947
+    },
+    {
+     "rank": 19,
+     "team": "Boundary Park Blues",
+     "player": "Ben McNamara",
+     "gw": 99,
+     "total": 941
+    },
+    {
+     "rank": 20,
+     "team": "WheelshavfallenoffXI",
+     "player": "simon g",
+     "gw": 77,
+     "total": 930
+    },
+    {
+     "rank": 21,
+     "team": "Bruno Dos Tres",
+     "player": "David Taylor",
+     "gw": 77,
+     "total": 926
+    },
+    {
+     "rank": 22,
+     "team": "MightyGar",
+     "player": "Stephen Lowe",
+     "gw": 78,
+     "total": 919
+    },
+    {
+     "rank": 23,
+     "team": "Maddcatts",
+     "player": "Craig Cattrall",
+     "gw": 66,
+     "total": 914
+    },
+    {
+     "rank": 24,
+     "team": "1T1D",
+     "player": "Stephen Marron",
+     "gw": 89,
+     "total": 910
+    },
+    {
+     "rank": 25,
+     "team": "Grab your Jacquet",
+     "player": "Jon Marlow",
+     "gw": 62,
+     "total": 909
+    }
+   ]
+  },
   {
    "id": "1263138",
    "name": "#football-laughs",
@@ -1431,243 +1707,81 @@
    }
   ]
  },
- "top_scorers_this_gw": [
-  {
-   "name": "Barnes",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 6.6,
-   "points": 18,
-   "owned_by": 24.9
-  },
-  {
-   "name": "Gomez",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 5.1,
-   "points": 16,
-   "owned_by": 7.1
-  },
-  {
-   "name": "Alysson",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 5.1,
-   "points": 15,
-   "owned_by": 5.1
-  },
-  {
-   "name": "Gakpo",
-   "team": "LIV",
-   "pos": "MID",
-   "price": 7.0,
-   "points": 15,
-   "owned_by": 6.1
-  },
-  {
-   "name": "B.Fernandes",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 11.7,
-   "points": 15,
-   "owned_by": 21.7
-  },
-  {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.8,
-   "points": 14,
-   "owned_by": 56.0
-  },
-  {
-   "name": "Haaland",
-   "team": "MCI",
-   "pos": "FWD",
-   "price": 15.9,
-   "points": 13,
-   "owned_by": 78.6
-  },
-  {
-   "name": "Osorio",
-   "team": "CRY",
-   "pos": "MID",
-   "price": 5.4,
-   "points": 13,
-   "owned_by": 0.1
-  },
-  {
-   "name": "Manzambi",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 6.2,
-   "points": 11,
-   "owned_by": 9.1
-  },
-  {
-   "name": "James",
-   "team": "LEE",
-   "pos": "MID",
-   "price": 4.9,
-   "points": 11,
-   "owned_by": 0.1
-  },
-  {
-   "name": "Calvert-Lewin",
-   "team": "LEE",
-   "pos": "FWD",
-   "price": 6.5,
-   "points": 11,
-   "owned_by": 30.3
-  },
-  {
-   "name": "Silva",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.3,
-   "points": 10,
-   "owned_by": 7.6
-  },
-  {
-   "name": "Boscagli",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 4.5,
-   "points": 9,
-   "owned_by": 0.7
-  },
-  {
-   "name": "Delap",
-   "team": "NFO",
-   "pos": "FWD",
-   "price": 5.3,
-   "points": 9,
-   "owned_by": 2.4
-  },
-  {
-   "name": "Lerma",
-   "team": "CRY",
-   "pos": "MID",
-   "price": 4.8,
-   "points": 9,
-   "owned_by": 0.1
-  },
-  {
-   "name": "I.Sangar\u00e9",
-   "team": "NFO",
-   "pos": "MID",
-   "price": 4.6,
-   "points": 9,
-   "owned_by": 0.3
-  },
-  {
-   "name": "Danso",
-   "team": "SUN",
-   "pos": "DEF",
-   "price": 5.0,
-   "points": 9,
-   "owned_by": 0.2
-  },
-  {
-   "name": "Maddison",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 6.2,
-   "points": 9,
-   "owned_by": 1.5
-  },
-  {
-   "name": "White",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 5.2,
-   "points": 8,
-   "owned_by": 4.1
-  },
-  {
-   "name": "Havertz",
-   "team": "ARS",
-   "pos": "FWD",
-   "price": 7.5,
-   "points": 8,
-   "owned_by": 7.7
-  },
-  {
-   "name": "Pau",
-   "team": "AVL",
-   "pos": "DEF",
-   "price": 4.4,
-   "points": 8,
-   "owned_by": 0.4
-  },
-  {
-   "name": "Maatsen",
-   "team": "AVL",
-   "pos": "DEF",
-   "price": 4.4,
-   "points": 8,
-   "owned_by": 0.6
-  },
-  {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 5.0,
-   "points": 8,
-   "owned_by": 29.0
-  },
-  {
-   "name": "Gro\u00df",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 6.4,
-   "points": 8,
-   "owned_by": 49.9
-  },
-  {
-   "name": "Sakamoto",
-   "team": "COV",
-   "pos": "MID",
-   "price": 4.8,
-   "points": 8,
-   "owned_by": 0.1
-  }
- ],
- "rival_count": 15,
+ "top_scorers_this_gw": [],
+ "rival_count": 25,
  "rival_squads": [
   {
-   "team": "Gangsters Allardyce",
-   "manager": "Jordan White",
+   "team": "Bayer Neverlusen",
+   "manager": "Jamie Mourant",
    "rank": 1,
-   "total": 989,
+   "total": 1023,
    "chip": null,
    "squad": [
-    "Trafford",
+    "Kinsky",
     "De Cuyper",
-    "Muharemovi\u0107",
-    "Bogle",
-    "Davis",
-    "Gro\u00df",
+    "Calafiori",
+    "Konsa",
     "Wirtz",
-    "\u00d8degaard",
-    "Tavernier",
+    "Madueke",
+    "B.Fernandes",
+    "Gomez",
+    "Barnes",
+    "N.Jackson",
     "Haaland",
+    "Petrovi\u0107",
+    "Evanilson",
+    "Costinha",
+    "Gudmundsson"
+   ],
+   "captain": "B.Fernandes",
+   "differentials_vs_me": [
+    "N.Jackson",
+    "B.Fernandes",
+    "Gudmundsson",
+    "Wirtz",
     "Evanilson",
     "Kinsky",
-    "N.Jackson",
-    "Vuskovic",
-    "McGinn"
-   ],
-   "captain": "Evanilson",
-   "differentials_vs_me": [
-    "Trafford",
-    "N.Jackson",
-    "McGinn",
+    "Madueke",
+    "Costinha",
+    "Petrovi\u0107",
+    "Konsa",
+    "Gomez"
+   ]
+  },
+  {
+   "team": "HaCunha Matata",
+   "manager": "Oliver Norris",
+   "rank": 2,
+   "total": 981,
+   "chip": "3xc",
+   "squad": [
+    "Verbruggen",
+    "Gabriel",
+    "Calafiori",
+    "De Cuyper",
+    "Alysson",
     "Wirtz",
-    "Kinsky",
-    "Davis",
-    "Vuskovic",
-    "Gro\u00df"
+    "Gro\u00df",
+    "Rogers",
+    "Calvert-Lewin",
+    "Haaland",
+    "N.Jackson",
+    "Dubravka",
+    "Silva",
+    "Slater",
+    "Egan"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Slater",
+    "Gabriel",
+    "N.Jackson",
+    "Rogers",
+    "Wirtz",
+    "Dubravka",
+    "Alysson",
+    "Egan",
+    "Silva"
    ]
   },
   {
@@ -1678,23 +1792,357 @@
    "chip": null,
    "squad": [
     "Verbruggen",
-    "Muharemovi\u0107",
-    "Van Hecke",
-    "Bogle",
     "De Cuyper",
+    "Muharemovi\u0107",
+    "Bogle",
     "Gibbs-White",
+    "Gro\u00df",
     "\u00d8degaard",
+    "Mbeumo",
+    "Haaland",
+    "Calvert-Lewin",
+    "Barry",
+    "Tzolakis",
+    "Barnes",
+    "Van Hecke",
+    "Calafiori"
+   ],
+   "captain": "De Cuyper",
+   "differentials_vs_me": []
+  },
+  {
+   "team": "I\u2019m a Baleba",
+   "manager": "Tom Healey",
+   "rank": 4,
+   "total": 949,
+   "chip": "wildcard",
+   "squad": [
+    "Raya",
+    "Muharemovi\u0107",
+    "De Cuyper",
+    "Gabriel",
+    "O.Dango",
+    "Gro\u00df",
+    "Rogers",
+    "\u00d8degaard",
+    "Haaland",
+    "Thiago",
+    "Barry",
+    "Kinsky",
+    "Thomas",
+    "Slater",
+    "Hill"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Raya",
+    "Slater",
+    "Gabriel",
+    "Rogers",
+    "Thiago",
+    "Thomas",
+    "Kinsky",
+    "Hill",
+    "O.Dango"
+   ]
+  },
+  {
+   "team": "Class of 94",
+   "manager": "Dan Healey",
+   "rank": 5,
+   "total": 904,
+   "chip": null,
+   "squad": [
+    "Verbruggen",
+    "Calafiori",
+    "De Cuyper",
+    "Muharemovi\u0107",
+    "Gro\u00df",
+    "Rogers",
+    "Tavernier",
+    "Gibbs-White",
+    "Evanilson",
+    "N.Jackson",
+    "Haaland",
+    "Palmer",
+    "Manzambi",
+    "Bogle",
+    "Hall"
+   ],
+   "captain": "Evanilson",
+   "differentials_vs_me": [
+    "Hall",
+    "Tavernier",
+    "N.Jackson",
+    "Rogers",
+    "Palmer",
+    "Evanilson",
+    "Manzambi"
+   ]
+  },
+  {
+   "team": "Tics Champs By Xmas",
+   "manager": "Kieron Murphy",
+   "rank": 6,
+   "total": 901,
+   "chip": null,
+   "squad": [
+    "Suzuki",
+    "Elvedi",
+    "F.Kad\u0131o\u011flu",
+    "Jacquet",
+    "Gro\u00df",
+    "Barcola",
+    "\u00d8degaard",
+    "O.Dango",
+    "Haaland",
+    "Jo\u00e3o Pedro",
+    "Evanilson",
+    "Kelleher",
+    "Barnes",
+    "Vuskovic",
+    "Hill"
+   ],
+   "captain": "Jo\u00e3o Pedro",
+   "differentials_vs_me": [
+    "Jo\u00e3o Pedro",
+    "Jacquet",
+    "Evanilson",
+    "F.Kad\u0131o\u011flu",
+    "Kelleher",
+    "Barcola",
+    "Suzuki",
+    "Elvedi",
+    "Vuskovic",
+    "Hill",
+    "O.Dango"
+   ]
+  },
+  {
+   "team": "hitmeinthesaka",
+   "manager": "Liam Fearnley",
+   "rank": 7,
+   "total": 882,
+   "chip": null,
+   "squad": [
+    "Petrovi\u0107",
+    "Jacquet",
+    "De Cuyper",
+    "Hill",
+    "Wirtz",
+    "Tavernier",
+    "Alysson",
+    "Gro\u00df",
+    "N.Jackson",
+    "Haaland",
+    "Calvert-Lewin",
+    "Lecomte",
+    "Thiaw",
+    "Barnes",
+    "Thomas"
+   ],
+   "captain": "Wirtz",
+   "differentials_vs_me": [
+    "Tavernier",
+    "N.Jackson",
+    "Jacquet",
+    "Thomas",
+    "Wirtz",
+    "Alysson",
+    "Petrovi\u0107",
+    "Lecomte",
+    "Hill",
+    "Thiaw"
+   ]
+  },
+  {
+   "team": "net six and chill",
+   "manager": "william batterbury",
+   "rank": 8,
+   "total": 864,
+   "chip": null,
+   "squad": [
+    "Kinsky",
+    "Maguire",
+    "Gvardiol",
+    "Calafiori",
+    "B.Fernandes",
+    "E.Le F\u00e9e",
+    "Rogers",
+    "Ndiaye",
+    "Haaland",
+    "Jo\u00e3o Pedro",
+    "Calvert-Lewin",
+    "Lammens",
+    "O'Shea",
+    "Ajer",
+    "Gro\u00df"
+   ],
+   "captain": "B.Fernandes",
+   "differentials_vs_me": [
+    "Maguire",
+    "Jo\u00e3o Pedro",
+    "Gvardiol",
+    "Rogers",
+    "B.Fernandes",
+    "Ndiaye",
+    "Kinsky",
+    "O'Shea",
+    "Ajer",
+    "Lammens",
+    "E.Le F\u00e9e"
+   ]
+  },
+  {
+   "team": "T_R",
+   "manager": "Tom Roberts",
+   "rank": 9,
+   "total": 839,
+   "chip": null,
+   "squad": [
+    "Raya",
+    "Virgil",
+    "Calafiori",
+    "De Cuyper",
+    "Diop",
+    "Bruno G.",
+    "Gro\u00df",
+    "B.Fernandes",
+    "Cherki",
+    "Hughes",
+    "Haaland",
+    "Dubravka",
+    "van Ewijk",
+    "Kusi-Asare",
+    "Jo\u00e3o Pedro"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Raya",
+    "Diop",
+    "Bruno G.",
+    "Virgil",
+    "Jo\u00e3o Pedro",
+    "B.Fernandes",
+    "Cherki",
+    "van Ewijk",
+    "Dubravka",
+    "Kusi-Asare",
+    "Hughes"
+   ]
+  },
+  {
+   "team": "Wunited",
+   "manager": "Luke Woodward",
+   "rank": 10,
+   "total": 793,
+   "chip": null,
+   "squad": [
+    "Verbruggen",
+    "Gu\u00e9hi",
+    "Calafiori",
+    "Gabriel",
+    "Rogers",
+    "Tavernier",
+    "Mbeumo",
+    "Cherki",
+    "Yalcouy\u00e9",
+    "Haaland",
+    "Evanilson",
+    "Dubravka",
+    "Diop",
+    "O'Nien",
+    "Neave"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Diop",
+    "Gu\u00e9hi",
+    "Gabriel",
+    "Tavernier",
+    "Rogers",
+    "Cherki",
+    "Evanilson",
+    "Dubravka",
+    "Neave",
+    "O'Nien",
+    "Yalcouy\u00e9"
+   ]
+  },
+  {
+   "team": "The Goal Hangers",
+   "manager": "Nik Barlow",
+   "rank": 11,
+   "total": 783,
+   "chip": null,
+   "squad": [
+    "Verbruggen",
+    "N.Williams",
+    "Konsa",
+    "Shaw",
+    "Mbeumo",
+    "Semenyo",
+    "Rice",
+    "Wilson",
+    "Jo\u00e3o Pedro",
+    "Gy\u00f6keres",
+    "Haaland",
+    "Dubravka",
+    "Pedro Porro",
+    "Gravenberch",
+    "Thiaw"
+   ],
+   "captain": "Haaland",
+   "differentials_vs_me": [
+    "Wilson",
+    "Jo\u00e3o Pedro",
+    "Shaw",
+    "Rice",
+    "Semenyo",
+    "Dubravka",
+    "Pedro Porro",
+    "Gravenberch",
+    "N.Williams",
+    "Gy\u00f6keres",
+    "Thiaw",
+    "Konsa"
+   ]
+  },
+  {
+   "team": "Gangsters Allardyce",
+   "manager": "Jordan White",
+   "rank": 1,
+   "total": 989,
+   "chip": null,
+   "squad": [
+    "Trafford",
+    "De Cuyper",
+    "Muharemovi\u0107",
+    "Vuskovic",
+    "Gro\u00df",
+    "Wirtz",
+    "Rogers",
     "Tavernier",
     "Haaland",
     "Evanilson",
-    "Barry",
-    "Tzolakis",
-    "Calafiori",
-    "Mbeumo",
+    "Jo\u00e3o Pedro",
+    "Kinsky",
+    "Hall",
+    "Bogle",
     "Barnes"
    ],
-   "captain": "\u00d8degaard",
-   "differentials_vs_me": []
+   "captain": "Jo\u00e3o Pedro",
+   "differentials_vs_me": [
+    "Trafford",
+    "Hall",
+    "Tavernier",
+    "Jo\u00e3o Pedro",
+    "Rogers",
+    "Wirtz",
+    "Evanilson",
+    "Kinsky",
+    "Vuskovic"
+   ]
   },
   {
    "team": "JTindall Solo Album",
@@ -1707,31 +2155,30 @@
     "Muharemovi\u0107",
     "Vuskovic",
     "Silva",
+    "Jacquet",
     "Gro\u00df",
     "Wirtz",
-    "Tavernier",
     "Gibbs-White",
     "Calvert-Lewin",
     "Haaland",
     "Thiago",
     "Kinsky",
-    "Jacquet",
+    "Tavernier",
     "Rudoni",
     "Robertson"
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
     "Raya",
-    "Thiago",
+    "Tavernier",
     "Jacquet",
+    "Thiago",
     "Wirtz",
     "Kinsky",
     "Silva",
     "Rudoni",
     "Vuskovic",
-    "Robertson",
-    "Calvert-Lewin",
-    "Gro\u00df"
+    "Robertson"
    ]
   },
   {
@@ -1739,36 +2186,36 @@
    "manager": "Kwadwo David",
    "rank": 4,
    "total": 956,
-   "chip": "freehit",
+   "chip": null,
    "squad": [
-    "Trafford",
+    "Pickford",
     "De Cuyper",
     "Bogle",
-    "Hill",
-    "\u00d8degaard",
-    "Gro\u00df",
-    "Tavernier",
-    "O.Dango",
-    "Mateta",
-    "Haaland",
-    "N.Jackson",
-    "Pickford",
-    "Manzambi",
     "Konsa",
-    "Diomande"
+    "Dewsbury-Hall",
+    "Manzambi",
+    "Barnes",
+    "O.Dango",
+    "Haaland",
+    "Calvert-Lewin",
+    "N.Jackson",
+    "Trafford",
+    "Tavernier",
+    "Diomande",
+    "Araujo"
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
     "Trafford",
     "Pickford",
+    "Araujo",
+    "Tavernier",
     "Diomande",
     "N.Jackson",
-    "Hill",
-    "Gro\u00df",
+    "Dewsbury-Hall",
     "Manzambi",
     "Konsa",
-    "O.Dango",
-    "Mateta"
+    "O.Dango"
    ]
   },
   {
@@ -1776,37 +2223,37 @@
    "manager": "Kyle Broadhurst",
    "rank": 5,
    "total": 952,
-   "chip": null,
+   "chip": "3xc",
    "squad": [
     "Tzolakis",
     "De Cuyper",
     "Gvardiol",
     "Hall",
-    "Tavernier",
+    "O.Dango",
     "Rogers",
     "Wirtz",
     "Gro\u00df",
     "Haaland",
     "Isak",
-    "N.Jackson",
+    "Thiago",
     "Dubravka",
     "Kayode",
     "Egan",
     "Slater"
    ],
-   "captain": "N.Jackson",
+   "captain": "Thiago",
    "differentials_vs_me": [
     "Hall",
     "Slater",
-    "N.Jackson",
     "Gvardiol",
     "Rogers",
+    "Thiago",
     "Wirtz",
     "Dubravka",
     "Egan",
     "Kayode",
     "Isak",
-    "Gro\u00df"
+    "O.Dango"
    ]
   },
   {
@@ -1814,32 +2261,34 @@
    "manager": "Nathaniel Josephs",
    "rank": 6,
    "total": 949,
-   "chip": "3xc",
+   "chip": null,
    "squad": [
-    "Verbruggen",
+    "Raya",
+    "Ajer",
     "Gabriel",
     "De Cuyper",
-    "Bogle",
-    "Manzambi",
-    "Gomez",
+    "Alysson",
     "Rogers",
     "\u00d8degaard",
+    "Gomez",
+    "Manzambi",
+    "Jo\u00e3o Pedro",
     "Haaland",
-    "Evanilson",
-    "Isak",
-    "Leno",
-    "Calafiori",
-    "Rudoni",
+    "Verbruggen",
+    "Fernandez-Pardo",
+    "Bogle",
     "Van Hecke"
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
+    "Raya",
     "Gabriel",
+    "Jo\u00e3o Pedro",
     "Rogers",
+    "Alysson",
     "Manzambi",
-    "Rudoni",
-    "Leno",
-    "Isak",
+    "Ajer",
+    "Fernandez-Pardo",
     "Gomez"
    ]
   },
@@ -1848,33 +2297,34 @@
    "manager": "Samuel Dennis",
    "rank": 7,
    "total": 944,
-   "chip": null,
+   "chip": "bboost",
    "squad": [
     "Raya",
-    "Bogle",
-    "Kayode",
     "De Cuyper",
-    "Rogers",
+    "Kayode",
+    "Bogle",
     "Wirtz",
+    "Rogers",
     "Gibbs-White",
     "Tavernier",
-    "Calvert-Lewin",
     "Haaland",
+    "Calvert-Lewin",
     "Evanilson",
-    "Dubravka",
-    "Szoboszlai",
+    "Kinsky",
     "Calafiori",
+    "Szoboszlai",
     "Van Hecke"
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
     "Raya",
+    "Tavernier",
     "Rogers",
     "Wirtz",
+    "Evanilson",
+    "Kinsky",
     "Szoboszlai",
-    "Dubravka",
-    "Kayode",
-    "Calvert-Lewin"
+    "Kayode"
    ]
   },
   {
@@ -1882,34 +2332,38 @@
    "manager": "Rob Norris",
    "rank": 8,
    "total": 940,
-   "chip": null,
+   "chip": "wildcard",
    "squad": [
-    "Lammens",
-    "Muharemovi\u0107",
-    "Hill",
+    "Raya",
+    "Ajer",
+    "Jacquet",
     "De Cuyper",
     "Wirtz",
-    "Doku",
-    "Gibbs-White",
-    "Gro\u00df",
+    "Rogers",
+    "Neto",
+    "Gomez",
     "Haaland",
-    "Evanilson",
-    "N.Jackson",
-    "Dubravka",
-    "Barnes",
-    "Van Hecke",
-    "Thomas"
+    "Calvert-Lewin",
+    "Thiago",
+    "Petrovi\u0107",
+    "O.Dango",
+    "Elvedi",
+    "Silva"
    ],
    "captain": "Haaland",
    "differentials_vs_me": [
-    "N.Jackson",
-    "Thomas",
+    "Raya",
+    "Rogers",
+    "Jacquet",
+    "Thiago",
+    "Gomez",
     "Wirtz",
-    "Doku",
-    "Gro\u00df",
-    "Dubravka",
-    "Lammens",
-    "Hill"
+    "Elvedi",
+    "Ajer",
+    "Silva",
+    "Petrovi\u0107",
+    "Neto",
+    "O.Dango"
    ]
   },
   {
@@ -1939,6 +2393,7 @@
    "differentials_vs_me": [
     "Trafford",
     "Hall",
+    "Tavernier",
     "N.Jackson",
     "Rogers",
     "Thiago",
@@ -1953,34 +2408,34 @@
    "manager": "David Taylor",
    "rank": 10,
    "total": 926,
-   "chip": "freehit",
+   "chip": null,
    "squad": [
-    "Donnarumma",
+    "Verbruggen",
+    "Virgil",
+    "Gabriel",
+    "Van Hecke",
     "De Cuyper",
-    "Hill",
-    "Vuskovic",
-    "Enzo",
-    "Tavernier",
-    "\u00d8degaard",
-    "Gro\u00df",
+    "Manzambi",
+    "B.Fernandes",
+    "Mbeumo",
     "Gibbs-White",
-    "Haaland",
+    "Barnes",
+    "Isak",
+    "Steele",
+    "Calvert-Lewin",
     "Evanilson",
-    "Trafford",
-    "Mateta",
-    "Muharemovi\u0107",
-    "O'Nien"
+    "Egan"
    ],
-   "captain": "Haaland",
+   "captain": "B.Fernandes",
    "differentials_vs_me": [
-    "Donnarumma",
-    "Trafford",
-    "Enzo",
-    "Hill",
-    "Vuskovic",
-    "O'Nien",
-    "Gro\u00df",
-    "Mateta"
+    "Virgil",
+    "Gabriel",
+    "B.Fernandes",
+    "Evanilson",
+    "Steele",
+    "Manzambi",
+    "Egan",
+    "Isak"
    ]
   },
   {
@@ -1994,7 +2449,7 @@
     "Truffert",
     "De Cuyper",
     "Gvardiol",
-    "Kluivert",
+    "\u00d8degaard",
     "Barnes",
     "Wirtz",
     "O.Dango",
@@ -2006,16 +2461,16 @@
     "Jacquet",
     "Hall"
    ],
-   "captain": "Barnes",
+   "captain": "O.Dango",
    "differentials_vs_me": [
     "Raya",
     "Hall",
-    "Kluivert",
     "Gvardiol",
     "Rogers",
     "Kostoulas",
     "Jacquet",
     "Wirtz",
+    "Evanilson",
     "Kinsky",
     "Truffert",
     "O.Dango"
@@ -2029,18 +2484,18 @@
    "chip": null,
    "squad": [
     "Trafford",
+    "De Cuyper",
     "Hill",
     "Hall",
-    "Thomas",
-    "Gibbs-White",
     "Wirtz",
     "Tavernier",
     "Lewis-Potter",
+    "Gro\u00df",
     "Haaland",
-    "Thiago",
     "Calvert-Lewin",
+    "Thiago",
     "Steele",
-    "Calafiori",
+    "Thomas",
     "Hughes",
     "Mitchell"
    ],
@@ -2048,6 +2503,7 @@
    "differentials_vs_me": [
     "Trafford",
     "Hall",
+    "Tavernier",
     "Thiago",
     "Mitchell",
     "Thomas",
@@ -2055,7 +2511,6 @@
     "Steele",
     "Hughes",
     "Lewis-Potter",
-    "Calvert-Lewin",
     "Hill"
    ]
   },
@@ -2066,35 +2521,34 @@
    "total": 849,
    "chip": null,
    "squad": [
-    "Petrovi\u0107",
+    "Raya",
     "White",
     "De Cuyper",
     "Vuskovic",
-    "Tarkowski",
-    "Tavernier",
-    "Dewsbury-Hall",
-    "Barnes",
-    "Gro\u00df",
-    "Evanilson",
-    "Muniz",
-    "Raya",
+    "Muharemovi\u0107",
     "Gabriel",
     "Wirtz",
-    "Isak"
+    "Barnes",
+    "Gro\u00df",
+    "Isak",
+    "Calvert-Lewin",
+    "Petrovi\u0107",
+    "Dewsbury-Hall",
+    "Tavernier",
+    "Evanilson"
    ],
-   "captain": "Barnes",
+   "captain": "Calvert-Lewin",
    "differentials_vs_me": [
     "Raya",
     "Gabriel",
-    "Tarkowski",
+    "Tavernier",
     "White",
     "Dewsbury-Hall",
     "Wirtz",
-    "Muniz",
+    "Evanilson",
     "Vuskovic",
     "Petrovi\u0107",
-    "Isak",
-    "Gro\u00df"
+    "Isak"
    ]
   },
   {
@@ -2105,20 +2559,20 @@
    "chip": null,
    "squad": [
     "Pickford",
-    "Gabriel",
-    "Tarkowski",
+    "Calafiori",
     "Araujo",
-    "Rogers",
-    "Wirtz",
-    "Caicedo",
+    "Gabriel",
     "Tavernier",
     "Anderson",
-    "Isak",
+    "Wirtz",
+    "Caicedo",
+    "Rogers",
     "Evanilson",
+    "Isak",
     "Verbruggen",
     "Senesi",
     "Calvert-Lewin",
-    "Calafiori"
+    "Tarkowski"
    ],
    "captain": "Evanilson",
    "differentials_vs_me": [
@@ -2126,11 +2580,12 @@
     "Pickford",
     "Araujo",
     "Gabriel",
+    "Tavernier",
     "Tarkowski",
     "Rogers",
     "Wirtz",
+    "Evanilson",
     "Senesi",
-    "Calvert-Lewin",
     "Isak",
     "Caicedo"
    ]
@@ -2143,19 +2598,19 @@
    "chip": null,
    "squad": [
     "Kelleher",
+    "Virgil",
     "O'Reilly",
     "Kerkez",
     "Maguire",
     "Diop",
-    "Janelt",
     "Semenyo",
     "Rice",
-    "Haaland",
     "Jo\u00e3o Pedro",
+    "Haaland",
     "Calvert-Lewin",
     "Dubravka",
     "Xhaka",
-    "Virgil",
+    "Janelt",
     "Bruno G."
    ],
    "captain": "Jo\u00e3o Pedro",
@@ -2164,16 +2619,15 @@
     "Maguire",
     "Diop",
     "O'Reilly",
-    "Janelt",
+    "Virgil",
     "Kerkez",
     "Jo\u00e3o Pedro",
-    "Virgil",
+    "Janelt",
     "Bruno G.",
     "Semenyo",
     "Rice",
     "Dubravka",
-    "Kelleher",
-    "Calvert-Lewin"
+    "Kelleher"
    ]
   }
  ],
@@ -2183,17 +2637,17 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_in_league_pct": 86.7,
+   "owned_in_league_pct": 88.0,
    "owned_globally_pct": 78.6,
    "i_own": true
   },
   {
-   "name": "Tavernier",
-   "team": "BOU",
-   "pos": "MID",
-   "price": 6.8,
-   "owned_in_league_pct": 73.3,
-   "owned_globally_pct": 30.3,
+   "name": "De Cuyper",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.8,
+   "owned_in_league_pct": 68.0,
+   "owned_globally_pct": 56.0,
    "i_own": true
   },
   {
@@ -2201,26 +2655,26 @@
    "team": "LIV",
    "pos": "MID",
    "price": 8.1,
-   "owned_in_league_pct": 66.7,
+   "owned_in_league_pct": 52.0,
    "owned_globally_pct": 37.2,
    "i_own": false
   },
   {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.8,
-   "owned_in_league_pct": 66.7,
-   "owned_globally_pct": 56.0,
-   "i_own": true
+   "name": "Rogers",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 8.0,
+   "owned_in_league_pct": 52.0,
+   "owned_globally_pct": 43.0,
+   "i_own": false
   },
   {
-   "name": "Evanilson",
-   "team": "BOU",
+   "name": "Calvert-Lewin",
+   "team": "LEE",
    "pos": "FWD",
-   "price": 6.7,
-   "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 24.9,
+   "price": 6.5,
+   "owned_in_league_pct": 52.0,
+   "owned_globally_pct": 30.3,
    "i_own": true
   },
   {
@@ -2228,98 +2682,26 @@
    "team": "BHA",
    "pos": "MID",
    "price": 6.4,
-   "owned_in_league_pct": 46.7,
+   "owned_in_league_pct": 52.0,
    "owned_globally_pct": 49.9,
-   "i_own": false
-  },
-  {
-   "name": "Gibbs-White",
-   "team": "NFO",
-   "pos": "MID",
-   "price": 8.0,
-   "owned_in_league_pct": 46.7,
-   "owned_globally_pct": 14.0,
    "i_own": true
   },
   {
-   "name": "Muharemovi\u0107",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 5.5,
-   "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 15.7,
-   "i_own": true
-  },
-  {
-   "name": "\u00d8degaard",
-   "team": "ARS",
+   "name": "Tavernier",
+   "team": "BOU",
    "pos": "MID",
    "price": 6.8,
-   "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 20.5,
-   "i_own": true
-  },
-  {
-   "name": "Rogers",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 8.0,
-   "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 43.0,
-   "i_own": false
-  },
-  {
-   "name": "Trafford",
-   "team": "LEE",
-   "pos": "GK",
-   "price": 5.2,
-   "owned_in_league_pct": 33.3,
-   "owned_globally_pct": 11.3,
-   "i_own": false
-  },
-  {
-   "name": "N.Jackson",
-   "team": "AVL",
-   "pos": "FWD",
-   "price": 7.0,
-   "owned_in_league_pct": 33.3,
-   "owned_globally_pct": 28.6,
-   "i_own": false
-  },
-  {
-   "name": "Bogle",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 4.9,
-   "owned_in_league_pct": 33.3,
-   "owned_globally_pct": 12.2,
-   "i_own": true
-  },
-  {
-   "name": "Vuskovic",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.6,
-   "owned_in_league_pct": 33.3,
-   "owned_globally_pct": 15.0,
-   "i_own": false
-  },
-  {
-   "name": "Calafiori",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 5.5,
-   "owned_in_league_pct": 33.3,
-   "owned_globally_pct": 36.4,
-   "i_own": true
-  },
-  {
-   "name": "Calvert-Lewin",
-   "team": "LEE",
-   "pos": "FWD",
-   "price": 6.5,
-   "owned_in_league_pct": 33.3,
+   "owned_in_league_pct": 44.0,
    "owned_globally_pct": 30.3,
+   "i_own": false
+  },
+  {
+   "name": "Evanilson",
+   "team": "BOU",
+   "pos": "FWD",
+   "price": 6.7,
+   "owned_in_league_pct": 40.0,
+   "owned_globally_pct": 24.9,
    "i_own": false
   },
   {
@@ -2327,17 +2709,26 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.6,
-   "owned_in_league_pct": 26.7,
+   "owned_in_league_pct": 36.0,
    "owned_globally_pct": 24.9,
    "i_own": true
   },
   {
-   "name": "Van Hecke",
-   "team": "TOT",
+   "name": "Calafiori",
+   "team": "ARS",
    "pos": "DEF",
-   "price": 5.2,
-   "owned_in_league_pct": 26.7,
-   "owned_globally_pct": 19.0,
+   "price": 5.5,
+   "owned_in_league_pct": 36.0,
+   "owned_globally_pct": 36.4,
+   "i_own": true
+  },
+  {
+   "name": "Verbruggen",
+   "team": "BHA",
+   "pos": "GK",
+   "price": 5.0,
+   "owned_in_league_pct": 32.0,
+   "owned_globally_pct": 29.0,
    "i_own": true
   },
   {
@@ -2345,44 +2736,8 @@
    "team": "ARS",
    "pos": "GK",
    "price": 6.2,
-   "owned_in_league_pct": 26.7,
+   "owned_in_league_pct": 32.0,
    "owned_globally_pct": 42.8,
-   "i_own": false
-  },
-  {
-   "name": "Hill",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 6.0,
-   "owned_in_league_pct": 26.7,
-   "owned_globally_pct": 13.0,
-   "i_own": false
-  },
-  {
-   "name": "Hall",
-   "team": "NEW",
-   "pos": "DEF",
-   "price": 5.2,
-   "owned_in_league_pct": 26.7,
-   "owned_globally_pct": 17.5,
-   "i_own": false
-  },
-  {
-   "name": "Dubravka",
-   "team": "TOT",
-   "pos": "GK",
-   "price": 3.8,
-   "owned_in_league_pct": 26.7,
-   "owned_globally_pct": 13.2,
-   "i_own": false
-  },
-  {
-   "name": "Isak",
-   "team": "LIV",
-   "pos": "FWD",
-   "price": 9.2,
-   "owned_in_league_pct": 26.7,
-   "owned_globally_pct": 21.0,
    "i_own": false
   },
   {
@@ -2390,35 +2745,8 @@
    "team": "TOT",
    "pos": "GK",
    "price": 4.5,
-   "owned_in_league_pct": 20.0,
+   "owned_in_league_pct": 28.0,
    "owned_globally_pct": 16.1,
-   "i_own": false
-  },
-  {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 5.0,
-   "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 29.0,
-   "i_own": true
-  },
-  {
-   "name": "Tzolakis",
-   "team": "HUL",
-   "pos": "GK",
-   "price": 4.7,
-   "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 14.8,
-   "i_own": true
-  },
-  {
-   "name": "Thiago",
-   "team": "BRE",
-   "pos": "FWD",
-   "price": 7.9,
-   "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 13.1,
    "i_own": false
   },
   {
@@ -2426,62 +2754,80 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 8.3,
-   "owned_in_league_pct": 20.0,
+   "owned_in_league_pct": 28.0,
    "owned_globally_pct": 31.6,
    "i_own": false
   },
   {
-   "name": "Jacquet",
-   "team": "LIV",
+   "name": "Muharemovi\u0107",
+   "team": "LEE",
    "pos": "DEF",
-   "price": 5.3,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 9.9,
-   "i_own": false
-  },
-  {
-   "name": "Rudoni",
-   "team": "COV",
-   "pos": "MID",
-   "price": 5.1,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 3.4,
-   "i_own": false
-  },
-  {
-   "name": "Mateta",
-   "team": "CRY",
-   "pos": "FWD",
-   "price": 6.4,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 2.2,
-   "i_own": false
-  },
-  {
-   "name": "Pickford",
-   "team": "EVE",
-   "pos": "GK",
    "price": 5.5,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 7.8,
+   "owned_in_league_pct": 28.0,
+   "owned_globally_pct": 15.7,
+   "i_own": true
+  },
+  {
+   "name": "Jo\u00e3o Pedro",
+   "team": "CHE",
+   "pos": "FWD",
+   "price": 7.5,
+   "owned_in_league_pct": 28.0,
+   "owned_globally_pct": 29.0,
    "i_own": false
   },
   {
-   "name": "Konsa",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 4.5,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 15.8,
-   "i_own": false
-  },
-  {
-   "name": "Manzambi",
+   "name": "N.Jackson",
    "team": "AVL",
+   "pos": "FWD",
+   "price": 7.0,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 28.6,
+   "i_own": false
+  },
+  {
+   "name": "Dubravka",
+   "team": "TOT",
+   "pos": "GK",
+   "price": 3.8,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 13.2,
+   "i_own": false
+  },
+  {
+   "name": "Gibbs-White",
+   "team": "NFO",
    "pos": "MID",
-   "price": 6.2,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 9.1,
+   "price": 8.0,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 14.0,
+   "i_own": true
+  },
+  {
+   "name": "Bogle",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.9,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 12.2,
+   "i_own": true
+  },
+  {
+   "name": "\u00d8degaard",
+   "team": "ARS",
+   "pos": "MID",
+   "price": 6.8,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 20.5,
+   "i_own": true
+  },
+  {
+   "name": "Thiago",
+   "team": "BRE",
+   "pos": "FWD",
+   "price": 7.9,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 13.1,
    "i_own": false
   },
   {
@@ -2489,287 +2835,44 @@
    "team": "BRE",
    "pos": "MID",
    "price": 6.4,
-   "owned_in_league_pct": 13.3,
+   "owned_in_league_pct": 24.0,
    "owned_globally_pct": 6.9,
    "i_own": false
   },
   {
-   "name": "Gvardiol",
-   "team": "MCI",
-   "pos": "DEF",
-   "price": 5.5,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 17.2,
-   "i_own": false
-  },
-  {
-   "name": "Egan",
-   "team": "HUL",
-   "pos": "DEF",
-   "price": 3.9,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 4.9,
-   "i_own": false
-  },
-  {
-   "name": "Kayode",
-   "team": "BRE",
-   "pos": "DEF",
-   "price": 4.5,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 7.7,
-   "i_own": false
-  },
-  {
-   "name": "Thomas",
-   "team": "COV",
-   "pos": "DEF",
-   "price": 3.9,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 5.9,
-   "i_own": false
-  },
-  {
-   "name": "Tarkowski",
-   "team": "EVE",
-   "pos": "DEF",
-   "price": 6.1,
-   "owned_in_league_pct": 13.3,
-   "owned_globally_pct": 11.3,
-   "i_own": false
-  },
-  {
-   "name": "McGinn",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.1,
-   "i_own": false
-  },
-  {
-   "name": "Davis",
-   "team": "IPS",
-   "pos": "DEF",
-   "price": 3.9,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.8,
-   "i_own": false
-  },
-  {
-   "name": "Mbeumo",
-   "team": "MUN",
-   "pos": "MID",
-   "price": 7.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 10.9,
-   "i_own": true
-  },
-  {
-   "name": "Barry",
-   "team": "EVE",
-   "pos": "FWD",
-   "price": 5.7,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 11.9,
-   "i_own": true
-  },
-  {
-   "name": "Silva",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 7.6,
-   "i_own": false
-  },
-  {
-   "name": "Robertson",
-   "team": "TOT",
-   "pos": "DEF",
-   "price": 4.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.1,
-   "i_own": false
-  },
-  {
-   "name": "Diomande",
-   "team": "NFO",
-   "pos": "DEF",
-   "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 0.5,
-   "i_own": false
-  },
-  {
-   "name": "Slater",
-   "team": "HUL",
-   "pos": "MID",
-   "price": 4.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.6,
-   "i_own": false
-  },
-  {
-   "name": "Leno",
-   "team": "FUL",
-   "pos": "GK",
-   "price": 4.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.7,
-   "i_own": false
-  },
-  {
-   "name": "Gomez",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 5.1,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 7.1,
-   "i_own": false
-  },
-  {
-   "name": "Szoboszlai",
-   "team": "LIV",
-   "pos": "MID",
-   "price": 6.9,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 16.0,
-   "i_own": false
-  },
-  {
-   "name": "Doku",
-   "team": "MCI",
-   "pos": "MID",
-   "price": 7.4,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 2.8,
-   "i_own": false
-  },
-  {
-   "name": "Lammens",
-   "team": "MUN",
-   "pos": "GK",
-   "price": 4.7,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 5.8,
-   "i_own": false
-  },
-  {
-   "name": "Donnarumma",
-   "team": "MCI",
-   "pos": "GK",
-   "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 6.1,
-   "i_own": false
-  },
-  {
-   "name": "O'Nien",
-   "team": "SUN",
-   "pos": "DEF",
-   "price": 3.9,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.1,
-   "i_own": false
-  },
-  {
-   "name": "Enzo",
-   "team": "MCI",
-   "pos": "MID",
-   "price": 6.8,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.0,
-   "i_own": false
-  },
-  {
-   "name": "Kluivert",
-   "team": "BOU",
-   "pos": "MID",
-   "price": 5.9,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.2,
-   "i_own": false
-  },
-  {
-   "name": "Kostoulas",
-   "team": "BHA",
-   "pos": "FWD",
-   "price": 5.4,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 5.1,
-   "i_own": false
-  },
-  {
-   "name": "Truffert",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.4,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.2,
-   "i_own": false
-  },
-  {
-   "name": "Mitchell",
-   "team": "CRY",
-   "pos": "DEF",
-   "price": 4.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 2.5,
-   "i_own": false
-  },
-  {
-   "name": "Steele",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 3.8,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.0,
-   "i_own": false
-  },
-  {
-   "name": "Hughes",
-   "team": "CRY",
-   "pos": "MID",
-   "price": 4.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.6,
-   "i_own": false
-  },
-  {
-   "name": "Lewis-Potter",
-   "team": "BRE",
-   "pos": "MID",
-   "price": 5.7,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.7,
-   "i_own": false
-  },
-  {
-   "name": "White",
-   "team": "ARS",
+   "name": "Hall",
+   "team": "NEW",
    "pos": "DEF",
    "price": 5.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.1,
+   "owned_in_league_pct": 24.0,
+   "owned_globally_pct": 17.5,
    "i_own": false
   },
   {
-   "name": "Dewsbury-Hall",
-   "team": "EVE",
-   "pos": "MID",
-   "price": 6.7,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 6.6,
-   "i_own": false
-  },
-  {
-   "name": "Muniz",
-   "team": "FUL",
-   "pos": "FWD",
+   "name": "Jacquet",
+   "team": "LIV",
+   "pos": "DEF",
    "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.0,
+   "owned_in_league_pct": 20.0,
+   "owned_globally_pct": 9.9,
+   "i_own": false
+  },
+  {
+   "name": "Vuskovic",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.6,
+   "owned_in_league_pct": 20.0,
+   "owned_globally_pct": 15.0,
+   "i_own": false
+  },
+  {
+   "name": "B.Fernandes",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 11.7,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 21.7,
    "i_own": false
   },
   {
@@ -2777,62 +2880,152 @@
    "team": "BOU",
    "pos": "GK",
    "price": 4.5,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 16.0,
    "owned_globally_pct": 3.8,
    "i_own": false
   },
   {
-   "name": "Anderson",
-   "team": "MCI",
-   "pos": "MID",
-   "price": 6.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.5,
-   "i_own": false
-  },
-  {
-   "name": "Araujo",
-   "team": "LIV",
-   "pos": "DEF",
-   "price": 5.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 4.4,
-   "i_own": false
-  },
-  {
-   "name": "Senesi",
-   "team": "TOT",
-   "pos": "DEF",
-   "price": 5.6,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 2.6,
-   "i_own": false
-  },
-  {
-   "name": "Caicedo",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 5.3,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.3,
-   "i_own": false
-  },
-  {
-   "name": "Xhaka",
-   "team": "SUN",
-   "pos": "MID",
-   "price": 5.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.6,
-   "i_own": false
-  },
-  {
-   "name": "Maguire",
-   "team": "MUN",
+   "name": "Konsa",
+   "team": "ARS",
    "pos": "DEF",
    "price": 4.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 3.8,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 15.8,
+   "i_own": false
+  },
+  {
+   "name": "Egan",
+   "team": "HUL",
+   "pos": "DEF",
+   "price": 3.9,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 4.9,
+   "i_own": false
+  },
+  {
+   "name": "Mbeumo",
+   "team": "MUN",
+   "pos": "MID",
+   "price": 7.5,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 10.9,
+   "i_own": true
+  },
+  {
+   "name": "Van Hecke",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 5.2,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 19.0,
+   "i_own": true
+  },
+  {
+   "name": "Hill",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 6.0,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 13.0,
+   "i_own": false
+  },
+  {
+   "name": "Manzambi",
+   "team": "AVL",
+   "pos": "MID",
+   "price": 6.2,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 9.1,
+   "i_own": false
+  },
+  {
+   "name": "Trafford",
+   "team": "LEE",
+   "pos": "GK",
+   "price": 5.2,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 11.3,
+   "i_own": false
+  },
+  {
+   "name": "Isak",
+   "team": "LIV",
+   "pos": "FWD",
+   "price": 9.2,
+   "owned_in_league_pct": 16.0,
+   "owned_globally_pct": 21.0,
+   "i_own": false
+  },
+  {
+   "name": "Gomez",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 5.1,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 7.1,
+   "i_own": false
+  },
+  {
+   "name": "Slater",
+   "team": "HUL",
+   "pos": "MID",
+   "price": 4.5,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 3.6,
+   "i_own": false
+  },
+  {
+   "name": "Alysson",
+   "team": "AVL",
+   "pos": "MID",
+   "price": 5.1,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 5.1,
+   "i_own": false
+  },
+  {
+   "name": "Silva",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 5.3,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 7.6,
+   "i_own": false
+  },
+  {
+   "name": "Tzolakis",
+   "team": "HUL",
+   "pos": "GK",
+   "price": 4.7,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 14.8,
+   "i_own": true
+  },
+  {
+   "name": "Thomas",
+   "team": "COV",
+   "pos": "DEF",
+   "price": 3.9,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 5.9,
+   "i_own": false
+  },
+  {
+   "name": "Gvardiol",
+   "team": "MCI",
+   "pos": "DEF",
+   "price": 5.5,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 17.2,
+   "i_own": false
+  },
+  {
+   "name": "Ajer",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.7,
+   "owned_in_league_pct": 12.0,
+   "owned_globally_pct": 7.7,
    "i_own": false
   },
   {
@@ -2840,44 +3033,8 @@
    "team": "IPS",
    "pos": "DEF",
    "price": 3.8,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 12.0,
    "owned_globally_pct": 8.2,
-   "i_own": false
-  },
-  {
-   "name": "O'Reilly",
-   "team": "MCI",
-   "pos": "DEF",
-   "price": 6.1,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 7.3,
-   "i_own": false
-  },
-  {
-   "name": "Janelt",
-   "team": "BRE",
-   "pos": "MID",
-   "price": 5.0,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.3,
-   "i_own": false
-  },
-  {
-   "name": "Kerkez",
-   "team": "LIV",
-   "pos": "DEF",
-   "price": 5.2,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 1.7,
-   "i_own": false
-  },
-  {
-   "name": "Jo\u00e3o Pedro",
-   "team": "CHE",
-   "pos": "FWD",
-   "price": 7.5,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 29.0,
    "i_own": false
   },
   {
@@ -2885,8 +3042,53 @@
    "team": "LIV",
    "pos": "DEF",
    "price": 6.4,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 12.0,
    "owned_globally_pct": 11.4,
+   "i_own": false
+  },
+  {
+   "name": "Barry",
+   "team": "EVE",
+   "pos": "FWD",
+   "price": 5.7,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 11.9,
+   "i_own": true
+  },
+  {
+   "name": "Kelleher",
+   "team": "BRE",
+   "pos": "GK",
+   "price": 5.0,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 5.5,
+   "i_own": false
+  },
+  {
+   "name": "Elvedi",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.5,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 0.8,
+   "i_own": false
+  },
+  {
+   "name": "Thiaw",
+   "team": "NEW",
+   "pos": "DEF",
+   "price": 4.9,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 2.1,
+   "i_own": false
+  },
+  {
+   "name": "Maguire",
+   "team": "MUN",
+   "pos": "DEF",
+   "price": 4.5,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 3.8,
    "i_own": false
   },
   {
@@ -2894,8 +3096,26 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.7,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 8.0,
    "owned_globally_pct": 1.8,
+   "i_own": false
+  },
+  {
+   "name": "Cherki",
+   "team": "MCI",
+   "pos": "MID",
+   "price": 7.4,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 17.5,
+   "i_own": false
+  },
+  {
+   "name": "Hughes",
+   "team": "CRY",
+   "pos": "MID",
+   "price": 4.2,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 4.6,
    "i_own": false
   },
   {
@@ -2903,7 +3123,7 @@
    "team": "MCI",
    "pos": "MID",
    "price": 8.1,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 8.0,
    "owned_globally_pct": 5.1,
    "i_own": false
   },
@@ -2912,44 +3132,479 @@
    "team": "ARS",
    "pos": "MID",
    "price": 7.4,
-   "owned_in_league_pct": 6.7,
+   "owned_in_league_pct": 8.0,
    "owned_globally_pct": 11.4,
    "i_own": false
   },
   {
-   "name": "Kelleher",
-   "team": "BRE",
+   "name": "Pickford",
+   "team": "EVE",
    "pos": "GK",
+   "price": 5.5,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 7.8,
+   "i_own": false
+  },
+  {
+   "name": "Araujo",
+   "team": "LIV",
+   "pos": "DEF",
+   "price": 5.5,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 4.4,
+   "i_own": false
+  },
+  {
+   "name": "Dewsbury-Hall",
+   "team": "EVE",
+   "pos": "MID",
+   "price": 6.7,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 6.6,
+   "i_own": false
+  },
+  {
+   "name": "Kayode",
+   "team": "BRE",
+   "pos": "DEF",
+   "price": 4.5,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 7.7,
+   "i_own": false
+  },
+  {
+   "name": "Steele",
+   "team": "BHA",
+   "pos": "GK",
+   "price": 3.8,
+   "owned_in_league_pct": 8.0,
+   "owned_globally_pct": 3.0,
+   "i_own": false
+  },
+  {
+   "name": "Gudmundsson",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.5,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.2,
+   "i_own": false
+  },
+  {
+   "name": "Madueke",
+   "team": "ARS",
+   "pos": "MID",
+   "price": 6.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.7,
+   "i_own": false
+  },
+  {
+   "name": "Costinha",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 4.5,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.1,
+   "i_own": false
+  },
+  {
+   "name": "Palmer",
+   "team": "IPS",
+   "pos": "GK",
+   "price": 3.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.8,
+   "i_own": false
+  },
+  {
+   "name": "F.Kad\u0131o\u011flu",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 4.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.4,
+   "i_own": false
+  },
+  {
+   "name": "Barcola",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 8.0,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.3,
+   "i_own": false
+  },
+  {
+   "name": "Suzuki",
+   "team": "AVL",
+   "pos": "GK",
+   "price": 5.1,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.7,
+   "i_own": false
+  },
+  {
+   "name": "Lecomte",
+   "team": "FUL",
+   "pos": "GK",
+   "price": 3.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.8,
+   "i_own": false
+  },
+  {
+   "name": "Ndiaye",
+   "team": "MCI",
+   "pos": "MID",
+   "price": 5.6,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 4.1,
+   "i_own": false
+  },
+  {
+   "name": "O'Shea",
+   "team": "IPS",
+   "pos": "DEF",
+   "price": 3.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.2,
+   "i_own": false
+  },
+  {
+   "name": "Lammens",
+   "team": "MUN",
+   "pos": "GK",
+   "price": 4.7,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 5.8,
+   "i_own": false
+  },
+  {
+   "name": "E.Le F\u00e9e",
+   "team": "SUN",
+   "pos": "MID",
+   "price": 5.6,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.6,
+   "i_own": false
+  },
+  {
+   "name": "van Ewijk",
+   "team": "COV",
+   "pos": "DEF",
+   "price": 3.8,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 6.3,
+   "i_own": false
+  },
+  {
+   "name": "Kusi-Asare",
+   "team": "FUL",
+   "pos": "FWD",
+   "price": 4.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.7,
+   "i_own": false
+  },
+  {
+   "name": "Gu\u00e9hi",
+   "team": "MCI",
+   "pos": "DEF",
+   "price": 5.8,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 11.0,
+   "i_own": false
+  },
+  {
+   "name": "Neave",
+   "team": "NEW",
+   "pos": "FWD",
+   "price": 4.5,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.3,
+   "i_own": false
+  },
+  {
+   "name": "O'Nien",
+   "team": "SUN",
+   "pos": "DEF",
+   "price": 3.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.1,
+   "i_own": false
+  },
+  {
+   "name": "Yalcouy\u00e9",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 4.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.3,
+   "i_own": false
+  },
+  {
+   "name": "Wilson",
+   "team": "LEE",
+   "pos": "MID",
+   "price": 6.1,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.0,
+   "i_own": false
+  },
+  {
+   "name": "Shaw",
+   "team": "MUN",
+   "pos": "DEF",
+   "price": 4.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.7,
+   "i_own": false
+  },
+  {
+   "name": "Pedro Porro",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 5.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 5.1,
+   "i_own": false
+  },
+  {
+   "name": "Gravenberch",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 5.8,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.7,
+   "i_own": false
+  },
+  {
+   "name": "N.Williams",
+   "team": "NFO",
+   "pos": "DEF",
+   "price": 4.8,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 4.1,
+   "i_own": false
+  },
+  {
+   "name": "Gy\u00f6keres",
+   "team": "ARS",
+   "pos": "FWD",
+   "price": 6.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.8,
+   "i_own": false
+  },
+  {
+   "name": "Rudoni",
+   "team": "COV",
+   "pos": "MID",
+   "price": 5.1,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.4,
+   "i_own": false
+  },
+  {
+   "name": "Robertson",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 4.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.1,
+   "i_own": false
+  },
+  {
+   "name": "Diomande",
+   "team": "NFO",
+   "pos": "DEF",
+   "price": 5.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.5,
+   "i_own": false
+  },
+  {
+   "name": "Fernandez-Pardo",
+   "team": "NEW",
+   "pos": "FWD",
+   "price": 5.8,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 0.5,
+   "i_own": false
+  },
+  {
+   "name": "Szoboszlai",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 6.9,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 16.0,
+   "i_own": false
+  },
+  {
+   "name": "Neto",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 6.6,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 6.0,
+   "i_own": false
+  },
+  {
+   "name": "Kostoulas",
+   "team": "BHA",
+   "pos": "FWD",
+   "price": 5.4,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 5.1,
+   "i_own": false
+  },
+  {
+   "name": "Truffert",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 5.4,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.2,
+   "i_own": false
+  },
+  {
+   "name": "Mitchell",
+   "team": "CRY",
+   "pos": "DEF",
+   "price": 4.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.5,
+   "i_own": false
+  },
+  {
+   "name": "Lewis-Potter",
+   "team": "BRE",
+   "pos": "MID",
+   "price": 5.7,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 4.7,
+   "i_own": false
+  },
+  {
+   "name": "White",
+   "team": "ARS",
+   "pos": "DEF",
+   "price": 5.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 4.1,
+   "i_own": false
+  },
+  {
+   "name": "Anderson",
+   "team": "MCI",
+   "pos": "MID",
+   "price": 6.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 3.5,
+   "i_own": false
+  },
+  {
+   "name": "Tarkowski",
+   "team": "EVE",
+   "pos": "DEF",
+   "price": 6.1,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 11.3,
+   "i_own": false
+  },
+  {
+   "name": "Senesi",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 5.6,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 2.6,
+   "i_own": false
+  },
+  {
+   "name": "Caicedo",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 5.3,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.3,
+   "i_own": false
+  },
+  {
+   "name": "Xhaka",
+   "team": "SUN",
+   "pos": "MID",
+   "price": 5.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.6,
+   "i_own": false
+  },
+  {
+   "name": "O'Reilly",
+   "team": "MCI",
+   "pos": "DEF",
+   "price": 6.1,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 7.3,
+   "i_own": false
+  },
+  {
+   "name": "Kerkez",
+   "team": "LIV",
+   "pos": "DEF",
+   "price": 5.2,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.7,
+   "i_own": false
+  },
+  {
+   "name": "Janelt",
+   "team": "BRE",
+   "pos": "MID",
    "price": 5.0,
-   "owned_in_league_pct": 6.7,
-   "owned_globally_pct": 5.5,
+   "owned_in_league_pct": 4.0,
+   "owned_globally_pct": 1.3,
    "i_own": false
   }
  ],
  "rival_captains": [
   {
    "name": "Haaland",
-   "picked_by_pct": 53.3
+   "picked_by_pct": 48.0
   },
   {
-   "name": "Evanilson",
-   "picked_by_pct": 13.3
-  },
-  {
-   "name": "Barnes",
-   "picked_by_pct": 13.3
-  },
-  {
-   "name": "\u00d8degaard",
-   "picked_by_pct": 6.7
-  },
-  {
-   "name": "N.Jackson",
-   "picked_by_pct": 6.7
+   "name": "B.Fernandes",
+   "picked_by_pct": 12.0
   },
   {
    "name": "Jo\u00e3o Pedro",
-   "picked_by_pct": 6.7
+   "picked_by_pct": 12.0
+  },
+  {
+   "name": "Evanilson",
+   "picked_by_pct": 8.0
+  },
+  {
+   "name": "De Cuyper",
+   "picked_by_pct": 4.0
+  },
+  {
+   "name": "Wirtz",
+   "picked_by_pct": 4.0
+  },
+  {
+   "name": "Thiago",
+   "picked_by_pct": 4.0
+  },
+  {
+   "name": "O.Dango",
+   "picked_by_pct": 4.0
+  },
+  {
+   "name": "Calvert-Lewin",
+   "picked_by_pct": 4.0
   }
  ]
 }
