@@ -13,7 +13,7 @@
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-26T13:28:22Z",
+ "generated_utc": "2026-12-26T13:50:41Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -342,7 +342,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 45,
+   "gw_minutes": 57,
    "form": "4.5",
    "total_points": 85,
    "fixture_state": "in_progress",
@@ -361,7 +361,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 45,
+   "gw_minutes": 57,
    "form": "3.3",
    "total_points": 82,
    "fixture_state": "in_progress",
@@ -475,7 +475,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 45,
+   "gw_minutes": 57,
    "form": "6.0",
    "total_points": 84,
    "fixture_state": "in_progress",
@@ -740,8 +740,8 @@
      "rank": 11,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 1,
-     "total": 971
+     "gw": 3,
+     "total": 973
     },
     {
      "rank": 12,
@@ -803,8 +803,8 @@
      "rank": 20,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
-     "gw": 8,
-     "total": 938
+     "gw": 10,
+     "total": 940
     },
     {
      "rank": 21,
@@ -858,15 +858,15 @@
      "rank": 2,
      "team": "Tramontozpor",
      "player": "Kwadwo David",
-     "gw": 15,
-     "total": 971
+     "gw": 17,
+     "total": 973
     },
     {
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 1,
-     "total": 971
+     "gw": 3,
+     "total": 973
     },
     {
      "rank": 4,
@@ -893,8 +893,8 @@
      "rank": 7,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 1,
-     "total": 945
+     "gw": 3,
+     "total": 947
     },
     {
      "rank": 8,
@@ -1732,7 +1732,7 @@
    "pos": "MID",
    "price": 6.2,
    "points": 6,
-   "owned_by": 9.1
+   "owned_by": 9.2
   },
   {
    "name": "Maatsen",
@@ -1911,7 +1911,7 @@
    "team": "Claude Mak\u00e9l\u00e9l\u00e9",
    "manager": "Aidan Whitehouse",
    "rank": 3,
-   "total": 971,
+   "total": 973,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2271,7 +2271,7 @@
    "team": "Tramontozpor",
    "manager": "Kwadwo David",
    "rank": 2,
-   "total": 971,
+   "total": 973,
    "chip": null,
    "squad": [
     "Pickford",
@@ -2419,7 +2419,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 7,
-   "total": 945,
+   "total": 947,
    "chip": "bboost",
    "squad": [
     "Raya",
@@ -3058,7 +3058,7 @@
    "pos": "MID",
    "price": 6.2,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 9.1,
+   "owned_globally_pct": 9.2,
    "i_own": false
   },
   {
