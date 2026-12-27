@@ -4,7 +4,7 @@
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-27T17:04:41Z",
+ "generated_utc": "2026-12-27T17:27:02Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -371,7 +371,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 30,
+   "gw_minutes": 45,
    "form": "4.8",
    "total_points": 70,
    "fixture_state": "in_progress",
@@ -428,7 +428,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 30,
+   "gw_minutes": 45,
    "form": "2.7",
    "total_points": 63,
    "fixture_state": "in_progress",
@@ -496,7 +496,7 @@
    "team": "HUL",
    "pos": "GK",
    "price": 4.7,
-   "owned_by": 15.0,
+   "owned_by": 15.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -578,8 +578,8 @@
      "rank": 1,
      "team": "Bayer Neverlusen",
      "player": "Jamie Mourant",
-     "gw": 50,
-     "total": 1073
+     "gw": 52,
+     "total": 1075
     },
     {
      "rank": 2,
@@ -592,8 +592,8 @@
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 53,
-     "total": 1023
+     "gw": 52,
+     "total": 1022
     },
     {
      "rank": 4,
@@ -627,29 +627,29 @@
      "rank": 8,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 57,
-     "total": 921
+     "gw": 59,
+     "total": 923
     },
     {
      "rank": 9,
      "team": "T_R",
      "player": "Tom Roberts",
-     "gw": 47,
-     "total": 886
+     "gw": 48,
+     "total": 887
     },
     {
      "rank": 10,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 55,
-     "total": 838
+     "gw": 54,
+     "total": 837
     },
     {
      "rank": 11,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 43,
-     "total": 836
+     "gw": 42,
+     "total": 835
     }
    ]
   },
@@ -722,31 +722,31 @@
     },
     {
      "rank": 10,
+     "team": "Ctrl Alt De Ligt",
+     "player": "Ian Cox",
+     "gw": 53,
+     "total": 1022
+    },
+    {
+     "rank": 11,
      "team": "Woodys Wanderers",
      "player": "Stephen Wood",
      "gw": 58,
      "total": 1022
     },
     {
-     "rank": 10,
+     "rank": 11,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
      "gw": 73,
      "total": 1022
     },
     {
-     "rank": 10,
+     "rank": 11,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
      "gw": 52,
      "total": 1022
-    },
-    {
-     "rank": 13,
-     "team": "Ctrl Alt De Ligt",
-     "player": "Ian Cox",
-     "gw": 51,
-     "total": 1020
     },
     {
      "rank": 14,
@@ -822,15 +822,15 @@
      "rank": 24,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 44,
-     "total": 970
+     "gw": 46,
+     "total": 972
     },
     {
      "rank": 25,
      "team": "OneDirection_Top",
      "player": "Paul Dickinson",
-     "gw": 75,
-     "total": 955
+     "gw": 77,
+     "total": 957
     }
    ]
   },
@@ -905,8 +905,8 @@
      "rank": 10,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 44,
-     "total": 970
+     "gw": 46,
+     "total": 972
     },
     {
      "rank": 11,
@@ -1715,7 +1715,7 @@
    "pos": "FWD",
    "price": 7.6,
    "points": 17,
-   "owned_by": 31.6
+   "owned_by": 31.8
   },
   {
    "name": "Hinshelwood",
@@ -1867,7 +1867,7 @@
    "pos": "MID",
    "price": 6.3,
    "points": 8,
-   "owned_by": 10.1
+   "owned_by": 10.2
   },
   {
    "name": "Diop",
@@ -1899,7 +1899,7 @@
    "pos": "DEF",
    "price": 5.6,
    "points": 8,
-   "owned_by": 15.1
+   "owned_by": 15.2
   },
   {
    "name": "Udogie",
@@ -1916,7 +1916,7 @@
    "team": "Bayer Neverlusen",
    "manager": "Jamie Mourant",
    "rank": 1,
-   "total": 1073,
+   "total": 1075,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2161,7 +2161,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 8,
-   "total": 921,
+   "total": 923,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2199,7 +2199,7 @@
    "team": "T_R",
    "manager": "Tom Roberts",
    "rank": 9,
-   "total": 886,
+   "total": 887,
    "chip": null,
    "squad": [
     "Raya",
@@ -2237,7 +2237,7 @@
    "team": "The Goal Hangers",
    "manager": "Nik Barlow",
    "rank": 10,
-   "total": 838,
+   "total": 837,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2276,7 +2276,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 11,
-   "total": 836,
+   "total": 835,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2609,7 +2609,7 @@
    "team": "Bruno Dos Tres",
    "manager": "David Taylor",
    "rank": 10,
-   "total": 970,
+   "total": 972,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2903,7 +2903,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 24.1,
+   "owned_globally_pct": 24.0,
    "i_own": false
   },
   {
@@ -2975,7 +2975,7 @@
    "pos": "FWD",
    "price": 7.6,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 31.6,
+   "owned_globally_pct": 31.8,
    "i_own": false
   },
   {
@@ -3065,7 +3065,7 @@
    "pos": "DEF",
    "price": 5.6,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 15.1,
+   "owned_globally_pct": 15.2,
    "i_own": false
   },
   {
@@ -3137,7 +3137,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 10.1,
+   "owned_globally_pct": 10.2,
    "i_own": false
   },
   {
@@ -3155,7 +3155,7 @@
    "pos": "FWD",
    "price": 9.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.1,
+   "owned_globally_pct": 20.0,
    "i_own": false
   },
   {
@@ -3200,7 +3200,7 @@
    "pos": "GK",
    "price": 4.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 15.0,
+   "owned_globally_pct": 15.1,
    "i_own": true
   },
   {
