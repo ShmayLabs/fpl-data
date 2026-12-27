@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-27T23:18:36Z",
+ "generated_utc": "2026-12-27T23:41:04Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -437,7 +437,7 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_by": 79.0,
+   "owned_by": 79.1,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -1729,7 +1729,7 @@
    "pos": "FWD",
    "price": 15.9,
    "points": 12,
-   "owned_by": 79.0
+   "owned_by": 79.1
   },
   {
    "name": "N.Angulo",
@@ -2838,7 +2838,7 @@
    "pos": "FWD",
    "price": 15.9,
    "owned_in_league_pct": 88.0,
-   "owned_globally_pct": 79.0,
+   "owned_globally_pct": 79.1,
    "i_own": true
   },
   {
@@ -2901,7 +2901,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 23.5,
+   "owned_globally_pct": 23.4,
    "i_own": false
   },
   {
@@ -3153,7 +3153,7 @@
    "pos": "FWD",
    "price": 9.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 19.7,
+   "owned_globally_pct": 19.6,
    "i_own": false
   },
   {
