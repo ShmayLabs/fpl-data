@@ -6,7 +6,7 @@
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-27T15:35:15Z",
+ "generated_utc": "2026-12-27T15:57:36Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -365,7 +365,7 @@
    "team": "NFO",
    "pos": "MID",
    "price": 8.0,
-   "owned_by": 14.1,
+   "owned_by": 14.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -384,7 +384,7 @@
    "team": "BHA",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 50.1,
+   "owned_by": 50.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -403,7 +403,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 20.6,
+   "owned_by": 20.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -460,7 +460,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.5,
-   "owned_by": 30.6,
+   "owned_by": 30.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -479,7 +479,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.7,
-   "owned_by": 11.2,
+   "owned_by": 11.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -517,7 +517,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.6,
-   "owned_by": 26.1,
+   "owned_by": 26.2,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -555,7 +555,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 36.8,
+   "owned_by": 36.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -587,8 +587,8 @@
      "rank": 2,
      "team": "HaCunha Matata",
      "player": "Oliver Norris",
-     "gw": 74,
-     "total": 1055
+     "gw": 73,
+     "total": 1054
     },
     {
      "rank": 3,
@@ -601,8 +601,8 @@
      "rank": 4,
      "team": "I\u2019m a Baleba",
      "player": "Tom Healey",
-     "gw": 49,
-     "total": 998
+     "gw": 48,
+     "total": 997
     },
     {
      "rank": 5,
@@ -615,8 +615,8 @@
      "rank": 6,
      "team": "Class of 94",
      "player": "Dan Healey",
-     "gw": 52,
-     "total": 956
+     "gw": 51,
+     "total": 955
     },
     {
      "rank": 7,
@@ -629,8 +629,8 @@
      "rank": 8,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 53,
-     "total": 917
+     "gw": 52,
+     "total": 916
     },
     {
      "rank": 9,
@@ -650,8 +650,8 @@
      "rank": 11,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 42,
-     "total": 835
+     "gw": 41,
+     "total": 834
     }
    ]
   },
@@ -670,22 +670,22 @@
      "rank": 2,
      "team": "Kash FC",
      "player": "Prakash Shan",
-     "gw": 64,
-     "total": 1080
+     "gw": 63,
+     "total": 1079
     },
     {
      "rank": 3,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 63,
-     "total": 1072
+     "gw": 62,
+     "total": 1071
     },
     {
      "rank": 4,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 80,
-     "total": 1069
+     "gw": 79,
+     "total": 1068
     },
     {
      "rank": 5,
@@ -698,42 +698,42 @@
      "rank": 6,
      "team": "Paul's Team",
      "player": "Paul Larkin",
-     "gw": 73,
-     "total": 1059
+     "gw": 72,
+     "total": 1058
     },
     {
      "rank": 7,
      "team": "ChickenTikka Mangala",
      "player": "James Davies",
-     "gw": 51,
-     "total": 1057
+     "gw": 50,
+     "total": 1056
     },
     {
      "rank": 8,
      "team": "Expected Toulouse",
      "player": "Joe McClelland",
-     "gw": 58,
-     "total": 1050
+     "gw": 57,
+     "total": 1049
     },
     {
      "rank": 9,
      "team": "Matt's Team",
      "player": "Matt Lowe",
+     "gw": 56,
+     "total": 1046
+    },
+    {
+     "rank": 10,
+     "team": "Woodys Wanderers",
+     "player": "Stephen Wood",
      "gw": 58,
-     "total": 1048
+     "total": 1022
     },
     {
      "rank": 10,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 74,
-     "total": 1023
-    },
-    {
-     "rank": 11,
-     "team": "Woodys Wanderers",
-     "player": "Stephen Wood",
-     "gw": 58,
+     "gw": 73,
      "total": 1022
     },
     {
@@ -747,18 +747,18 @@
      "rank": 13,
      "team": "Blind Faith",
      "player": "Janied Inayat",
-     "gw": 54,
-     "total": 1018
+     "gw": 53,
+     "total": 1017
     },
     {
      "rank": 14,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
-     "gw": 66,
-     "total": 1015
+     "gw": 65,
+     "total": 1014
     },
     {
-     "rank": 15,
+     "rank": 14,
      "team": "Ctrl Alt De Ligt",
      "player": "Ian Cox",
      "gw": 45,
@@ -768,22 +768,22 @@
      "rank": 16,
      "team": "Man (Zambi) On",
      "player": "Liam Brockhurst",
-     "gw": 51,
-     "total": 1010
+     "gw": 50,
+     "total": 1009
     },
     {
      "rank": 17,
      "team": "L&K 11",
      "player": "Lee Gorman",
-     "gw": 55,
-     "total": 1008
+     "gw": 54,
+     "total": 1007
     },
     {
      "rank": 18,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
-     "gw": 74,
-     "total": 1004
+     "gw": 73,
+     "total": 1003
     },
     {
      "rank": 19,
@@ -796,29 +796,29 @@
      "rank": 20,
      "team": "Spring Thyme Rovers",
      "player": "Derek Holden",
-     "gw": 49,
-     "total": 996
+     "gw": 48,
+     "total": 995
     },
     {
      "rank": 21,
      "team": "MightyGar",
      "player": "Stephen Lowe",
-     "gw": 76,
-     "total": 995
+     "gw": 75,
+     "total": 994
     },
     {
      "rank": 22,
      "team": "1T1D",
      "player": "Stephen Marron",
-     "gw": 84,
-     "total": 994
+     "gw": 83,
+     "total": 993
     },
     {
      "rank": 23,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 58,
-     "total": 972
+     "gw": 57,
+     "total": 971
     },
     {
      "rank": 24,
@@ -829,10 +829,10 @@
     },
     {
      "rank": 25,
-     "team": "Andoni Here We Go-la",
-     "player": "Alex O'Leary",
-     "gw": 67,
-     "total": 953
+     "team": "Cruckle FC",
+     "player": "Michael Clarkson",
+     "gw": 57,
+     "total": 952
     }
    ]
   },
@@ -844,22 +844,22 @@
      "rank": 1,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 80,
-     "total": 1069
+     "gw": 79,
+     "total": 1068
     },
     {
      "rank": 2,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 84,
-     "total": 1028
+     "gw": 83,
+     "total": 1027
     },
     {
      "rank": 3,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 74,
-     "total": 1023
+     "gw": 73,
+     "total": 1022
     },
     {
      "rank": 4,
@@ -886,22 +886,22 @@
      "rank": 7,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
-     "gw": 51,
-     "total": 1003
+     "gw": 50,
+     "total": 1002
     },
     {
      "rank": 8,
      "team": "Norris FC",
      "player": "Rob Norris",
-     "gw": 59,
-     "total": 999
+     "gw": 57,
+     "total": 997
     },
     {
      "rank": 9,
      "team": "Tzolis and Gromit",
      "player": "Alex Midmore",
-     "gw": 46,
-     "total": 979
+     "gw": 45,
+     "total": 978
     },
     {
      "rank": 10,
@@ -935,8 +935,8 @@
      "rank": 14,
      "team": "RebellTeam",
      "player": "Santi Rebella",
-     "gw": 22,
-     "total": 836
+     "gw": 21,
+     "total": 835
     },
     {
      "rank": 15,
@@ -1717,7 +1717,7 @@
    "pos": "FWD",
    "price": 7.6,
    "points": 17,
-   "owned_by": 30.0
+   "owned_by": 31.1
   },
   {
    "name": "Hinshelwood",
@@ -1725,7 +1725,7 @@
    "pos": "MID",
    "price": 5.8,
    "points": 16,
-   "owned_by": 0.6
+   "owned_by": 0.7
   },
   {
    "name": "Haaland",
@@ -1789,7 +1789,7 @@
    "pos": "MID",
    "price": 6.9,
    "points": 10,
-   "owned_by": 16.1
+   "owned_by": 16.2
   },
   {
    "name": "Kinsky",
@@ -1864,20 +1864,12 @@
    "owned_by": 0.2
   },
   {
-   "name": "Martinez",
-   "team": "CHE",
-   "pos": "GK",
-   "price": 4.9,
-   "points": 8,
-   "owned_by": 3.3
-  },
-  {
    "name": "Manzambi",
    "team": "AVL",
    "pos": "MID",
    "price": 6.3,
    "points": 8,
-   "owned_by": 10.0
+   "owned_by": 10.1
   },
   {
    "name": "Diop",
@@ -1901,7 +1893,7 @@
    "pos": "MID",
    "price": 7.4,
    "points": 8,
-   "owned_by": 2.9
+   "owned_by": 3.0
   },
   {
    "name": "Vuskovic",
@@ -1910,6 +1902,14 @@
    "price": 5.6,
    "points": 8,
    "owned_by": 15.1
+  },
+  {
+   "name": "Udogie",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 4.4,
+   "points": 8,
+   "owned_by": 0.3
   }
  ],
  "rival_count": 25,
@@ -1956,7 +1956,7 @@
    "team": "HaCunha Matata",
    "manager": "Oliver Norris",
    "rank": 2,
-   "total": 1055,
+   "total": 1054,
    "chip": "3xc",
    "squad": [
     "Verbruggen",
@@ -2018,7 +2018,7 @@
    "team": "I\u2019m a Baleba",
    "manager": "Tom Healey",
    "rank": 4,
-   "total": 998,
+   "total": 997,
    "chip": "wildcard",
    "squad": [
     "Raya",
@@ -2092,7 +2092,7 @@
    "team": "Class of 94",
    "manager": "Dan Healey",
    "rank": 6,
-   "total": 956,
+   "total": 955,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2163,7 +2163,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 8,
-   "total": 917,
+   "total": 916,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2278,7 +2278,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 11,
-   "total": 835,
+   "total": 834,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2316,7 +2316,7 @@
    "team": "Gangsters Allardyce",
    "manager": "Jordan White",
    "rank": 1,
-   "total": 1069,
+   "total": 1068,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2352,7 +2352,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 2,
-   "total": 1028,
+   "total": 1027,
    "chip": "bboost",
    "squad": [
     "Raya",
@@ -2387,7 +2387,7 @@
    "team": "Static FC",
    "manager": "Nathaniel Josephs",
    "rank": 3,
-   "total": 1023,
+   "total": 1022,
    "chip": null,
    "squad": [
     "Raya",
@@ -2497,7 +2497,7 @@
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
    "rank": 7,
-   "total": 1003,
+   "total": 1002,
    "chip": "3xc",
    "squad": [
     "Tzolakis",
@@ -2535,7 +2535,7 @@
    "team": "Norris FC",
    "manager": "Rob Norris",
    "rank": 8,
-   "total": 999,
+   "total": 997,
    "chip": "wildcard",
    "squad": [
     "Raya",
@@ -2574,7 +2574,7 @@
    "team": "Tzolis and Gromit",
    "manager": "Alex Midmore",
    "rank": 9,
-   "total": 979,
+   "total": 978,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2759,7 +2759,7 @@
    "team": "RebellTeam",
    "manager": "Santi Rebella",
    "rank": 14,
-   "total": 836,
+   "total": 835,
    "chip": null,
    "squad": [
     "Pickford",
@@ -2860,7 +2860,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 37.1,
+   "owned_globally_pct": 37.0,
    "i_own": false
   },
   {
@@ -2869,7 +2869,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 42.8,
+   "owned_globally_pct": 42.9,
    "i_own": false
   },
   {
@@ -2878,7 +2878,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 30.6,
+   "owned_globally_pct": 30.5,
    "i_own": true
   },
   {
@@ -2887,7 +2887,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 50.1,
+   "owned_globally_pct": 50.0,
    "i_own": true
   },
   {
@@ -2896,7 +2896,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 30.8,
+   "owned_globally_pct": 30.7,
    "i_own": false
   },
   {
@@ -2905,7 +2905,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 24.7,
+   "owned_globally_pct": 24.3,
    "i_own": false
   },
   {
@@ -2914,7 +2914,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 26.1,
+   "owned_globally_pct": 26.2,
    "i_own": true
   },
   {
@@ -2923,7 +2923,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 36.8,
+   "owned_globally_pct": 36.7,
    "i_own": true
   },
   {
@@ -2959,7 +2959,7 @@
    "pos": "DEF",
    "price": 8.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 31.3,
+   "owned_globally_pct": 31.2,
    "i_own": false
   },
   {
@@ -2977,7 +2977,7 @@
    "pos": "FWD",
    "price": 7.6,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 30.0,
+   "owned_globally_pct": 31.1,
    "i_own": false
   },
   {
@@ -3004,7 +3004,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 14.1,
+   "owned_globally_pct": 14.0,
    "i_own": true
   },
   {
@@ -3022,7 +3022,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 20.6,
+   "owned_globally_pct": 20.7,
    "i_own": true
   },
   {
@@ -3139,7 +3139,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 10.0,
+   "owned_globally_pct": 10.1,
    "i_own": false
   },
   {
@@ -3157,7 +3157,7 @@
    "pos": "FWD",
    "price": 9.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 20.4,
+   "owned_globally_pct": 20.2,
    "i_own": false
   },
   {
@@ -3256,7 +3256,7 @@
    "pos": "FWD",
    "price": 5.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 11.2,
+   "owned_globally_pct": 11.1,
    "i_own": true
   },
   {
@@ -3310,7 +3310,7 @@
    "pos": "MID",
    "price": 7.4,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 17.4,
+   "owned_globally_pct": 17.3,
    "i_own": false
   },
   {
@@ -3607,7 +3607,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 16.1,
+   "owned_globally_pct": 16.2,
    "i_own": false
   },
   {
