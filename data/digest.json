@@ -6,7 +6,7 @@
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek.",
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-27T00:07:35Z",
+ "generated_utc": "2026-12-27T00:29:57Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -580,8 +580,8 @@
      "rank": 1,
      "team": "Bayer Neverlusen",
      "player": "Jamie Mourant",
-     "gw": 45,
-     "total": 1068
+     "gw": 46,
+     "total": 1069
     },
     {
      "rank": 2,
@@ -629,8 +629,8 @@
      "rank": 8,
      "team": "net six and chill",
      "player": "william batterbury",
-     "gw": 29,
-     "total": 893
+     "gw": 30,
+     "total": 894
     },
     {
      "rank": 9,
@@ -684,15 +684,15 @@
      "rank": 4,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 55,
-     "total": 1064
+     "gw": 56,
+     "total": 1065
     },
     {
      "rank": 5,
      "team": "Paul's Team",
      "player": "Paul Larkin",
-     "gw": 66,
-     "total": 1052
+     "gw": 67,
+     "total": 1053
     },
     {
      "rank": 6,
@@ -754,8 +754,8 @@
      "rank": 14,
      "team": "Crew Alexander",
      "player": "Alex Brumby",
-     "gw": 59,
-     "total": 1008
+     "gw": 60,
+     "total": 1009
     },
     {
      "rank": 15,
@@ -851,8 +851,8 @@
      "rank": 2,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 77,
-     "total": 1021
+     "gw": 78,
+     "total": 1022
     },
     {
      "rank": 3,
@@ -1744,14 +1744,6 @@
    "owned_by": 5.2
   },
   {
-   "name": "Maddison",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 6.3,
-   "points": 11,
-   "owned_by": 1.6
-  },
-  {
    "name": "Ouattara",
    "team": "IPS",
    "pos": "DEF",
@@ -1782,6 +1774,22 @@
    "price": 6.9,
    "points": 10,
    "owned_by": 16.1
+  },
+  {
+   "name": "Kinsky",
+   "team": "TOT",
+   "pos": "GK",
+   "price": 4.5,
+   "points": 10,
+   "owned_by": 16.3
+  },
+  {
+   "name": "Maddison",
+   "team": "TOT",
+   "pos": "MID",
+   "price": 6.3,
+   "points": 10,
+   "owned_by": 1.6
   },
   {
    "name": "O'Nien",
@@ -1838,14 +1846,6 @@
    "price": 5.9,
    "points": 9,
    "owned_by": 0.2
-  },
-  {
-   "name": "Kinsky",
-   "team": "TOT",
-   "pos": "GK",
-   "price": 4.5,
-   "points": 9,
-   "owned_by": 16.3
   },
   {
    "name": "Manzambi",
@@ -1918,7 +1918,7 @@
    "team": "Bayer Neverlusen",
    "manager": "Jamie Mourant",
    "rank": 1,
-   "total": 1068,
+   "total": 1069,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2163,7 +2163,7 @@
    "team": "net six and chill",
    "manager": "william batterbury",
    "rank": 8,
-   "total": 893,
+   "total": 894,
    "chip": null,
    "squad": [
     "Kinsky",
@@ -2352,7 +2352,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 2,
-   "total": 1021,
+   "total": 1022,
    "chip": "bboost",
    "squad": [
     "Raya",
