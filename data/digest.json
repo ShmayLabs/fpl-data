@@ -3,7 +3,7 @@
   "PRICE FALL: Gibbs-White dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-28T02:39:47Z",
+ "generated_utc": "2026-12-28T03:02:08Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -533,7 +533,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.1,
-   "owned_by": 19.4,
+   "owned_by": 19.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1850,7 +1850,7 @@
    "pos": "DEF",
    "price": 5.1,
    "points": 9,
-   "owned_by": 19.4
+   "owned_by": 19.3
   },
   {
    "name": "Boscagli",
@@ -1866,7 +1866,7 @@
    "pos": "FWD",
    "price": 7.0,
    "points": 9,
-   "owned_by": 29.6
+   "owned_by": 29.7
   },
   {
    "name": "Mac Allister",
@@ -2983,7 +2983,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 29.6,
+   "owned_globally_pct": 29.7,
    "i_own": false
   },
   {
@@ -3118,7 +3118,7 @@
    "pos": "DEF",
    "price": 5.1,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 19.4,
+   "owned_globally_pct": 19.3,
    "i_own": true
   },
   {
