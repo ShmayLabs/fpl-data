@@ -3,7 +3,7 @@
   "PRICE FALL: Gibbs-White dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-28T18:25:11Z",
+ "generated_utc": "2026-12-28T18:47:29Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": true,
@@ -457,7 +457,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.5,
-   "owned_by": 30.4,
+   "owned_by": 30.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -495,7 +495,7 @@
    "team": "HUL",
    "pos": "GK",
    "price": 4.7,
-   "owned_by": 15.2,
+   "owned_by": 15.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1714,7 +1714,7 @@
    "pos": "FWD",
    "price": 7.7,
    "points": 17,
-   "owned_by": 34.1
+   "owned_by": 34.2
   },
   {
    "name": "Hinshelwood",
@@ -1890,7 +1890,7 @@
    "pos": "MID",
    "price": 6.3,
    "points": 8,
-   "owned_by": 10.9
+   "owned_by": 11.0
   },
   {
    "name": "Disasi",
@@ -1906,7 +1906,7 @@
    "pos": "DEF",
    "price": 3.8,
    "points": 8,
-   "owned_by": 8.1
+   "owned_by": 8.2
   }
  ],
  "rival_count": 25,
@@ -2857,7 +2857,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 35.8,
+   "owned_globally_pct": 35.7,
    "i_own": false
   },
   {
@@ -2866,7 +2866,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 43.2,
+   "owned_globally_pct": 43.3,
    "i_own": false
   },
   {
@@ -2875,7 +2875,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 30.4,
+   "owned_globally_pct": 30.5,
    "i_own": true
   },
   {
@@ -2974,7 +2974,7 @@
    "pos": "FWD",
    "price": 7.7,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 34.1,
+   "owned_globally_pct": 34.2,
    "i_own": false
   },
   {
@@ -3046,7 +3046,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 18.4,
+   "owned_globally_pct": 18.5,
    "i_own": false
   },
   {
@@ -3136,7 +3136,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 10.9,
+   "owned_globally_pct": 11.0,
    "i_own": false
   },
   {
@@ -3199,7 +3199,7 @@
    "pos": "GK",
    "price": 4.7,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 15.2,
+   "owned_globally_pct": 15.3,
    "i_own": true
   },
   {
@@ -3235,7 +3235,7 @@
    "pos": "DEF",
    "price": 3.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 8.1,
+   "owned_globally_pct": 8.2,
    "i_own": false
   },
   {
