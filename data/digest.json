@@ -3,7 +3,7 @@
   "PRICE FALL: Gibbs-White dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-28T09:14:02Z",
+ "generated_utc": "2026-12-28T09:36:21Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -305,7 +305,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.8,
-   "owned_by": 56.1,
+   "owned_by": 56.2,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -457,7 +457,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.5,
-   "owned_by": 30.3,
+   "owned_by": 30.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -552,7 +552,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 36.1,
+   "owned_by": 36.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1778,7 +1778,7 @@
    "pos": "DEF",
    "price": 5.8,
    "points": 10,
-   "owned_by": 56.1
+   "owned_by": 56.2
   },
   {
    "name": "Gusto",
@@ -2848,7 +2848,7 @@
    "pos": "DEF",
    "price": 5.8,
    "owned_in_league_pct": 68.0,
-   "owned_globally_pct": 56.1,
+   "owned_globally_pct": 56.2,
    "i_own": true
   },
   {
@@ -2875,7 +2875,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 30.3,
+   "owned_globally_pct": 30.4,
    "i_own": true
   },
   {
@@ -2920,7 +2920,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 36.1,
+   "owned_globally_pct": 36.0,
    "i_own": true
   },
   {
