@@ -3,7 +3,7 @@
   "PRICE FALL: Gibbs-White dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-28T18:02:53Z",
+ "generated_utc": "2026-12-28T18:25:11Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": true,
@@ -438,7 +438,7 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_by": 79.1,
+   "owned_by": 79.2,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -514,7 +514,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.7,
-   "owned_by": 27.4,
+   "owned_by": 27.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -552,7 +552,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 35.6,
+   "owned_by": 35.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1730,7 +1730,7 @@
    "pos": "FWD",
    "price": 15.9,
    "points": 12,
-   "owned_by": 79.1
+   "owned_by": 79.2
   },
   {
    "name": "N.Angulo",
@@ -1866,7 +1866,7 @@
    "pos": "FWD",
    "price": 7.0,
    "points": 9,
-   "owned_by": 29.7
+   "owned_by": 29.8
   },
   {
    "name": "Mac Allister",
@@ -2839,7 +2839,7 @@
    "pos": "FWD",
    "price": 15.9,
    "owned_in_league_pct": 88.0,
-   "owned_globally_pct": 79.1,
+   "owned_globally_pct": 79.2,
    "i_own": true
   },
   {
@@ -2893,7 +2893,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 29.6,
+   "owned_globally_pct": 29.5,
    "i_own": false
   },
   {
@@ -2902,7 +2902,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 22.5,
+   "owned_globally_pct": 22.4,
    "i_own": false
   },
   {
@@ -2911,7 +2911,7 @@
    "pos": "MID",
    "price": 6.7,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 27.4,
+   "owned_globally_pct": 27.5,
    "i_own": true
   },
   {
@@ -2920,7 +2920,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 35.6,
+   "owned_globally_pct": 35.5,
    "i_own": true
   },
   {
@@ -2983,7 +2983,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 29.7,
+   "owned_globally_pct": 29.8,
    "i_own": false
   },
   {
@@ -3217,7 +3217,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.7,
+   "owned_globally_pct": 17.8,
    "i_own": false
   },
   {
@@ -3343,7 +3343,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 7.8,
+   "owned_globally_pct": 7.9,
    "i_own": false
   },
   {
@@ -3370,7 +3370,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 6.0,
+   "owned_globally_pct": 5.9,
    "i_own": false
   },
   {
