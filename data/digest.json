@@ -3,7 +3,7 @@
   "PRICE FALL: Gibbs-White dropped \u00a30.1m this gameweek.",
   "PRICE FALL: Van Hecke dropped \u00a30.1m this gameweek."
  ],
- "generated_utc": "2026-12-28T06:15:28Z",
+ "generated_utc": "2026-12-28T06:37:47Z",
  "next_gw": 18,
  "next_deadline_utc": "2026-12-29T18:00:00Z",
  "gw_finished": false,
@@ -400,7 +400,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 20.8,
+   "owned_by": 20.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -552,7 +552,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.5,
-   "owned_by": 36.2,
+   "owned_by": 36.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1810,7 +1810,7 @@
    "pos": "MID",
    "price": 6.3,
    "points": 10,
-   "owned_by": 1.8
+   "owned_by": 1.9
   },
   {
    "name": "O'Nien",
@@ -1890,7 +1890,7 @@
    "pos": "MID",
    "price": 6.3,
    "points": 8,
-   "owned_by": 10.5
+   "owned_by": 10.6
   },
   {
    "name": "Disasi",
@@ -2920,7 +2920,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 36.2,
+   "owned_globally_pct": 36.1,
    "i_own": true
   },
   {
@@ -3019,7 +3019,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 20.8,
+   "owned_globally_pct": 20.9,
    "i_own": true
   },
   {
@@ -3136,7 +3136,7 @@
    "pos": "MID",
    "price": 6.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 10.5,
+   "owned_globally_pct": 10.6,
    "i_own": false
   },
   {
@@ -3748,7 +3748,7 @@
    "pos": "DEF",
    "price": 6.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 7.3,
+   "owned_globally_pct": 7.2,
    "i_own": false
   },
   {
