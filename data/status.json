@@ -1,14 +1,14 @@
 {
-  "last_successful_pull_utc": "2026-12-29T18:16:45Z",
+  "last_successful_pull_utc": "2026-12-29T18:40:43Z",
   "data_is_stale": false,
-  "pass_started_utc": "2026-12-29T18:10:31Z",
-  "pass_finished_utc": "2026-12-29T18:16:45Z",
-  "pass_number": 4,
-  "gameweek_seen": "18",
+  "pass_started_utc": "2026-12-29T18:36:47Z",
+  "pass_finished_utc": "2026-12-29T18:40:43Z",
+  "pass_number": 5,
+  "gameweek_seen": "19",
   "files_ok": [
     "bootstrap.json",
     "fixtures.json",
-    "my_transfers.json",
+    "my_entry.json",
     "picks_gw1.json",
     "picks_gw2.json",
     "picks_gw3.json",
@@ -26,51 +26,23 @@
     "picks_gw15.json",
     "picks_gw16.json",
     "picks_gw17.json",
-    "live_gw17.json"
+    "picks_gw18.json",
+    "live_gw19.json",
+    "live_gw18.json"
   ],
   "files_failed": [
-    {
-      "file": "my_entry.json",
-      "error": "HTTP 503 after 3 attempts"
-    },
     {
       "file": "my_history.json",
       "error": "HTTP 503 after 3 attempts"
     },
     {
-      "file": "picks_gw18.json",
+      "file": "my_transfers.json",
       "error": "HTTP 503 after 3 attempts"
-    },
-    {
-      "file": "live_gw18.json",
-      "error": "HTTP 503 after 3 attempts"
-    },
-    {
-      "file": "league_1",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "file": "league_431170",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "file": "league_799195",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "file": "league_861373",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "file": "league_1263138",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "file": "league_2430021",
-      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
-  "files_skipped": [],
+  "files_skipped": [
+    "picks_gw19.json"
+  ],
   "digest": "ok",
   "render": "ok",
   "healthy": false,
