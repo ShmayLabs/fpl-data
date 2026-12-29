@@ -3,13 +3,12 @@
   "NOT YET PLAYED: Hume (SUN) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Hill (BOU) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Barnes (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
-  "NOT YET PLAYED: Maddison (TOT) shows 0 minutes but his match is in_progress -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: N.Jackson (AVL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Hall (NEW) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Manzambi (AVL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Caicedo (CHE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-29T20:55:09Z",
+ "generated_utc": "2026-12-29T21:17:36Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": false,
@@ -315,9 +314,9 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 63,
-   "form": "6.2",
-   "total_points": 98,
+   "gw_minutes": 87,
+   "form": "6.3",
+   "total_points": 99,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -334,9 +333,9 @@
    "chance_next": null,
    "news": "",
    "gw_points": 2,
-   "gw_minutes": 63,
-   "form": "6.3",
-   "total_points": 116,
+   "gw_minutes": 67,
+   "form": "6.5",
+   "total_points": 117,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -390,10 +389,10 @@
    "status": "a",
    "chance_next": 100,
    "news": "",
-   "gw_points": 0,
-   "gw_minutes": 61,
-   "form": "4.2",
-   "total_points": 76,
+   "gw_points": -1,
+   "gw_minutes": 83,
+   "form": "4.3",
+   "total_points": 77,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -429,11 +428,11 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 0,
-   "gw_minutes": 0,
+   "gw_minutes": 14,
    "form": "3.8",
    "total_points": 55,
    "fixture_state": "in_progress",
-   "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
+   "zero_minutes_means": null
   },
   {
    "name": "Gomez",
@@ -448,9 +447,9 @@
    "chance_next": null,
    "news": "",
    "gw_points": 3,
-   "gw_minutes": 63,
-   "form": "6.2",
-   "total_points": 93,
+   "gw_minutes": 76,
+   "form": "6.3",
+   "total_points": 94,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -467,7 +466,7 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 33,
+   "gw_minutes": 45,
    "form": "7.7",
    "total_points": 127,
    "fixture_state": "in_progress",
@@ -486,9 +485,9 @@
    "chance_next": 100,
    "news": "",
    "gw_points": 6,
-   "gw_minutes": 61,
-   "form": "5.8",
-   "total_points": 90,
+   "gw_minutes": 66,
+   "form": "6.0",
+   "total_points": 91,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -524,9 +523,9 @@
    "chance_next": null,
    "news": "",
    "gw_points": 3,
-   "gw_minutes": 63,
-   "form": "3.3",
-   "total_points": 73,
+   "gw_minutes": 87,
+   "form": "3.5",
+   "total_points": 74,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -612,8 +611,8 @@
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 16,
-     "total": 1047
+     "gw": 15,
+     "total": 1046
     },
     {
      "rank": 4,
@@ -668,8 +667,8 @@
      "rank": 11,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 6,
-     "total": 853
+     "gw": 7,
+     "total": 854
     }
    ]
   },
@@ -702,15 +701,15 @@
      "rank": 4,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 25,
-     "total": 1093
+     "gw": 24,
+     "total": 1092
     },
     {
      "rank": 5,
      "team": "Previously Athletic",
      "player": "Phil Dudson",
-     "gw": 7,
-     "total": 1080
+     "gw": 6,
+     "total": 1079
     },
     {
      "rank": 6,
@@ -751,22 +750,22 @@
      "rank": 11,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 16,
-     "total": 1047
+     "gw": 15,
+     "total": 1046
     },
     {
      "rank": 12,
      "team": "Blind Faith",
      "player": "Janied Inayat",
-     "gw": 24,
-     "total": 1045
+     "gw": 23,
+     "total": 1044
     },
     {
      "rank": 13,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 11,
-     "total": 1045
+     "gw": 10,
+     "total": 1044
     },
     {
      "rank": 14,
@@ -793,8 +792,8 @@
      "rank": 17,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
-     "gw": 20,
-     "total": 1025
+     "gw": 19,
+     "total": 1024
     },
     {
      "rank": 18,
@@ -862,36 +861,36 @@
      "rank": 1,
      "team": "Gangsters Allardyce",
      "player": "Jordan White",
-     "gw": 25,
-     "total": 1093
+     "gw": 24,
+     "total": 1092
     },
     {
      "rank": 2,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 17,
-     "total": 1048
+     "gw": 16,
+     "total": 1047
     },
     {
      "rank": 3,
      "team": "Claude Mak\u00e9l\u00e9l\u00e9",
      "player": "Aidan Whitehouse",
-     "gw": 16,
-     "total": 1047
+     "gw": 15,
+     "total": 1046
     },
     {
      "rank": 4,
      "team": "Static FC",
      "player": "Nathaniel Josephs",
-     "gw": 11,
-     "total": 1045
+     "gw": 10,
+     "total": 1044
     },
     {
      "rank": 5,
      "team": "Tramontozpor",
      "player": "Kwadwo David",
-     "gw": 23,
-     "total": 1044
+     "gw": 22,
+     "total": 1043
     },
     {
      "rank": 6,
@@ -911,15 +910,15 @@
      "rank": 8,
      "team": "Tzolis and Gromit",
      "player": "Alex Midmore",
-     "gw": 25,
-     "total": 1012
+     "gw": 24,
+     "total": 1011
     },
     {
      "rank": 9,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
-     "gw": 9,
-     "total": 1011
+     "gw": 8,
+     "total": 1010
     },
     {
      "rank": 10,
@@ -1742,8 +1741,16 @@
    "team": "LEE",
    "pos": "DEF",
    "price": 4.6,
-   "points": 14,
+   "points": 13,
    "owned_by": 3.2
+  },
+  {
+   "name": "Longstaff",
+   "team": "LEE",
+   "pos": "MID",
+   "price": 4.8,
+   "points": 12,
+   "owned_by": 0.3
   },
   {
    "name": "Kostoulas",
@@ -1751,15 +1758,7 @@
    "pos": "FWD",
    "price": 5.4,
    "points": 8,
-   "owned_by": 5.4
-  },
-  {
-   "name": "Bogle",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 4.9,
-   "points": 7,
-   "owned_by": 12.7
+   "owned_by": 5.5
   },
   {
    "name": "Marmoush",
@@ -1778,6 +1777,14 @@
    "owned_by": 0.4
   },
   {
+   "name": "Bogle",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 4.9,
+   "points": 6,
+   "owned_by": 12.7
+  },
+  {
    "name": "Muharemovi\u0107",
    "team": "LEE",
    "pos": "DEF",
@@ -1786,12 +1793,12 @@
    "owned_by": 16.6
   },
   {
-   "name": "Longstaff",
+   "name": "Stach",
    "team": "LEE",
    "pos": "MID",
-   "price": 4.8,
+   "price": 5.9,
    "points": 6,
-   "owned_by": 0.3
+   "owned_by": 1.2
   },
   {
    "name": "Calvert-Lewin",
@@ -1810,12 +1817,12 @@
    "owned_by": 11.6
   },
   {
-   "name": "Tel",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 5.6,
+   "name": "Hadjam",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 4.5,
    "points": 6,
-   "owned_by": 0.2
+   "owned_by": 0.0
   },
   {
    "name": "Gro\u00df",
@@ -1826,6 +1833,22 @@
    "owned_by": 49.8
   },
   {
+   "name": "Tel",
+   "team": "TOT",
+   "pos": "MID",
+   "price": 5.6,
+   "points": 5,
+   "owned_by": 0.2
+  },
+  {
+   "name": "R\u00faben",
+   "team": "MCI",
+   "pos": "DEF",
+   "price": 5.4,
+   "points": 4,
+   "owned_by": 1.6
+  },
+  {
    "name": "Anderson",
    "team": "MCI",
    "pos": "MID",
@@ -1834,12 +1857,20 @@
    "owned_by": 3.6
   },
   {
-   "name": "Hadjam",
+   "name": "Fernandes",
+   "team": "TOT",
+   "pos": "MID",
+   "price": 5.5,
+   "points": 4,
+   "owned_by": 0.6
+  },
+  {
+   "name": "F.Kad\u0131o\u011flu",
    "team": "BHA",
    "pos": "DEF",
-   "price": 4.5,
-   "points": 4,
-   "owned_by": 0.0
+   "price": 4.3,
+   "points": 3,
+   "owned_by": 1.4
   },
   {
    "name": "Gomez",
@@ -1848,14 +1879,6 @@
    "price": 5.1,
    "points": 3,
    "owned_by": 7.4
-  },
-  {
-   "name": "George",
-   "team": "EVE",
-   "pos": "MID",
-   "price": 5.4,
-   "points": 3,
-   "owned_by": 0.3
   },
   {
    "name": "Okafor",
@@ -1904,30 +1927,6 @@
    "price": 5.1,
    "points": 2,
    "owned_by": 19.3
-  },
-  {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.8,
-   "points": 2,
-   "owned_by": 56.8
-  },
-  {
-   "name": "Hinshelwood",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 5.8,
-   "points": 2,
-   "owned_by": 0.8
-  },
-  {
-   "name": "Crooks",
-   "team": "HUL",
-   "pos": "MID",
-   "price": 4.3,
-   "points": 2,
-   "owned_by": 0.5
   }
  ],
  "rival_count": 25,
@@ -2008,7 +2007,7 @@
    "team": "Claude Mak\u00e9l\u00e9l\u00e9",
    "manager": "Aidan Whitehouse",
    "rank": 3,
-   "total": 1047,
+   "total": 1046,
    "chip": "freehit",
    "squad": [
     "Verbruggen",
@@ -2302,7 +2301,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 11,
-   "total": 853,
+   "total": 854,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2342,7 +2341,7 @@
    "team": "Gangsters Allardyce",
    "manager": "Jordan White",
    "rank": 1,
-   "total": 1093,
+   "total": 1092,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2379,7 +2378,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 2,
-   "total": 1048,
+   "total": 1047,
    "chip": null,
    "squad": [
     "Raya",
@@ -2417,7 +2416,7 @@
    "team": "Static FC",
    "manager": "Nathaniel Josephs",
    "rank": 4,
-   "total": 1045,
+   "total": 1044,
    "chip": null,
    "squad": [
     "Raya",
@@ -2454,7 +2453,7 @@
    "team": "Tramontozpor",
    "manager": "Kwadwo David",
    "rank": 5,
-   "total": 1044,
+   "total": 1043,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2566,7 +2565,7 @@
    "team": "Tzolis and Gromit",
    "manager": "Alex Midmore",
    "rank": 8,
-   "total": 1012,
+   "total": 1011,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2604,7 +2603,7 @@
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
    "rank": 9,
-   "total": 1011,
+   "total": 1010,
    "chip": null,
    "squad": [
     "Tzolakis",
@@ -3722,7 +3721,7 @@
    "pos": "FWD",
    "price": 5.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.4,
+   "owned_globally_pct": 5.5,
    "i_own": false
   },
   {
