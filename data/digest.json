@@ -8,7 +8,7 @@
   "NOT YET PLAYED: Manzambi (AVL) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Caicedo (CHE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2026-12-30T03:31:45Z",
+ "generated_utc": "2026-12-30T05:56:01Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": false,
@@ -1897,12 +1897,12 @@
    "owned_by": 0.9
   },
   {
-   "name": "Hadjam",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 4.5,
+   "name": "Tel",
+   "team": "TOT",
+   "pos": "MID",
+   "price": 5.6,
    "points": 6,
-   "owned_by": 0.0
+   "owned_by": 0.2
   },
   {
    "name": "Gro\u00df",
@@ -1913,20 +1913,20 @@
    "owned_by": 49.8
   },
   {
-   "name": "Tel",
-   "team": "TOT",
-   "pos": "MID",
-   "price": 5.6,
-   "points": 5,
-   "owned_by": 0.2
-  },
-  {
    "name": "Wilson",
    "team": "LEE",
    "pos": "MID",
    "price": 6.1,
    "points": 4,
    "owned_by": 1.0
+  },
+  {
+   "name": "Vuskovic",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 5.7,
+   "points": 4,
+   "owned_by": 15.5
   }
  ],
  "rival_count": 25,
@@ -2983,7 +2983,7 @@
    "pos": "GK",
    "price": 6.2,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 42.6,
+   "owned_globally_pct": 42.7,
    "i_own": false
   },
   {
