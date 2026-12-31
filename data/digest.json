@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T19:41:18Z",
+ "generated_utc": "2026-12-31T20:03:40Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -357,7 +357,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 11.9,
+   "owned_by": 11.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -509,7 +509,7 @@
    "team": "TOT",
    "pos": "GK",
    "price": 4.5,
-   "owned_by": 16.1,
+   "owned_by": 16.0,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -528,7 +528,7 @@
    "team": "NEW",
    "pos": "DEF",
    "price": 5.3,
-   "owned_by": 18.4,
+   "owned_by": 18.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -587,7 +587,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 11.9,
+   "owned_by": 11.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -2979,7 +2979,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 16.1,
+   "owned_globally_pct": 16.0,
    "i_own": true
   },
   {
@@ -3042,7 +3042,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 18.4,
+   "owned_globally_pct": 18.3,
    "i_own": true
   },
   {
@@ -3105,7 +3105,7 @@
    "pos": "DEF",
    "price": 6.0,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 11.9,
+   "owned_globally_pct": 11.8,
    "i_own": true
   },
   {
@@ -3357,7 +3357,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 5.1,
+   "owned_globally_pct": 5.0,
    "i_own": false
   },
   {
@@ -3411,7 +3411,7 @@
    "pos": "GK",
    "price": 3.8,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.0,
+   "owned_globally_pct": 3.1,
    "i_own": false
   },
   {
