@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T01:37:06Z",
+ "generated_utc": "2026-12-31T01:59:29Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": false,
@@ -357,7 +357,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 13.0,
+   "owned_by": 12.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -587,7 +587,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 13.0,
+   "owned_by": 12.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1756,7 +1756,7 @@
    "pos": "MID",
    "price": 8.0,
    "points": 16,
-   "owned_by": 35.8
+   "owned_by": 35.9
   },
   {
    "name": "Thiago",
@@ -1812,7 +1812,7 @@
    "pos": "MID",
    "price": 6.9,
    "points": 14,
-   "owned_by": 2.9
+   "owned_by": 3.0
   },
   {
    "name": "Elvedi",
@@ -1820,7 +1820,7 @@
    "pos": "DEF",
    "price": 4.5,
    "points": 14,
-   "owned_by": 1.4
+   "owned_by": 1.5
   },
   {
    "name": "Justin",
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 35.8,
+   "owned_globally_pct": 35.9,
    "i_own": false
   },
   {
@@ -2952,7 +2952,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 19.3,
+   "owned_globally_pct": 19.2,
    "i_own": false
   },
   {
@@ -2961,7 +2961,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 26.1,
+   "owned_globally_pct": 26.0,
    "i_own": false
   },
   {
@@ -3051,7 +3051,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 17.0,
+   "owned_globally_pct": 17.1,
    "i_own": false
   },
   {
@@ -3105,7 +3105,7 @@
    "pos": "DEF",
    "price": 6.0,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 13.0,
+   "owned_globally_pct": 12.9,
    "i_own": true
   },
   {
@@ -3294,7 +3294,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 1.4,
+   "owned_globally_pct": 1.5,
    "i_own": false
   },
   {
@@ -3492,7 +3492,7 @@
    "pos": "GK",
    "price": 3.8,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.0,
+   "owned_globally_pct": 3.1,
    "i_own": false
   },
   {
