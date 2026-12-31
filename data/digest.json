@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T18:11:54Z",
+ "generated_utc": "2026-12-31T18:34:15Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -357,7 +357,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 12.0,
+   "owned_by": 11.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -587,7 +587,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 12.0,
+   "owned_by": 11.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1908,7 +1908,7 @@
    "pos": "MID",
    "price": 7.9,
    "points": 9,
-   "owned_by": 12.7
+   "owned_by": 12.8
   },
   {
    "name": "Silva",
@@ -3105,7 +3105,7 @@
    "pos": "DEF",
    "price": 6.0,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 12.0,
+   "owned_globally_pct": 11.9,
    "i_own": true
   },
   {
@@ -3168,7 +3168,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.7,
+   "owned_globally_pct": 12.8,
    "i_own": false
   },
   {
@@ -3717,7 +3717,7 @@
    "pos": "FWD",
    "price": 5.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.7,
+   "owned_globally_pct": 5.8,
    "i_own": false
   },
   {
