@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T11:04:55Z",
+ "generated_utc": "2026-12-31T11:27:18Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": false,
@@ -13,7 +13,7 @@
   "total_points": 1065,
   "rank": 10619936,
   "rank_sort": 10638702,
-  "overall_rank": 2128963,
+  "overall_rank": 2147357,
   "percentile_rank": 95,
   "overall_rank_percentage": "19",
   "bank": 18,
@@ -357,7 +357,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 12.5,
+   "owned_by": 12.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -471,7 +471,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.6,
-   "owned_by": 32.0,
+   "owned_by": 32.1,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -509,7 +509,7 @@
    "team": "TOT",
    "pos": "GK",
    "price": 4.5,
-   "owned_by": 16.2,
+   "owned_by": 16.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -547,7 +547,7 @@
    "team": "AVL",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 12.6,
+   "owned_by": 12.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -587,7 +587,7 @@
    "team": "BOU",
    "pos": "DEF",
    "price": 6.0,
-   "owned_by": 12.5,
+   "owned_by": 12.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1756,7 +1756,7 @@
    "pos": "MID",
    "price": 8.0,
    "points": 16,
-   "owned_by": 36.5
+   "owned_by": 36.6
   },
   {
    "name": "Thiago",
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 36.5,
+   "owned_globally_pct": 36.6,
    "i_own": false
   },
   {
@@ -2925,7 +2925,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 32.0,
+   "owned_globally_pct": 32.1,
    "i_own": true
   },
   {
@@ -2961,7 +2961,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 25.2,
+   "owned_globally_pct": 25.1,
    "i_own": false
   },
   {
@@ -2970,7 +2970,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 32.7,
+   "owned_globally_pct": 32.6,
    "i_own": false
   },
   {
@@ -2979,7 +2979,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 16.2,
+   "owned_globally_pct": 16.1,
    "i_own": true
   },
   {
@@ -3024,7 +3024,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 13.0,
+   "owned_globally_pct": 13.1,
    "i_own": false
   },
   {
@@ -3069,7 +3069,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 12.6,
+   "owned_globally_pct": 12.7,
    "i_own": true
   },
   {
@@ -3105,7 +3105,7 @@
    "pos": "DEF",
    "price": 6.0,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 12.5,
+   "owned_globally_pct": 12.4,
    "i_own": true
   },
   {
@@ -3177,7 +3177,7 @@
    "pos": "GK",
    "price": 5.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 11.9,
+   "owned_globally_pct": 12.0,
    "i_own": false
   },
   {
@@ -3699,7 +3699,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 5.3,
+   "owned_globally_pct": 5.2,
    "i_own": false
   },
   {
