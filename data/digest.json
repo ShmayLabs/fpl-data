@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T20:26:01Z",
+ "generated_utc": "2026-12-31T20:48:22Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -319,7 +319,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.9,
-   "owned_by": 56.9,
+   "owned_by": 56.8,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -1756,7 +1756,7 @@
    "pos": "MID",
    "price": 8.0,
    "points": 16,
-   "owned_by": 37.3
+   "owned_by": 37.4
   },
   {
    "name": "Thiago",
@@ -1812,7 +1812,7 @@
    "pos": "MID",
    "price": 6.9,
    "points": 14,
-   "owned_by": 3.4
+   "owned_by": 3.5
   },
   {
    "name": "Elvedi",
@@ -1820,7 +1820,7 @@
    "pos": "DEF",
    "price": 4.5,
    "points": 14,
-   "owned_by": 1.9
+   "owned_by": 2.0
   },
   {
    "name": "Justin",
@@ -2898,7 +2898,7 @@
    "pos": "DEF",
    "price": 5.9,
    "owned_in_league_pct": 72.0,
-   "owned_globally_pct": 56.9,
+   "owned_globally_pct": 56.8,
    "i_own": true
   },
   {
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 8.0,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 37.3,
+   "owned_globally_pct": 37.4,
    "i_own": false
   },
   {
@@ -3114,7 +3114,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 11.0,
+   "owned_globally_pct": 11.1,
    "i_own": false
   },
   {
@@ -3294,7 +3294,7 @@
    "pos": "DEF",
    "price": 4.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 1.9,
+   "owned_globally_pct": 2.0,
    "i_own": false
   },
   {
