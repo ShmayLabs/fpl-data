@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T00:48:34Z",
+ "generated_utc": "2026-12-31T01:37:06Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": false,
@@ -490,7 +490,7 @@
    "team": "AVL",
    "pos": "FWD",
    "price": 7.0,
-   "owned_by": 29.8,
+   "owned_by": 29.7,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -722,8 +722,8 @@
      "rank": 5,
      "team": "ChickenTikka Mangala",
      "player": "James Davies",
-     "gw": 83,
-     "total": 1149
+     "gw": 84,
+     "total": 1150
     },
     {
      "rank": 6,
@@ -806,8 +806,8 @@
      "rank": 17,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 100,
-     "total": 1073
+     "gw": 101,
+     "total": 1074
     },
     {
      "rank": 18,
@@ -841,8 +841,8 @@
      "rank": 22,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 72,
-     "total": 1057
+     "gw": 73,
+     "total": 1058
     },
     {
      "rank": 23,
@@ -903,11 +903,11 @@
      "rank": 5,
      "team": "beef cherki",
      "player": "Samuel Dennis",
-     "gw": 49,
-     "total": 1080
+     "gw": 50,
+     "total": 1081
     },
     {
-     "rank": 5,
+     "rank": 6,
      "team": "Accringtonali FC",
      "player": "Kyle Broadhurst",
      "gw": 78,
@@ -917,8 +917,8 @@
      "rank": 7,
      "team": "Tzolis and Gromit",
      "player": "Alex Midmore",
-     "gw": 87,
-     "total": 1074
+     "gw": 88,
+     "total": 1075
     },
     {
      "rank": 8,
@@ -938,8 +938,8 @@
      "rank": 10,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 72,
-     "total": 1057
+     "gw": 73,
+     "total": 1058
     },
     {
      "rank": 11,
@@ -1828,7 +1828,7 @@
    "pos": "DEF",
    "price": 4.6,
    "points": 12,
-   "owned_by": 3.4
+   "owned_by": 3.5
   },
   {
    "name": "Longstaff",
@@ -1895,6 +1895,14 @@
    "owned_by": 3.2
   },
   {
+   "name": "Gibbs-White",
+   "team": "NFO",
+   "pos": "MID",
+   "price": 7.9,
+   "points": 9,
+   "owned_by": 12.5
+  },
+  {
    "name": "Silva",
    "team": "BOU",
    "pos": "DEF",
@@ -1933,14 +1941,6 @@
    "price": 5.4,
    "points": 8,
    "owned_by": 5.6
-  },
-  {
-   "name": "Tarkowski",
-   "team": "EVE",
-   "pos": "DEF",
-   "price": 6.1,
-   "points": 8,
-   "owned_by": 10.4
   }
  ],
  "rival_count": 25,
@@ -2505,7 +2505,7 @@
    "team": "beef cherki",
    "manager": "Samuel Dennis",
    "rank": 5,
-   "total": 1080,
+   "total": 1081,
    "chip": null,
    "squad": [
     "Raya",
@@ -2542,7 +2542,7 @@
   {
    "team": "Accringtonali FC",
    "manager": "Kyle Broadhurst",
-   "rank": 5,
+   "rank": 6,
    "total": 1080,
    "chip": null,
    "squad": [
@@ -2582,7 +2582,7 @@
    "team": "Tzolis and Gromit",
    "manager": "Alex Midmore",
    "rank": 7,
-   "total": 1074,
+   "total": 1075,
    "chip": null,
    "squad": [
     "Trafford",
@@ -2656,7 +2656,7 @@
    "team": "Bruno Dos Tres",
    "manager": "David Taylor",
    "rank": 10,
-   "total": 1057,
+   "total": 1058,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2970,7 +2970,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 33.2,
+   "owned_globally_pct": 33.1,
    "i_own": false
   },
   {
@@ -3006,7 +3006,7 @@
    "pos": "FWD",
    "price": 7.8,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 37.0,
+   "owned_globally_pct": 37.1,
    "i_own": false
   },
   {
@@ -3015,7 +3015,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 29.8,
+   "owned_globally_pct": 29.7,
    "i_own": true
   },
   {
