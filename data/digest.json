@@ -12,25 +12,25 @@
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2027-01-01T22:50:50Z",
+ "generated_utc": "2027-01-01T23:13:16Z",
  "next_gw": 20,
  "next_deadline_utc": "2027-01-05T18:00:00Z",
  "gw_finished": false,
  "squad_from_gw": 19,
  "entry_history": {
   "event": 19,
-  "points": 0,
+  "points": 18,
   "total_points": 1065,
-  "rank": null,
-  "rank_sort": null,
+  "rank": 270867,
+  "rank_sort": 284089,
   "overall_rank": 2147357,
-  "percentile_rank": null,
-  "overall_rank_percentage": null,
+  "percentile_rank": 5,
+  "overall_rank_percentage": "19",
   "bank": 13,
   "value": 1023,
   "event_transfers": 1,
   "event_transfers_cost": 0,
-  "points_on_bench": 0
+  "points_on_bench": 1
  },
  "season_history": [
   {
@@ -305,18 +305,18 @@
   },
   {
    "event": 19,
-   "points": 0,
+   "points": 18,
    "total_points": 1065,
-   "rank": null,
-   "rank_sort": null,
+   "rank": 270867,
+   "rank_sort": 284089,
    "overall_rank": 2147357,
-   "percentile_rank": null,
-   "overall_rank_percentage": null,
+   "percentile_rank": 5,
+   "overall_rank_percentage": "19",
    "bank": 13,
    "value": 1023,
    "event_transfers": 1,
    "event_transfers_cost": 0,
-   "points_on_bench": 0
+   "points_on_bench": 1
   }
  ],
  "squad": [
@@ -591,7 +591,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.6,
-   "owned_by": 8.4,
+   "owned_by": 8.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1937,7 +1937,7 @@
    "pos": "FWD",
    "price": 5.6,
    "points": 1,
-   "owned_by": 8.4
+   "owned_by": 8.3
   },
   {
    "name": "Wilson",
@@ -2974,7 +2974,7 @@
    "pos": "GK",
    "price": 6.2,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 42.6,
+   "owned_globally_pct": 42.5,
    "i_own": false
   },
   {
@@ -3001,7 +3001,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 12.2,
+   "owned_globally_pct": 12.3,
    "i_own": false
   },
   {
@@ -3046,7 +3046,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 21.7,
+   "owned_globally_pct": 21.6,
    "i_own": false
   },
   {
@@ -3226,7 +3226,7 @@
    "pos": "MID",
    "price": 4.1,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 4.6,
+   "owned_globally_pct": 4.7,
    "i_own": false
   },
   {
@@ -3244,7 +3244,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 4.8,
+   "owned_globally_pct": 4.9,
    "i_own": false
   },
   {
@@ -3271,7 +3271,7 @@
    "pos": "FWD",
    "price": 5.6,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 8.4,
+   "owned_globally_pct": 8.3,
    "i_own": true
   },
   {
