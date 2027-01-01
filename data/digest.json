@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2027-01-01T08:15:41Z",
+ "generated_utc": "2027-01-01T08:38:05Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -471,7 +471,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.6,
-   "owned_by": 32.4,
+   "owned_by": 32.5,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -1764,7 +1764,7 @@
    "pos": "FWD",
    "price": 8.0,
    "points": 15,
-   "owned_by": 13.5
+   "owned_by": 13.6
   },
   {
    "name": "Caicedo",
@@ -2925,7 +2925,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 32.4,
+   "owned_globally_pct": 32.5,
    "i_own": true
   },
   {
@@ -2961,7 +2961,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 23.5,
+   "owned_globally_pct": 23.4,
    "i_own": false
   },
   {
@@ -3078,7 +3078,7 @@
    "pos": "FWD",
    "price": 8.0,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 13.5,
+   "owned_globally_pct": 13.6,
    "i_own": false
   },
   {
@@ -3114,7 +3114,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 11.4,
+   "owned_globally_pct": 11.5,
    "i_own": false
   },
   {
