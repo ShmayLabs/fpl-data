@@ -16,7 +16,7 @@
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Barry (EVE) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2027-01-01T19:33:44Z",
+ "generated_utc": "2027-01-01T19:56:09Z",
  "next_gw": 20,
  "next_deadline_utc": "2027-01-05T18:00:00Z",
  "gw_finished": false,
@@ -329,7 +329,7 @@
    "team": "HUL",
    "pos": "GK",
    "price": 4.8,
-   "owned_by": 15.2,
+   "owned_by": 15.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -338,7 +338,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "4.0",
+   "form": "4.2",
    "total_points": 88,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -348,7 +348,7 @@
    "team": "BHA",
    "pos": "DEF",
    "price": 5.9,
-   "owned_by": 56.7,
+   "owned_by": 57.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -376,7 +376,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "3.7",
+   "form": "4.2",
    "total_points": 92,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -395,7 +395,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "3.4",
+   "form": "4.0",
    "total_points": 91,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -405,7 +405,7 @@
    "team": "NFO",
    "pos": "MID",
    "price": 7.9,
-   "owned_by": 13.9,
+   "owned_by": 12.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -414,7 +414,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "3.7",
+   "form": "3.0",
    "total_points": 80,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -424,7 +424,7 @@
    "team": "BHA",
    "pos": "MID",
    "price": 6.4,
-   "owned_by": 48.4,
+   "owned_by": 49.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -443,7 +443,7 @@
    "team": "ARS",
    "pos": "MID",
    "price": 6.9,
-   "owned_by": 23.7,
+   "owned_by": 22.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -462,7 +462,7 @@
    "team": "LIV",
    "pos": "MID",
    "price": 8.1,
-   "owned_by": 40.3,
+   "owned_by": 39.2,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -471,7 +471,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "5.4",
+   "form": "4.7",
    "total_points": 105,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -481,7 +481,7 @@
    "team": "NEW",
    "pos": "MID",
    "price": 6.8,
-   "owned_by": 30.5,
+   "owned_by": 31.3,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -500,7 +500,7 @@
    "team": "MCI",
    "pos": "FWD",
    "price": 15.9,
-   "owned_by": 78.4,
+   "owned_by": 78.9,
    "is_captain": true,
    "is_vice": false,
    "on_bench": false,
@@ -509,7 +509,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "6.7",
+   "form": "6.5",
    "total_points": 128,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -528,7 +528,7 @@
    "news": "",
    "gw_points": 0,
    "gw_minutes": 0,
-   "form": "5.1",
+   "form": "5.7",
    "total_points": 91,
    "fixture_state": "not_kicked_off",
    "zero_minutes_means": "MATCH NOT FINISHED -- a zero here does NOT mean he was dropped"
@@ -538,7 +538,7 @@
    "team": "BHA",
    "pos": "GK",
    "price": 5.0,
-   "owned_by": 28.4,
+   "owned_by": 29.6,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -557,7 +557,7 @@
    "team": "ARS",
    "pos": "DEF",
    "price": 5.4,
-   "owned_by": 30.3,
+   "owned_by": 31.1,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -576,7 +576,7 @@
    "team": "TOT",
    "pos": "DEF",
    "price": 5.1,
-   "owned_by": 17.9,
+   "owned_by": 18.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -595,7 +595,7 @@
    "team": "EVE",
    "pos": "FWD",
    "price": 5.6,
-   "owned_by": 8.1,
+   "owned_by": 8.4,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -2660,7 +2660,7 @@
    "pos": "FWD",
    "price": 15.9,
    "owned_in_league_pct": 84.0,
-   "owned_globally_pct": 78.4,
+   "owned_globally_pct": 78.9,
    "i_own": true
   },
   {
@@ -2669,7 +2669,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 72.0,
-   "owned_globally_pct": 40.3,
+   "owned_globally_pct": 39.2,
    "i_own": true
   },
   {
@@ -2678,7 +2678,7 @@
    "pos": "DEF",
    "price": 5.9,
    "owned_in_league_pct": 72.0,
-   "owned_globally_pct": 56.7,
+   "owned_globally_pct": 57.4,
    "i_own": true
   },
   {
@@ -2696,7 +2696,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 48.4,
+   "owned_globally_pct": 49.5,
    "i_own": true
   },
   {
@@ -2705,7 +2705,7 @@
    "pos": "MID",
    "price": 8.2,
    "owned_in_league_pct": 48.0,
-   "owned_globally_pct": 45.2,
+   "owned_globally_pct": 45.4,
    "i_own": false
   },
   {
@@ -2714,7 +2714,7 @@
    "pos": "MID",
    "price": 6.8,
    "owned_in_league_pct": 44.0,
-   "owned_globally_pct": 30.5,
+   "owned_globally_pct": 31.3,
    "i_own": true
   },
   {
@@ -2723,7 +2723,7 @@
    "pos": "DEF",
    "price": 8.4,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 31.9,
+   "owned_globally_pct": 31.0,
    "i_own": false
   },
   {
@@ -2732,7 +2732,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 23.7,
+   "owned_globally_pct": 22.9,
    "i_own": true
   },
   {
@@ -2741,7 +2741,7 @@
    "pos": "FWD",
    "price": 7.8,
    "owned_in_league_pct": 36.0,
-   "owned_globally_pct": 41.7,
+   "owned_globally_pct": 41.1,
    "i_own": false
   },
   {
@@ -2750,7 +2750,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 27.6,
+   "owned_globally_pct": 28.7,
    "i_own": false
   },
   {
@@ -2759,7 +2759,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 30.3,
+   "owned_globally_pct": 31.1,
    "i_own": true
   },
   {
@@ -2777,7 +2777,7 @@
    "pos": "GK",
    "price": 6.2,
    "owned_in_league_pct": 32.0,
-   "owned_globally_pct": 43.1,
+   "owned_globally_pct": 42.6,
    "i_own": false
   },
   {
@@ -2795,7 +2795,7 @@
    "pos": "GK",
    "price": 5.0,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 28.4,
+   "owned_globally_pct": 29.6,
    "i_own": true
   },
   {
@@ -2804,7 +2804,7 @@
    "pos": "DEF",
    "price": 5.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 13.3,
+   "owned_globally_pct": 12.2,
    "i_own": false
   },
   {
@@ -2813,7 +2813,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 15.2,
+   "owned_globally_pct": 16.0,
    "i_own": false
   },
   {
@@ -2822,7 +2822,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 15.5,
+   "owned_globally_pct": 16.3,
    "i_own": false
   },
   {
@@ -2831,7 +2831,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 13.9,
+   "owned_globally_pct": 12.8,
    "i_own": true
   },
   {
@@ -2840,7 +2840,7 @@
    "pos": "FWD",
    "price": 8.0,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 14.1,
+   "owned_globally_pct": 13.2,
    "i_own": false
   },
   {
@@ -2849,7 +2849,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 24.0,
-   "owned_globally_pct": 20.3,
+   "owned_globally_pct": 21.8,
    "i_own": false
   },
   {
@@ -2858,7 +2858,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 13.2,
+   "owned_globally_pct": 13.4,
    "i_own": false
   },
   {
@@ -2867,7 +2867,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 5.7,
+   "owned_globally_pct": 5.5,
    "i_own": false
   },
   {
@@ -2876,7 +2876,7 @@
    "pos": "DEF",
    "price": 5.7,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 15.4,
+   "owned_globally_pct": 15.8,
    "i_own": false
   },
   {
@@ -2885,7 +2885,7 @@
    "pos": "DEF",
    "price": 3.8,
    "owned_in_league_pct": 20.0,
-   "owned_globally_pct": 8.0,
+   "owned_globally_pct": 7.9,
    "i_own": false
   },
   {
@@ -2903,7 +2903,7 @@
    "pos": "MID",
    "price": 11.8,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 21.7,
+   "owned_globally_pct": 21.8,
    "i_own": false
   },
   {
@@ -2921,7 +2921,7 @@
    "pos": "GK",
    "price": 4.8,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 15.2,
+   "owned_globally_pct": 15.5,
    "i_own": true
   },
   {
@@ -2930,7 +2930,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 17.6,
+   "owned_globally_pct": 18.3,
    "i_own": false
   },
   {
@@ -2939,7 +2939,7 @@
    "pos": "GK",
    "price": 5.3,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.7,
+   "owned_globally_pct": 12.2,
    "i_own": false
   },
   {
@@ -2948,7 +2948,7 @@
    "pos": "GK",
    "price": 3.8,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 3.4,
+   "owned_globally_pct": 2.9,
    "i_own": false
   },
   {
@@ -2957,7 +2957,7 @@
    "pos": "FWD",
    "price": 9.0,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 18.2,
+   "owned_globally_pct": 17.4,
    "i_own": false
   },
   {
@@ -2966,7 +2966,7 @@
    "pos": "GK",
    "price": 4.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 3.8,
+   "owned_globally_pct": 3.9,
    "i_own": false
   },
   {
@@ -2975,7 +2975,7 @@
    "pos": "DEF",
    "price": 4.4,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 13.2,
+   "owned_globally_pct": 13.6,
    "i_own": false
   },
   {
@@ -2984,7 +2984,7 @@
    "pos": "DEF",
    "price": 5.1,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 17.9,
+   "owned_globally_pct": 18.9,
    "i_own": true
   },
   {
@@ -2993,7 +2993,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 5.6,
+   "owned_globally_pct": 5.7,
    "i_own": false
   },
   {
@@ -3002,7 +3002,7 @@
    "pos": "MID",
    "price": 6.4,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 4.8,
+   "owned_globally_pct": 5.2,
    "i_own": false
   },
   {
@@ -3011,7 +3011,7 @@
    "pos": "DEF",
    "price": 4.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 8.5,
+   "owned_globally_pct": 8.6,
    "i_own": false
   },
   {
@@ -3020,7 +3020,7 @@
    "pos": "DEF",
    "price": 3.8,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 6.4,
+   "owned_globally_pct": 6.0,
    "i_own": false
   },
   {
@@ -3029,7 +3029,7 @@
    "pos": "MID",
    "price": 4.1,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 5.3,
+   "owned_globally_pct": 4.6,
    "i_own": false
   },
   {
@@ -3038,7 +3038,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 19.0,
+   "owned_globally_pct": 17.9,
    "i_own": false
   },
   {
@@ -3047,7 +3047,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 12.0,
-   "owned_globally_pct": 5.0,
+   "owned_globally_pct": 4.8,
    "i_own": false
   },
   {
@@ -3065,7 +3065,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 7.9,
+   "owned_globally_pct": 8.5,
    "i_own": false
   },
   {
@@ -3074,7 +3074,7 @@
    "pos": "FWD",
    "price": 5.6,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 8.1,
+   "owned_globally_pct": 8.4,
    "i_own": true
   },
   {
@@ -3092,7 +3092,7 @@
    "pos": "DEF",
    "price": 6.0,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 9.6,
+   "owned_globally_pct": 10.5,
    "i_own": false
   },
   {
@@ -3101,7 +3101,7 @@
    "pos": "MID",
    "price": 6.9,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 4.1,
+   "owned_globally_pct": 3.9,
    "i_own": false
   },
   {
@@ -3110,7 +3110,7 @@
    "pos": "GK",
    "price": 3.8,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 3.6,
+   "owned_globally_pct": 3.1,
    "i_own": false
   },
   {
@@ -3137,7 +3137,7 @@
    "pos": "DEF",
    "price": 5.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 17.1,
+   "owned_globally_pct": 17.4,
    "i_own": false
   },
   {
@@ -3173,7 +3173,7 @@
    "pos": "MID",
    "price": 7.5,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 9.9,
+   "owned_globally_pct": 10.1,
    "i_own": false
   },
   {
@@ -3191,7 +3191,7 @@
    "pos": "MID",
    "price": 7.4,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 10.8,
+   "owned_globally_pct": 10.9,
    "i_own": false
   },
   {
@@ -3218,7 +3218,7 @@
    "pos": "MID",
    "price": 5.7,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 4.5,
+   "owned_globally_pct": 4.6,
    "i_own": false
   },
   {
@@ -3254,7 +3254,7 @@
    "pos": "GK",
    "price": 5.1,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.6,
+   "owned_globally_pct": 3.7,
    "i_own": false
   },
   {
@@ -3263,7 +3263,7 @@
    "pos": "DEF",
    "price": 4.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.9,
+   "owned_globally_pct": 2.3,
    "i_own": false
   },
   {
@@ -3272,7 +3272,7 @@
    "pos": "GK",
    "price": 3.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 0.7,
+   "owned_globally_pct": 0.8,
    "i_own": false
   },
   {
@@ -3281,7 +3281,7 @@
    "pos": "MID",
    "price": 5.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.7,
+   "owned_globally_pct": 3.8,
    "i_own": false
   },
   {
@@ -3290,7 +3290,7 @@
    "pos": "DEF",
    "price": 3.8,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.3,
+   "owned_globally_pct": 2.2,
    "i_own": false
   },
   {
@@ -3344,7 +3344,7 @@
    "pos": "DEF",
    "price": 3.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 3.8,
+   "owned_globally_pct": 3.5,
    "i_own": false
   },
   {
@@ -3380,7 +3380,7 @@
    "pos": "DEF",
    "price": 5.3,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.9,
+   "owned_globally_pct": 5.0,
    "i_own": false
   },
   {
@@ -3407,7 +3407,7 @@
    "pos": "FWD",
    "price": 6.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.8,
+   "owned_globally_pct": 2.7,
    "i_own": false
   },
   {
@@ -3425,7 +3425,7 @@
    "pos": "DEF",
    "price": 4.9,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 1.1,
+   "owned_globally_pct": 1.0,
    "i_own": false
   },
   {
@@ -3434,7 +3434,7 @@
    "pos": "FWD",
    "price": 5.4,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 6.0,
+   "owned_globally_pct": 5.9,
    "i_own": false
   },
   {
@@ -3452,7 +3452,7 @@
    "pos": "DEF",
    "price": 4.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.2,
+   "owned_globally_pct": 4.0,
    "i_own": false
   },
   {
@@ -3461,7 +3461,7 @@
    "pos": "DEF",
    "price": 4.2,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.3,
+   "owned_globally_pct": 2.4,
    "i_own": false
   },
   {
@@ -3470,7 +3470,7 @@
    "pos": "DEF",
    "price": 5.2,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 4.8,
+   "owned_globally_pct": 4.2,
    "i_own": false
   },
   {
@@ -3506,7 +3506,7 @@
    "pos": "MID",
    "price": 5.3,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 2.0,
+   "owned_globally_pct": 1.9,
    "i_own": false
   },
   {
