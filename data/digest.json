@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2026-12-31T23:47:16Z",
+ "generated_utc": "2027-01-01T00:09:40Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -471,7 +471,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.6,
-   "owned_by": 32.3,
+   "owned_by": 32.4,
    "is_captain": false,
    "is_vice": true,
    "on_bench": false,
@@ -566,7 +566,7 @@
    "team": "CHE",
    "pos": "MID",
    "price": 5.3,
-   "owned_by": 1.7,
+   "owned_by": 1.8,
    "is_captain": false,
    "is_vice": false,
    "on_bench": true,
@@ -1746,7 +1746,7 @@
    "name": "Rogers",
    "team": "CHE",
    "pos": "MID",
-   "price": 8.1,
+   "price": 8.2,
    "points": 16,
    "owned_by": 44.7
   },
@@ -1754,9 +1754,9 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.0,
+   "price": 8.1,
    "points": 16,
-   "owned_by": 37.5
+   "owned_by": 37.6
   },
   {
    "name": "Thiago",
@@ -1772,7 +1772,7 @@
    "pos": "MID",
    "price": 5.3,
    "points": 15,
-   "owned_by": 1.7
+   "owned_by": 1.8
   },
   {
    "name": "Barnes",
@@ -1818,7 +1818,7 @@
    "name": "Elvedi",
    "team": "LEE",
    "pos": "DEF",
-   "price": 4.5,
+   "price": 4.6,
    "points": 14,
    "owned_by": 2.0
   },
@@ -1908,7 +1908,7 @@
    "pos": "MID",
    "price": 7.9,
    "points": 9,
-   "owned_by": 12.8
+   "owned_by": 12.9
   },
   {
    "name": "Silva",
@@ -2905,16 +2905,16 @@
    "name": "Wirtz",
    "team": "LIV",
    "pos": "MID",
-   "price": 8.0,
+   "price": 8.1,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 37.5,
+   "owned_globally_pct": 37.6,
    "i_own": false
   },
   {
    "name": "Rogers",
    "team": "CHE",
    "pos": "MID",
-   "price": 8.1,
+   "price": 8.2,
    "owned_in_league_pct": 56.0,
    "owned_globally_pct": 44.7,
    "i_own": false
@@ -2925,7 +2925,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 52.0,
-   "owned_globally_pct": 32.3,
+   "owned_globally_pct": 32.4,
    "i_own": true
   },
   {
@@ -2961,7 +2961,7 @@
    "pos": "MID",
    "price": 6.6,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 23.9,
+   "owned_globally_pct": 23.8,
    "i_own": false
   },
   {
@@ -3022,7 +3022,7 @@
    "name": "Bogle",
    "team": "LEE",
    "pos": "DEF",
-   "price": 4.9,
+   "price": 5.0,
    "owned_in_league_pct": 28.0,
    "owned_globally_pct": 13.2,
    "i_own": false
@@ -3033,7 +3033,7 @@
    "pos": "DEF",
    "price": 8.4,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 31.5,
+   "owned_globally_pct": 31.6,
    "i_own": false
   },
   {
@@ -3049,7 +3049,7 @@
    "name": "Muharemovi\u0107",
    "team": "LEE",
    "pos": "DEF",
-   "price": 5.5,
+   "price": 5.6,
    "owned_in_league_pct": 28.0,
    "owned_globally_pct": 17.6,
    "i_own": false
@@ -3112,7 +3112,7 @@
    "name": "Jacquet",
    "team": "LIV",
    "pos": "DEF",
-   "price": 5.3,
+   "price": 5.4,
    "owned_in_league_pct": 20.0,
    "owned_globally_pct": 11.2,
    "i_own": false
@@ -3168,7 +3168,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.8,
+   "owned_globally_pct": 12.9,
    "i_own": false
   },
   {
@@ -3184,7 +3184,7 @@
    "name": "Konsa",
    "team": "ARS",
    "pos": "DEF",
-   "price": 4.5,
+   "price": 4.4,
    "owned_in_league_pct": 12.0,
    "owned_globally_pct": 13.9,
    "i_own": false
@@ -3265,7 +3265,7 @@
    "name": "Isak",
    "team": "LIV",
    "pos": "FWD",
-   "price": 9.1,
+   "price": 9.0,
    "owned_in_league_pct": 12.0,
    "owned_globally_pct": 17.7,
    "i_own": false
@@ -3276,7 +3276,7 @@
    "pos": "MID",
    "price": 5.3,
    "owned_in_league_pct": 8.0,
-   "owned_globally_pct": 1.7,
+   "owned_globally_pct": 1.8,
    "i_own": true
   },
   {
@@ -3292,7 +3292,7 @@
    "name": "Elvedi",
    "team": "LEE",
    "pos": "DEF",
-   "price": 4.5,
+   "price": 4.6,
    "owned_in_league_pct": 8.0,
    "owned_globally_pct": 2.0,
    "i_own": false
@@ -3328,7 +3328,7 @@
    "name": "Virgil",
    "team": "LIV",
    "pos": "DEF",
-   "price": 6.4,
+   "price": 6.3,
    "owned_in_league_pct": 8.0,
    "owned_globally_pct": 10.4,
    "i_own": false
@@ -3465,7 +3465,7 @@
    "pos": "FWD",
    "price": 5.6,
    "owned_in_league_pct": 4.0,
-   "owned_globally_pct": 8.9,
+   "owned_globally_pct": 8.8,
    "i_own": false
   },
   {
