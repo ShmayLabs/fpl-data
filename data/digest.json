@@ -2,7 +2,7 @@
  "SQUAD_ALERTS_READ_THIS_FIRST": [
   "FLAGGED: Hill (BOU) -- Head injury - 75% chance of playing (75% chance)."
  ],
- "generated_utc": "2027-01-01T07:30:52Z",
+ "generated_utc": "2027-01-01T07:53:17Z",
  "next_gw": 19,
  "next_deadline_utc": "2027-01-01T18:30:00Z",
  "gw_finished": true,
@@ -490,7 +490,7 @@
    "team": "AVL",
    "pos": "FWD",
    "price": 7.0,
-   "owned_by": 29.0,
+   "owned_by": 28.9,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1756,7 +1756,7 @@
    "pos": "MID",
    "price": 8.1,
    "points": 16,
-   "owned_by": 37.8
+   "owned_by": 37.9
   },
   {
    "name": "Thiago",
@@ -1908,7 +1908,7 @@
    "pos": "MID",
    "price": 7.9,
    "points": 9,
-   "owned_by": 12.9
+   "owned_by": 13.0
   },
   {
    "name": "Silva",
@@ -2907,7 +2907,7 @@
    "pos": "MID",
    "price": 8.1,
    "owned_in_league_pct": 56.0,
-   "owned_globally_pct": 37.8,
+   "owned_globally_pct": 37.9,
    "i_own": false
   },
   {
@@ -2952,7 +2952,7 @@
    "pos": "FWD",
    "price": 6.5,
    "owned_in_league_pct": 40.0,
-   "owned_globally_pct": 17.5,
+   "owned_globally_pct": 17.4,
    "i_own": false
   },
   {
@@ -3015,7 +3015,7 @@
    "pos": "FWD",
    "price": 7.0,
    "owned_in_league_pct": 28.0,
-   "owned_globally_pct": 29.0,
+   "owned_globally_pct": 28.9,
    "i_own": true
   },
   {
@@ -3168,7 +3168,7 @@
    "pos": "MID",
    "price": 7.9,
    "owned_in_league_pct": 16.0,
-   "owned_globally_pct": 12.9,
+   "owned_globally_pct": 13.0,
    "i_own": false
   },
   {
