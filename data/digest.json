@@ -12,7 +12,7 @@
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2027-01-01T23:35:39Z",
+ "generated_utc": "2027-01-01T23:58:02Z",
  "next_gw": 20,
  "next_deadline_utc": "2027-01-05T18:00:00Z",
  "gw_finished": false,
@@ -515,7 +515,7 @@
    "team": "LEE",
    "pos": "FWD",
    "price": 6.6,
-   "owned_by": 33.4,
+   "owned_by": 33.5,
    "is_captain": false,
    "is_vice": false,
    "on_bench": false,
@@ -1753,7 +1753,7 @@
    "pos": "FWD",
    "price": 6.6,
    "points": 12,
-   "owned_by": 33.4
+   "owned_by": 33.5
   },
   {
    "name": "Longstaff",
@@ -2884,7 +2884,7 @@
    "pos": "FWD",
    "price": 6.6,
    "owned_in_league_pct": 60.0,
-   "owned_globally_pct": 33.4,
+   "owned_globally_pct": 33.5,
    "i_own": true
   },
   {
