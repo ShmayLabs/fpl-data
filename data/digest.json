@@ -9,7 +9,7 @@
   "NOT YET PLAYED: Calafiori (ARS) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped.",
   "NOT YET PLAYED: Van Hecke (TOT) shows 0 minutes but his match is not_kicked_off -- do NOT read this as him being dropped."
  ],
- "generated_utc": "2027-01-02T13:09:02Z",
+ "generated_utc": "2027-01-02T13:31:20Z",
  "next_gw": 20,
  "next_deadline_utc": "2027-01-05T18:00:00Z",
  "gw_finished": false,
@@ -349,7 +349,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 10,
-   "gw_minutes": 35,
+   "gw_minutes": 45,
    "form": "7.3",
    "total_points": 127,
    "fixture_state": "in_progress",
@@ -425,7 +425,7 @@
    "chance_next": null,
    "news": "",
    "gw_points": 1,
-   "gw_minutes": 35,
+   "gw_minutes": 45,
    "form": "5.0",
    "total_points": 109,
    "fixture_state": "in_progress",
@@ -538,10 +538,10 @@
    "status": "a",
    "chance_next": null,
    "news": "",
-   "gw_points": 1,
-   "gw_minutes": 35,
-   "form": "4.8",
-   "total_points": 100,
+   "gw_points": 2,
+   "gw_minutes": 45,
+   "form": "5.0",
+   "total_points": 101,
    "fixture_state": "in_progress",
    "zero_minutes_means": null
   },
@@ -620,8 +620,8 @@
      "rank": 2,
      "team": "HaCunha Matata",
      "player": "Oliver Norris",
-     "gw": 24,
-     "total": 1150
+     "gw": 25,
+     "total": 1151
     },
     {
      "rank": 3,
@@ -648,8 +648,8 @@
      "rank": 6,
      "team": "Class of 94",
      "player": "Dan Healey",
-     "gw": 27,
-     "total": 1033
+     "gw": 28,
+     "total": 1034
     },
     {
      "rank": 7,
@@ -676,15 +676,15 @@
      "rank": 10,
      "team": "Wunited",
      "player": "Luke Woodward",
-     "gw": 2,
-     "total": 896
+     "gw": 3,
+     "total": 897
     },
     {
      "rank": 11,
      "team": "The Goal Hangers",
      "player": "Nik Barlow",
-     "gw": 3,
-     "total": 893
+     "gw": 4,
+     "total": 894
     }
    ]
   },
@@ -710,8 +710,8 @@
      "rank": 3,
      "team": "HMH Ath",
      "player": "Craig Hughes",
-     "gw": 25,
-     "total": 1169
+     "gw": 26,
+     "total": 1170
     },
     {
      "rank": 4,
@@ -738,8 +738,8 @@
      "rank": 7,
      "team": "Ctrl Alt De Ligt",
      "player": "Ian Cox",
-     "gw": 25,
-     "total": 1157
+     "gw": 26,
+     "total": 1158
     },
     {
      "rank": 8,
@@ -771,17 +771,17 @@
     },
     {
      "rank": 12,
-     "team": "Crew Alexander",
-     "player": "Alex Brumby",
-     "gw": 10,
+     "team": "Spring Thyme Rovers",
+     "player": "Derek Holden",
+     "gw": 27,
      "total": 1104
     },
     {
      "rank": 13,
-     "team": "Spring Thyme Rovers",
-     "player": "Derek Holden",
-     "gw": 26,
-     "total": 1103
+     "team": "Crew Alexander",
+     "player": "Alex Brumby",
+     "gw": 10,
+     "total": 1104
     },
     {
      "rank": 14,
@@ -794,8 +794,8 @@
      "rank": 15,
      "team": "Maddcatts",
      "player": "Craig Cattrall",
-     "gw": 23,
-     "total": 1096
+     "gw": 24,
+     "total": 1097
     },
     {
      "rank": 16,
@@ -836,15 +836,15 @@
      "rank": 21,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 26,
-     "total": 1080
+     "gw": 27,
+     "total": 1081
     },
     {
      "rank": 22,
      "team": "WheelshavfallenoffXI",
      "player": "simon g",
-     "gw": 16,
-     "total": 1079
+     "gw": 17,
+     "total": 1080
     },
     {
      "rank": 23,
@@ -940,8 +940,8 @@
      "rank": 10,
      "team": "Bruno Dos Tres",
      "player": "David Taylor",
-     "gw": 26,
-     "total": 1080
+     "gw": 27,
+     "total": 1081
     },
     {
      "rank": 11,
@@ -1817,6 +1817,14 @@
    "owned_by": 0.2
   },
   {
+   "name": "Verbruggen",
+   "team": "BHA",
+   "pos": "GK",
+   "price": 5.0,
+   "points": 2,
+   "owned_by": 29.7
+  },
+  {
    "name": "Pickford",
    "team": "EVE",
    "pos": "GK",
@@ -1831,6 +1839,14 @@
    "price": 6.5,
    "points": 2,
    "owned_by": 4.9
+  },
+  {
+   "name": "Struijk",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 4.9,
+   "points": 2,
+   "owned_by": 0.2
   },
   {
    "name": "Gudmundsson",
@@ -1897,14 +1913,6 @@
    "owned_by": 1.0
   },
   {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 5.0,
-   "points": 1,
-   "owned_by": 29.7
-  },
-  {
    "name": "Boscagli",
    "team": "BHA",
    "pos": "DEF",
@@ -1935,14 +1943,6 @@
    "price": 5.1,
    "points": 1,
    "owned_by": 7.6
-  },
-  {
-   "name": "Kostoulas",
-   "team": "BHA",
-   "pos": "FWD",
-   "price": 5.4,
-   "points": 1,
-   "owned_by": 5.9
   }
  ],
  "rival_count": 25,
@@ -1987,7 +1987,7 @@
    "team": "HaCunha Matata",
    "manager": "Oliver Norris",
    "rank": 2,
-   "total": 1150,
+   "total": 1151,
    "chip": "bboost",
    "squad": [
     "Verbruggen",
@@ -2119,7 +2119,7 @@
    "team": "Class of 94",
    "manager": "Dan Healey",
    "rank": 6,
-   "total": 1033,
+   "total": 1034,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2263,7 +2263,7 @@
    "team": "Wunited",
    "manager": "Luke Woodward",
    "rank": 10,
-   "total": 896,
+   "total": 897,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2302,7 +2302,7 @@
    "team": "The Goal Hangers",
    "manager": "Nik Barlow",
    "rank": 11,
-   "total": 893,
+   "total": 894,
    "chip": null,
    "squad": [
     "Verbruggen",
@@ -2628,7 +2628,7 @@
    "team": "Bruno Dos Tres",
    "manager": "David Taylor",
    "rank": 10,
-   "total": 1080,
+   "total": 1081,
    "chip": null,
    "squad": [
     "Verbruggen",
